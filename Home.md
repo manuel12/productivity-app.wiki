@@ -1,1 +1,3 @@
-Welcome to the productivity-app wiki!
+Welcome to the Productivity App wiki!
+
+The Productivity App can be used to manage and track user's open and completed to-dos, it can also provide the user with information such as number of currently completed to-dos and average number of completed to-dos per day, an also show the user how much above or below the average the user is. It can be used to set and track tasks for daily completion. It can also be used to track repeated learnings  in tabular fashion and also display such learnings graphically.
