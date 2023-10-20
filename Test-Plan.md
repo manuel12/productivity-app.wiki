@@ -1,3 +1,5 @@
+Certainly! Here's the updated test plan that includes the missing requirements related to Task Statistics and Percentage Steps Calculation.
+
 # Productivity App Test Plan
 
 ## 1. Introduction
@@ -39,42 +41,106 @@ The testing scope includes:
 
 ### 5.1 Functional Testing
 #### Todo Section
-1. Verify tasks can be added, edited, and deleted.
-2. Validate tasks can be marked as complete and moved to the completed tasks list.
-3. Confirm tasks can be reordered by dragging them up or down the list.
+1. **Add Task:**
+   - Verify a new task can be added to the Todo section.
+   - Validate the task appears in the task list.
+
+2. **Edit Task:**
+   - Verify an existing task can be edited.
+   - Validate the task text updates correctly.
+
+3. **Delete Task:**
+   - Verify a task can be deleted from the Todo section.
+   - Validate the task is removed from the task list.
+
+4. **Mark Task as Complete:**
+   - Verify a task can be marked as complete.
+   - Validate the task moves to the completed tasks list.
+
+5. **Reorder Tasks:**
+   - Verify tasks can be reordered by dragging them up and down.
+   - Validate the tasks' order updates correctly.
+
+6. **Task Statistics:**
+   - Verify the number of completed tasks for the day is displayed.
+   - Verify the average number of completed tasks per day is displayed.
+   - Verify the percentage increase/decrease indicator comparing daily completed tasks to the average is displayed.
+
+7. **Percentage Steps Calculation:**
+   - Verify the percentage steps for comparison (5%, 10%, 15%, 20%, 25%, 50%, 75%, 90%, 100%) are correctly calculated and displayed.
 
 #### Dailies Section
-1. Verify daily tasks can be added, completed, and viewed.
-2. Confirm completed daily tasks are grayed out and reactivated on the next day.
-3. Validate the streak counter updates correctly.
+1. **Add Daily Task:**
+   - Verify a new daily task can be added.
+   - Validate the task appears in the daily tasks list.
+
+2. **Complete Daily Task:**
+   - Verify a daily task can be marked as complete.
+   - Validate the task is grayed out and marked as completed.
+
+3. **Next Day Activation:**
+   - Verify completed daily tasks are reactivated at the start of the next day.
+   - Validate completed tasks become active again.
+
+4. **Streak Counter:**
+   - Verify the streak counter updates correctly when a daily task is completed consecutively.
+   - Validate the streak counter resets when a daily task is missed.
 
 #### Learnings Section
-1. Verify users can input learnings related to productivity.
-2. Confirm learnings are displayed in a table format with occurrences.
-3. Validate learnings are ordered based on occurrences, with the most repeated learnings first.
+1. **Add Learning:**
+   - Verify a new learning can be added.
+   - Validate the learning appears in the learnings table.
+
+2. **Ordering of Learnings:**
+   - Verify learnings are ordered based on the number of occurrences.
+   - Validate most repeated learnings appear first.
 
 #### Blog Section
-1. Verify users can write and upload blog posts.
-2. Confirm posts can include text, images, and links.
-3. Validate posts can be saved as drafts and published publicly.
+1. **Write a Blog Post:**
+   - Verify a user can create and save a new blog post.
+   - Validate the post appears in the drafts section.
+
+2. **Publish a Blog Post:**
+   - Verify a draft blog post can be published.
+   - Validate the post is visible publicly.
 
 ### 5.2 Performance Testing
-1. Measure the app's loading time on standard internet connections (should load within 3 seconds).
-2. Test the app's responsiveness across various devices and screen sizes.
+1. **Loading Time:**
+   - Measure and validate the app's loading time on standard internet connections (should load within 3 seconds).
+
+2. **Responsiveness:**
+   - Test the app's responsiveness on desktop, tablet, and mobile devices.
+   - Validate the user
+
+ interface elements adjust correctly to different screen sizes.
 
 ### 5.3 Security Testing
-1. Verify user data is securely stored and encrypted.
-2. Validate secure authentication methods.
+1. **Data Encryption:**
+   - Verify user data, including tasks and learnings, is securely stored and encrypted.
+   - Validate data cannot be accessed without proper authentication.
 
 ### 5.4 Scalability Testing
-1. Simulate a load of 10,000 concurrent users to ensure the app's performance and responsiveness.
+1. **Concurrency Test:**
+   - Simulate a load of 10,000 concurrent users.
+   - Verify the app's performance and responsiveness under high load.
 
 ### 5.5 Usability Testing
-1. Evaluate the user interface's intuitiveness.
-2. Confirm the presence of clear instructions and tooltips for features.
+1. **User Interface Intuitiveness:**
+   - Evaluate the intuitiveness of the user interface.
+   - Validate that users can easily navigate through different sections of the app.
+
+2. **Clear Instructions and Tooltips:**
+   - Verify the presence of clear instructions and tooltips for features.
+   - Validate that users can understand the functionality of different elements.
 
 ### 5.6 Compatibility Testing
-1. Test the app on different devices (desktop, tablet, mobile) and browsers (Chrome, Firefox, Safari) to ensure compatibility.
+1. **Browser Compatibility:**
+   - Test the app on Chrome, Firefox, and Safari browsers.
+   - Validate that all features work as expected without any layout or functionality issues.
+
+2. **Device Compatibility:**
+   - Test the app on desktop, tablet, and mobile devices.
+   - Validate that the app is usable and responsive on different devices.
 
 ## 6. Test Environment
 - **Browsers:** Chrome, Firefox, Safari
