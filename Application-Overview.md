@@ -15,7 +15,7 @@ The app will have different sections:
 Each of the first  3 sections will combine user input data, tracking of the users progress and visualization of the user’s data.
 
 ## Todo Section:
-The Todo section will have a todo list UI where the user can add their todos for the day. The user will be able to add todos so they appear on a todo list right beneath the todo input. The user will be able to mark a todo as complete, in which case it will disappear from the todo list and will appear on the completed list. The user will also be able to remove the todos by clicking on a delete button on the todo, in which case the todo will disappear completely. 
+The Todo section will have a todo list UI where the user can add their todos for the day. The user will be able to add todos so they appear on a todo list right beneath the todo input. The todos text will have a 40 character limit. The user will be able to mark a todo as complete, in which case it will disappear from the todo list and will appear on the completed list. The user will also be able to remove the todos by clicking on a delete button on the todo, in which case the todo will disappear completely. 
 
 The user will be able to edit the texts of every todo after having input it. The user will also be able to re-order the todos on the list, dragging them up and down as he wants.
 
