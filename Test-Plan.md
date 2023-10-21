@@ -144,4 +144,4 @@ The testing scope includes:
 - **Operating Systems:** Windows, macOS, iOS, Android
 
 ## 7. Conclusion
-This test plan outlines the testing objectives, scope, approach, and scenarios for the Productivity App. By following this plan, the QA team aims to validate the app's functionality, performance, security, scalability, usability, and compatibility, ensuring a high-quality user experience.
+This test plan outlines the testing objectives, scope, approach, and scenarios for the Productivity App. By following this plan, we aim to validate the app's functionality, performance, security, scalability, usability, and compatibility, ensuring a high-quality user experience.
