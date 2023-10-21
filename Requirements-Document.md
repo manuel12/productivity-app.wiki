@@ -7,24 +7,24 @@ The Productivity App is a web-based application designed to enhance users' produ
 
 ### 2.1 Todo Section
 **2.1.1 Todo List Functionality**
-* Users can add, edit, and delete tasks in the Todo section.
-* Tasks can be marked as complete, moving them to a completed tasks list.
-* Users can reorder tasks by dragging them up or down the list.
+* Users can add, edit, and delete todos in the Todo section.
+* Todos can be marked as complete, moving them to a completed todos list.
+* Users can reorder todos by dragging them up or down the list.
 
-**2.1.2 Task Statistics**
-* Display the number of completed tasks for the day.
-* Display the average number of completed tasks per day.
-* Show a percentage increase/decrease indicator comparing daily completed tasks to the average.
+**2.1.2 Todo Statistics**
+* Display the number of completed todos for the day.
+* Display the average number of completed todos per day.
+* Show a percentage increase/decrease indicator comparing daily completed todos to the average.
 
 **2.1.3 Percentage Steps Calculation**
 * Calculate percentage steps for comparison: 5%, 10%, 15%, 20%, 25%, 50%, 75%, 90%, 100%.
 
 ### 2.2 Dailies Section
 
-**2.2.1 Daily Tasks Management**
-* Users can add, complete, and view daily tasks.
-* Completed daily tasks are grayed out and reactivated at the start of the next day.
-* Display a streak counter indicating the number of consecutive days a daily task has been completed.
+**2.2.1 Daily Todos Management**
+* Users can add, complete, and view daily todos .
+* Completed daily todos  are grayed out and reactivated at the start of the next day.
+* Display a streak counter indicating the number of consecutive days a daily todo has been completed.
 
 ### 2.3 Learnings Section
 
@@ -51,7 +51,7 @@ The Productivity App is a web-based application designed to enhance users' produ
 * The app should be responsive, providing a seamless experience on various devices and screen sizes.
 
 ### 3.2 Security
-* User data, including tasks and learnings, should be securely stored and encrypted.
+* User data, including todos and learnings, should be securely stored and encrypted.
 * Users should be required to log in with secure authentication methods.
 
 ### 3.3 Scalability
