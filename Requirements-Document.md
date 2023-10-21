@@ -8,6 +8,8 @@ The Productivity App is a web-based application designed to enhance users' produ
 ### 2.1 Todo Section
 **2.1.1 Todo List Functionality**
 * Users can add, edit, and delete todos in the Todo section.
+* User can add todo by clicking on a "Add todo" button
+* User can add todo by pressing enter. 
 * Todos will have a 40 character limit. 
 * Todos can be marked as complete, moving them to a completed todos list.
 * Users can reorder todos by dragging them up or down the list.
