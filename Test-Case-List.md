@@ -3,50 +3,50 @@
 #### **Functional Testing:**
 
 **Todo Section:**
-1. **Add Task:**
-   - Verify a new task can be added to the Todo section.
-   - Validate the task appears in the task list.
+1. **Add Todo:**
+   - Verify a new todo can be added to the Todo section.
+   - Validate the todo appears in the todo list.
 
-2. **Edit Task:**
-   - Verify an existing task can be edited.
-   - Validate the task text updates correctly.
+2. **Edit Todo:**
+   - Verify an existing todo can be edited.
+   - Validate the todo text updates correctly.
 
-3. **Delete Task:**
-   - Verify a task can be deleted from the Todo section.
-   - Validate the task is removed from the task list.
+3. **Delete Todo:**
+   - Verify a todo can be deleted from the Todo section.
+   - Validate the todo is removed from the todo list.
 
-4. **Mark Task as Complete:**
-   - Verify a task can be marked as complete.
-   - Validate the task moves to the completed tasks list.
+4. **Mark Todo as Complete:**
+   - Verify a todo can be marked as complete.
+   - Validate the todo moves to the completed todos list.
 
-5. **Reorder Tasks:**
-   - Verify tasks can be reordered by dragging them up and down.
-   - Validate the tasks' order updates correctly.
+5. **Reorder Todos:**
+   - Verify todos can be reordered by dragging them up and down.
+   - Validate the todos' order updates correctly.
 
-6. **Task Statistics Display:**
-   - Verify the number of completed tasks for the day is displayed.
-   - Verify the average number of completed tasks per day is displayed.
-   - Verify the percentage increase/decrease indicator comparing daily completed tasks to the average is displayed.
+6. **Todo Statistics Display:**
+   - Verify the number of completed todos for the day is displayed.
+   - Verify the average number of completed todos per day is displayed.
+   - Verify the percentage increase/decrease indicator comparing daily completed todos to the average is displayed.
    
 7. **Percentage Steps Calculation:**
    - Verify the correct calculation of percentage steps for comparison: 5%, 10%, 15%, 20%, 25%, 50%, 75%, 90%, 100%.
 
 **Dailies Section:**
-1. **Add Daily Task:**
-   - Verify a new daily task can be added.
-   - Validate the task appears in the daily tasks list.
+1. **Add Daily Todo:**
+   - Verify a new daily todo can be added.
+   - Validate the todo appears in the daily todos list.
 
-2. **Complete Daily Task:**
-   - Verify a daily task can be marked as complete.
-   - Validate the task is grayed out and marked as completed.
+2. **Complete Daily Todo:**
+   - Verify a daily todo can be marked as complete.
+   - Validate the todo is grayed out and marked as completed.
 
 3. **Next Day Activation:**
-   - Verify completed daily tasks are reactivated at the start of the next day.
-   - Validate completed tasks become active again.
+   - Verify completed daily todos are reactivated at the start of the next day.
+   - Validate completed todos become active again.
 
 4. **Streak Counter:**
-   - Verify the streak counter updates correctly when a daily task is completed consecutively.
-   - Validate the streak counter resets when a daily task is missed.
+   - Verify the streak counter updates correctly when a daily todo is completed consecutively.
+   - Validate the streak counter resets when a daily todo is missed.
 
 **Learnings Section:**
 1. **Add Learning:**
@@ -78,7 +78,7 @@
 #### **Security Testing:**
 
 1. **Data Encryption:**
-   - Verify user data, including tasks and learnings, is securely stored and encrypted.
+   - Verify user data, including todos and learnings, is securely stored and encrypted.
    - Validate data cannot be accessed without proper authentication.
 
 #### **Scalability Testing:**
