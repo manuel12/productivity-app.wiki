@@ -5,6 +5,8 @@
 **Todo Section:**
 1. **Add Todo:**
    - Verify a new todo can be added to the Todo section.
+   - Verify user can add todo by clicking on a "Add todo" button.
+   - Verify user can add todo by pressing enter.
    - Validate the todo appears in the todo list.
    - Verify todos cannot be added with more than 40 characters.
 
