@@ -6,6 +6,8 @@
 1. **Add Todo:**
    - Verify a new todo can be added to the Todo section.
    - Validate the todo appears in the todo list.
+   - Verify todos cannot be added with more than 40 characters.
+
 
 2. **Edit Todo:**
    - Verify an existing todo can be edited.
