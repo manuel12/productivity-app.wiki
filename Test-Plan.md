@@ -1,5 +1,3 @@
-Certainly! Here's the updated test plan that includes the missing requirements related to Task Statistics and Percentage Steps Calculation.
-
 # Productivity App Test Plan
 
 ## 1. Introduction
