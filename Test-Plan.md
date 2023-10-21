@@ -108,9 +108,7 @@ The testing scope includes:
 
 2. **Responsiveness:**
    - Test the app's responsiveness on desktop, tablet, and mobile devices.
-   - Validate the user
-
- interface elements adjust correctly to different screen sizes.
+   - Validate the user interface elements adjust correctly to different screen sizes.
 
 ### 5.3 Security Testing
 1. **Data Encryption:**
