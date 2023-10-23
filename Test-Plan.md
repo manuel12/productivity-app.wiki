@@ -39,6 +39,7 @@ The testing scope includes:
 
 ### 5.1 Functional Testing
 #### Todo Section
+- Verify a heading with text "To Dos" is displayed on the todos section.
 1. **Add Todo:**
    - Verify a new todo can be added to the Todo section.
    - Verify user can add todo by clicking on a "Add todo" button.
