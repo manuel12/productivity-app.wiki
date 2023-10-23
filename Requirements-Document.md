@@ -7,6 +7,7 @@ The Productivity App is a web-based application designed to enhance users' produ
 
 ### 2.1 Todo Section
 **2.1.1 Todo List Functionality**
+* A heading with text "To Dos" is displayed in the Todo section.
 * Users can add, edit, and delete todos in the Todo section.
 * User can add todo by clicking on a "Add todo" button
 * User can add todo by pressing enter. 
