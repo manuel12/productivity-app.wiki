@@ -50,14 +50,19 @@ _**TODO:**_ add coding style conventions:
 
 ## End-to-end Tests:
 * We divide tests between UI and API tests by separating into folders `/ui` and `/api` respectively.
+
+### UI Tests:
 * For UI tests we name test files `<[(functionality|component)to test].cy.js>` so a test for Login functionality test file would be `login.cy.js` and a test for Post functionality would be `post.cy.js`.
+* For UI test cases are named using the `"should do X when input Y"` naming convention. So `"should login user when entering valid credentials"` for example.
+
+### API Tests:
 * For API tests we separate tests into CRUD actions. A test for Todo API endpoints would be:
   *  `create-todo.cy.js`.
   *  `read-todo.cy.js`.
   *  `update-todo.cy.js`.
   *  `delete-todo.cy.js`.
 
-* For UI test cases are named using the `"should do X when input Y"` naming convention. So `"should login user when entering valid credentials"` for example.
+
 * For API tests cases are named `"<HTTP method> /api/<modelNameInPlural>/:id - should <CRUD action> a <modelName>"`. For Todo API test cases:
   * `"POST - /api/todos/:id - should create a todo when requesting with valid data"`
   * `"GET - /api/todos/ - should retrieve all existing todos"`
