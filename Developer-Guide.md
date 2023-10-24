@@ -34,21 +34,36 @@ _**TODO:**_ add coding style conventions:
 * We name our database table fields camelcased: `date`, `title`, `locationName`, `imageUrl`, etc.
 
 ### Routers:
+* We create folders for different routes and give them model names: `/users`, `/todos`, `/events`, etc.
 * We name our routers `<[CRUD action of the router][modelName]Router>` when importing them on server/app.js. 
   A router to add a new user todo would be named  `createTodoRouter`. 
 * The exception is with _read_ actions: instead of calling a router say `readTodoRouter` to get all user's posts, it would be named `getTodoRouter`, so use _get_ instead.
-* We create folders for different routes and give them model names: `/users`, `/todos`, `/events`, etc.
-* We names router files `<[CRUD action of the router][modelName]>.js` so `getTodo.js` or `createTodo.js` or `updateTodo.js` or `deleteTodo.js`.
+* We names router files `<[CRUD action of the router][modelName]>.js` so:
+  * `getTodo.js`
+  * `createTodo.js` 
+  * `updateTodo.js`
+  * `deleteTodo.js`
 
 ### Endpoints:
-* We name endpoints `/api/[modelName]/[:id] (in case id required)` so for Learning models CRUD actions endpoints `/api/learning/:id` would be used.
+* We name endpoints `/api/[modelNameInPlural]/[:id] (in case id required)` so for Learning models CRUD actions endpoints `/api/learnings/:id` would be used.
 
 
 ## End-to-end Tests:
 * We divide tests between UI and API tests by separating into folders `/ui` and `/api` respectively.
-* We name test files `<[(functionality|component)to test][?-api].cy.js>` so a test for Login functionality test file would be `login.cy.js` and a test for Post functionality would be `post.cy.js` but a test for Post API endpoints would be `post-api.cy.js`.
+* For UI tests we name test files `<[(functionality|component)to test].cy.js>` so a test for Login functionality test file would be `login.cy.js` and a test for Post functionality would be `post.cy.js`.
+* For API tests we separate tests into CRUD actions. A test for Todo API endpoints would be:
+  *  `create-todo.cy.js`.
+  *  `read-todo.cy.js`.
+  *  `update-todo.cy.js`.
+  *  `delete-todo.cy.js`.
 
-* Test cases are named using the `"should do X when input Y"` naming convention. So `"should login user when entering valid credentials"` for example.
+* For UI test cases are named using the `"should do X when input Y"` naming convention. So `"should login user when entering valid credentials"` for example.
+* For API tests cases are named `"<HTTP method> /api/<modelNameInPlural>/:id - should <CRUD action> a <modelName>"`. For Todo API test cases:
+  * `"POST - /api/todos/:id - should create a todo when requesting with valid data"`
+  * `"GET - /api/todos/ - should retrieve all existing todos"`
+  * `"GET - /api/todos/:id - should retrieve a specific todo"`
+  * `"PATCH - /api/todos/:id - should update a specific todo"`
+  * `"DELETE - /api/todos/:id - should delete a specific todo"`
 
 
 
