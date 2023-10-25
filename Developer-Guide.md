@@ -36,14 +36,29 @@ _**TODO:**_ add coding style conventions:
 * We name CSS classes using the BEM naming convention in the following manner:
   * `Componenent__inner-element`: So that for the `Todo.css` the rule styling the _delete button_ would be written as `Todo__delete-button`.
 
+### Utils and API class:
+* We name function belonging to the API class (used to make requests to the backend API) <[action][modelName]> so:
+  * `getTodo`
+  * `getTodos`
+  * `addTodo`
+  * `editTodo`
+  * `deleteTodo`
+
 ## Back-end:
 
 ### Database:
-* We name our database tables with singular and uppercase names: `Todo`, `Daily`, `Learning`,  etc.
+* We name our database tables with singular and uppercase names: 
+  * `Todo`
+  * `Daily`
+  * `Learning`
 * We name our database table fields camelcased: `date`, `title`, `locationName`, `imageUrl`, etc.
 
 ### Routers:
-* We create folders for different routes and give them model names: `/users`, `/todos`, `/events`, etc.
+* We create folders for different routes and give them model names: 
+  * `/users`
+  * `/todos`
+  * `/events`
+
 * We name our routers `<[CRUD action of the router][modelName]Router>` when importing them on server/app.js. 
   A router to add a new user todo would be named  `createTodoRouter`. 
 * The exception is with _read_ actions: instead of calling a router say `readTodoRouter` to get all user's posts, it would be named `getTodoRouter`, so use _get_ instead.
