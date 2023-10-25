@@ -98,6 +98,9 @@
    - Verify a draft blog post can be published.
    - Validate the post is visible publicly.
 
+#### **API Testing:**
+**Todo Section:**
+
 #### **Performance Testing:**
 
 1. **Loading Time:**
