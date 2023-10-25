@@ -38,7 +38,6 @@
    - Validate the todo appears in the todo list.
    - Verify todos cannot be added with more than 40 characters.
 
-
 2. **Edit Todo:**
    - Verify an existing todo can be edited.
    - Validate the todo text updates correctly.
@@ -100,6 +99,18 @@
 
 #### **API Testing:**
 **Todo Section:**
+1. **Create Todo:**
+   - Verify a todo is created when requesting with valid data
+
+2. **Read Todo:**
+   - Verify all existing todos can be retrieved
+   - Verify a specific todo can be retrieved
+
+3. **Update Todo:**
+   - Verify a specific todo can be updated
+
+4. **Delete Todo:**
+   - Verify a  specific todo can be deleted
 
 #### **Performance Testing:**
 
