@@ -3,12 +3,21 @@
 ## Our stack is:
 
 ### Front-end:
+* JavaScript/TypeScript
+* React
+* FontAwesome
+* Chart.js
+* ESlint
 
 ### Back-end:
-
+* JavaScript/TypeScript
+* Express
+* Sqlite3
 
 ### Tests:
-
+* JavaScript/TypeScript
+* Cypress
+* Cypress Image Snapshot
 
 
 # Coding Style and Naming Conventions
