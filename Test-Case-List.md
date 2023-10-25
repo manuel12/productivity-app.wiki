@@ -20,7 +20,7 @@
 | 13           | Validate the todos' order updates correctly.                            | should validate the todos' order updates correctly          | ✅          |
 | 14           | Verify the number of completed todos for the day is displayed.          | should display the number of completed todos for the day    | ✅          |
 | 15           | Verify the average number of completed todos per day is displayed.      | should display the average number of completed todos per day | ✅          |
-| 16           | Verify the percentage increase/decrease indicator comparing daily completed todos to the average is displayed. | should display the percentage increase/decrease indicator comparing daily completed todos to the average | No          |
+| 16           | Verify the percentage increase/decrease indicator comparing daily completed todos to the average is displayed. | should display the percentage increase/decrease indicator comparing daily completed todos to the average | ✅          |
 | 17           | Verify the correct calculation of percentage steps for comparison: 5%, 10%, 15%, 20%, 25%, 50%, 75%, 90%, 100%. | should calculate percentage steps for comparison: 5%, 10%, 15%, 20%, 25%, 50%, 75%, 90%, 100% | No          |
 
 
