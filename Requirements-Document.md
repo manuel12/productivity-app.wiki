@@ -52,7 +52,7 @@ The Productivity App is a web-based application designed to enhance users' produ
 ### Components
 
 **Todo Section**
-* A h1 heading with text "To Dos" is displayed in the Todo section.
+* A h1 heading with text "To Dos".
 * The 3 statistics blocks have text "Completed todos:", "Avg daily completed todos:" and "Percentage difference:" respectively.
 * The input should have placeholder text "Add new todos...".
 * The button should  have text "Add Todo".
