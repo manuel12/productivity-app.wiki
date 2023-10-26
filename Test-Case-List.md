@@ -36,26 +36,23 @@
    - Validate the todo appears in the todo list.
    - ✅ Verify todos cannot be added with more than 40 characters.
 
-2. **Edit Todo:**
-   - Verify an existing todo can be edited.
-   - Validate the todo text updates correctly.
+2. **Edit Todo:** [Automated Test Cases](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/edit-todo.cy.js)
+   - ✅ Verify an existing todo can be edited and updates correctly.
 
-3. **Delete Todo:**
-   - Verify a todo can be deleted from the Todo section.
-   - Validate the todo is removed from the todo list.
+3. **Delete Todo:** [Automated Test Cases](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/delete-todo.cy.js)
+   - ✅ Verify a todo can be deleted and removed from the todo list.
 
 4. **Mark Todo as Complete:**
-   - Verify a todo can be marked as complete.
-   - Validate the todo moves to the completed todos list.
+   - ✅ Verify a todo can be marked as complete.
+   - Verify the todo moves to the completed todo list.
 
 5. **Reorder Todos:**
-   - Verify todos can be reordered by dragging them up and down.
-   - Validate the todos' order updates correctly.
+   - ✅ Verify todos can be reordered by dragging them up and down and the order updates correctly.
 
 6. **Todo Statistics Display:**
-   - Verify the number of completed todos for the day is displayed.
+   - ✅ Verify the number of completed todos for the day is displayed.
    - Verify the average number of completed todos per day is displayed.
-   - Verify the percentage increase/decrease indicator comparing daily completed todos to the average is displayed.
+   - ✅ Verify the percentage increase/decrease indicator for completed todos is displayed.
    
 7. **Percentage Steps Calculation:**
    - Verify the correct calculation of percentage steps for comparison: 5%, 10%, 15%, 20%, 25%, 50%, 75%, 90%, 100%.
