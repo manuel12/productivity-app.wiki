@@ -96,6 +96,14 @@
    - ✅ Verify deleting a todo subtracts -1 to the current number of todos.
    - ✅ Verify a todo is not deleted when requesting with invalid id.
 
+#### **Components:**
+
+**Todo Section:**
+- Verify an h1 heading with the text "To Dos" is displayed.
+- Verify the 3 statistics block display the texts "Completed todos:" "Avg daily completed todos:" and "Percentage difference:" respectively.
+- Verify the input has placeholder text "Add new todos...".
+- Verify the button has text "Add Todo".
+
 #### **Performance Testing:**
 
 1. **Loading Time:**
