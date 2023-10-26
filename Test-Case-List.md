@@ -77,29 +77,24 @@
    - ✅ Verify created todo properties have correct type.  
    - ✅ Verify created todo has last id on response.
    - ✅ Verify creating a todo add +1 to the current number of todos.
-
-
-   (NEW)
-   - Verify a todo is not created with invalid data.
+   - ✅ Verify a todo is not created with invalid data.
 
 2. **Read Todo:**
-   - Verify all existing todos can be retrieved.
-   - Verify a specific todo can be retrieved.
-   - Verify returned todos have completed and description properties.
-   - Verify returned todos have the correct type.
+   - ✅ Verify all existing todos can be retrieved.
+   - ✅ Verify a specific todo can be retrieved.
+   - ✅ Verify returned todos have completed and description properties.
+   - ✅ Verify returned todos have the correct type.
 
 3. **Update Todo:**
-   - Verify a specific todo can be updated.
-   
-   (NEW)
-   - Verify a todo is not updated with invalid data.
+   - ✅ Verify a specific todo can be updated when requesting with valid data.
+   - ✅ Verify a todo is not updated with invalid data.
+   - ✅ Verify a todo is not updated when requesting with invalid id.
 
 4. **Delete Todo:**
-   - Verify a  specific todo can be deleted.
-   - Verify the id returned is the id from the deleted todo.
-   
-   (NEW)
-   - Verify a todo is not deleted with invalid data.
+   - ✅ Verify a specific todo can be deleted when requesting with valid id.
+   - ✅ Verify the id returned is the id from the deleted todo.
+   - ✅ Verify deleting a todo subtracts -1 to the current number of todos.
+   - ✅ Verify a todo is not deleted when requesting with invalid id.
 
 #### **Performance Testing:**
 
