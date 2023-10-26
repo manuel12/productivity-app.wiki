@@ -1,28 +1,5 @@
 ### Test Case Table
 
-
-| Test Case ID | Test Case Description                                                  | Cypress Test Case Name                                        | Implemented |
-|--------------|------------------------------------------------------------------------|--------------------------------------------------------------|-------------|
-| 0 | Verify a heading with text "To Dos" is displayed on the todos section. | should display a heading with text "To Dos" in the todo section | No
-| 1            | Verify a new todo can be added to the Todo section.                    | should add todo when clicking Add todo button               | ✅          |
-| 2            | Verify user can add todo by clicking on "Add todo" button.             | should add todo by clicking on "Add todo" button            | ✅          |
-| 3            | Verify user can add todo by pressing enter.                             | should add todo by pressing enter                           | ✅          |
-| 4            | Validate the todo appears in the todo list.                            | should validate the todo appears in the todo list          | No          |
-| 5            | Verify todos cannot be added with more than 40 characters.              | should not add todo with more than 40 characters           | ✅          |
-| 6            | Verify an existing todo can be edited.                                  | should edit an existing todo and update it correctly        | ✅          |
-| 7            | Validate the todo text updates correctly.                               | should validate the todo text updates correctly             | ✅          |
-| 8            | Verify a todo can be deleted from the Todo section.                    | should delete a todo and remove it from the todo list      | ✅         |
-| 9            | Validate the todo is removed from the todo list.                        | should validate the todo is removed from the todo list      | ✅         |
-| 10           | Verify a todo can be marked as complete.                                 | should mark a todo as complete and move it to completed todos list | ✅          |
-| 11           | Validate the todo moves to the completed todos list.                    | should validate the todo moves to the completed todos list  | No         |
-| 12           | Verify todos can be reordered by dragging them up and down.             | should reorder todos by dragging them up and down          | ✅          |
-| 13           | Validate the todos' order updates correctly.                            | should validate the todos' order updates correctly          | ✅          |
-| 14           | Verify the number of completed todos for the day is displayed.          | should display the number of completed todos for the day    | ✅          |
-| 15           | Verify the average number of completed todos per day is displayed.      | should display the average number of completed todos per day | ✅          |
-| 16           | Verify the percentage increase/decrease indicator comparing daily completed todos to the average is displayed. | should display the percentage increase/decrease indicator comparing daily completed todos to the average | ✅          |
-| 17           | Verify the correct calculation of percentage steps for comparison: 5%, 10%, 15%, 20%, 25%, 50%, 75%, 90%, 100%. | should calculate percentage steps for comparison: 5%, 10%, 15%, 20%, 25%, 50%, 75%, 90%, 100% | No          |
-
-
 ### Test Case List
 ✅ = Automated Test Case implemented
 #### **Functional Testing:**
