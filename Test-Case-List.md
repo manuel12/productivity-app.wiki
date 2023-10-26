@@ -27,7 +27,7 @@
 
 #### **Functional Testing:**
 
-**[Todo Section:](https://github.com/manuel12/productivity-app/wiki/Requirements-Document#21-todo-section)**
+**Todo Section:** [Functional Requirements](https://github.com/manuel12/productivity-app/wiki/Requirements-Document#21-todo-section) | [Automated Test Cases](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/add-todo.cy.js)
 - Verify a heading with text "To Dos" is displayed on the todos section.
 
 1. **Add Todo:**
