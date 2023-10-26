@@ -34,7 +34,7 @@ _**TODO:**_ add coding style conventions:
 ### CSS:
 * We name CSS files the same as the component they belong to so the CSS file for the `Todo.jsx` component would be `Todo.css`.
 * We name CSS classes using the BEM naming convention in the following manner:
-  * `Componenent__inner-element`: So that for the `Todo.css` the rule styling the _delete button_ would be written as `Todo__delete-button`.
+  * `.Componenent__inner-element`: So that for the `Todo.css` the rule styling the _delete button_ would be written as `.Todo__delete-button`.
 
 ### Utils and API class:
 * We name function belonging to the API class (used to make requests to the backend API) <[action][modelName]> so:
