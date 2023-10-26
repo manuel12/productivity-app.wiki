@@ -61,9 +61,9 @@ _**TODO:**_ add coding style conventions:
 
 * We name our routers `<[CRUD action of the router][modelName]Router>` when importing them on server/app.js. 
   A router to add a new user todo would be named  `createTodoRouter`. 
-* The exception is with _read_ actions: instead of calling a router say `readTodoRouter` to get all user's posts, it would be named `getTodoRouter`, so use _get_ instead.
 * We names router files `<[CRUD action of the router][modelName]>.js` so:
-  * `getTodo.js`
+  * `readTodo.js`
+  * `readTodos.js`
   * `createTodo.js` 
   * `updateTodo.js`
   * `deleteTodo.js`
