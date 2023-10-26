@@ -106,7 +106,6 @@
    - Verify created todo returns last id.
 
    (NEW)
-
    - Verify a todo is not created with invalid data.
 
 2. **Read Todo:**
@@ -117,12 +116,16 @@
 
 3. **Update Todo:**
    - Verify a specific todo can be updated.
-
+   
+   (NEW)
    - Verify a todo is not updated with invalid data.
 
 4. **Delete Todo:**
    - Verify a  specific todo can be deleted.
    - Verify the id returned is the id from the deleted todo.
+   
+   (NEW)
+   - Verify a todo is not deleted with invalid data.
 
 #### **Performance Testing:**
 
