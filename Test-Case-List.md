@@ -101,27 +101,27 @@
 **Todo Section:**
 1. **Create Todo:**
    - Verify a todo is created when requesting with valid data.
-
-   (NEW)
    - Verify created todo properties have correct type.
    - Verify creating a todo add +1 to the current number of todos.
    - Verify created todo returns last id.
 
+   (NEW)
+
+   - Verify a todo is not created with invalid data.
+
 2. **Read Todo:**
    - Verify all existing todos can be retrieved.
    - Verify a specific todo can be retrieved.
-
-   (NEW)
    - Verify returned todos have completed and description properties.
    - Verify returned todos have the correct type.
 
 3. **Update Todo:**
    - Verify a specific todo can be updated.
 
+   - Verify a todo is not updated with invalid data.
+
 4. **Delete Todo:**
    - Verify a  specific todo can be deleted.
-   
-   (NEW)
    - Verify the id returned is the id from the deleted todo.
 
 #### **Performance Testing:**
