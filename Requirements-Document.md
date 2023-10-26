@@ -7,7 +7,6 @@ The Productivity App is a web-based application designed to enhance users' produ
 
 ### 2.1 Todo Section
 **2.1.1 Todo List Functionality**
-* A heading with text "To Dos" is displayed in the Todo section.
 * Users can add, edit, and delete todos in the Todo section.
 * User can add todo by clicking on a "Add todo" button
 * User can add todo by pressing enter. 
@@ -49,6 +48,14 @@ The Productivity App is a web-based application designed to enhance users' produ
 * Posts can be saved as drafts or published publicly.
 
 ## 3. Non-Functional Requirements
+
+### 3.1 Components
+
+**Todo Section**
+* A heading with text "To Dos" is displayed in the Todo section.
+* The 3 statistics blocks have text "Completed todos:", "Avg daily completed todos:" and "Percentage difference:" reespectively.
+* The input should have placeholder text "Add new todos...".
+* The button should  have text "Add Todo".
 
 ### 3.1 Performance
 * The application should load within 3 seconds on standard internet connections.
