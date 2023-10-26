@@ -42,19 +42,19 @@
 3. **Delete Todo:** [Automated Test Cases](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/delete-todo.cy.js)
    - ✅ Verify a todo can be deleted and removed from the todo list.
 
-4. **Mark Todo as Complete:**
+4. **Mark Todo as Complete:** [Automated Test Cases](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/complete-todo.cy.js)
    - ✅ Verify a todo can be marked as complete.
    - Verify the todo moves to the completed todo list.
 
-5. **Reorder Todos:**
+5. **Reorder Todos:** [Automated Test Cases](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/reorder-todo.cy.js)
    - ✅ Verify todos can be reordered by dragging them up and down and the order updates correctly.
 
-6. **Todo Statistics Display:**
+6. **Todo Statistics Display:** [Automated Test Cases](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/statistics-display.cy.js)
    - ✅ Verify the number of completed todos for the day is displayed.
    - Verify the average number of completed todos per day is displayed.
    - ✅ Verify the percentage increase/decrease indicator for completed todos is displayed.
    
-7. **Percentage Steps Calculation:**
+7. **Percentage Steps Calculation:** [Automated Test Cases](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/statistics-display.cy.js)
    - Verify the correct calculation of percentage steps for comparison: 5%, 10%, 15%, 20%, 25%, 50%, 75%, 90%, 100%.
 
 **Dailies Section:**
