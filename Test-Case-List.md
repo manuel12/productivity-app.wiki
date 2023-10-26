@@ -28,7 +28,7 @@
 
 #### **Functional Testing:**
 
-**Todo Section:**
+**[TodoSection:](https://github.com/manuel12/productivity-app/wiki/Requirements-Document#21-todo-section)**
 - Verify a heading with text "To Dos" is displayed on the todos section.
 
 1. **Add Todo:**
