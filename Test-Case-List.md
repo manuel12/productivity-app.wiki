@@ -100,9 +100,9 @@
 
 **Todo Section:**
 - Verify an h1 heading with the text "To Dos" is displayed.
-- Verify the first statistics block displays the text "Completed todos:" 
-- Verify the second statistics block displays the text "Avg daily completed todos:"
-- Verify the third statistics block displays the text "Percentage difference:" respectively.
+- Verify the first statistics block displays the text "Completed todos:".
+- Verify the second statistics block displays the text "Avg daily completed todos:".
+- Verify the third statistics block displays the text "Percentage difference:".
 - Verify the input has placeholder text "Add new todos...".
 - Verify the button has text "Add Todo".
 
