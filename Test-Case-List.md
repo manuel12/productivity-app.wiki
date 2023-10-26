@@ -73,9 +73,11 @@
 **Todo Section:**
 1. **Create Todo:**
    - Verify a todo is created when requesting with valid data.
-   - Verify created todo properties have correct type.
+   - Verify created todo has correct success message on response.
+   - Verify created todo properties have correct type.  
+   - Verify created todo has last id on response.
    - Verify creating a todo add +1 to the current number of todos.
-   - Verify created todo returns last id.
+
 
    (NEW)
    - Verify a todo is not created with invalid data.
