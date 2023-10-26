@@ -5,12 +5,11 @@
 #### **Functional Testing:**
 
 **Todo Section:** [Functional Requirements](https://github.com/manuel12/productivity-app/wiki/Requirements-Document#21-todo-section)
-- Verify a heading with text "To Dos" is displayed on the todos section.
 
 1. **Add Todo:**  [(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/add-todo.cy.js)
    - ✅ Verify user can add todo by clicking on a "Add todo" button.
    - ✅ Verify user can add todo by pressing enter.
-   - Validate the todo appears in the todo list.
+   - Verify the todo appears in the todo list.
    - ✅ Verify todos cannot be added with more than 40 characters.
 
 2. **Edit Todo:** [(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/edit-todo.cy.js)
