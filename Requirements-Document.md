@@ -49,7 +49,7 @@ The Productivity App is a web-based application designed to enhance users' produ
 
 ## 3. Non-Functional Requirements
 
-### 3.1 Components
+### Components
 
 **Todo Section**
 * A heading with text "To Dos" is displayed in the Todo section.
