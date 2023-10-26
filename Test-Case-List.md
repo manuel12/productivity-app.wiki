@@ -32,7 +32,6 @@
 - Verify a heading with text "To Dos" is displayed on the todos section.
 
 1. **Add Todo:**
-   - Verify a new todo can be added.
    - Verify user can add todo by clicking on a "Add todo" button.
    - Verify user can add todo by pressing enter.
    - Validate the todo appears in the todo list.
