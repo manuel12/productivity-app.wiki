@@ -1,7 +1,6 @@
 ### Test Case Table
 
 
-
 | Test Case ID | Test Case Description                                                  | Cypress Test Case Name                                        | Implemented |
 |--------------|------------------------------------------------------------------------|--------------------------------------------------------------|-------------|
 | 0 | Verify a heading with text "To Dos" is displayed on the todos section. | should display a heading with text "To Dos" in the todo section | No
