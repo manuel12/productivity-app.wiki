@@ -98,7 +98,7 @@
 
 #### **Components:**
 
-**Todo Section:**
+**Todo Section:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/component/todo/TodoPage.cy.js)
 - ✅ Verify an h1 heading with the text "To Dos" is displayed.
 - ✅ Verify the first statistics block displays the text "Completed todos:".
 - ✅ Verify the second statistics block displays the text "Avg daily completed todos:".
