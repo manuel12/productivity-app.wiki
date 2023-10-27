@@ -56,7 +56,7 @@
    - ✅ Verify completed daily todos are reactivated at the start of the next day
 
 6. **Streak Counter:**
-   - Verify the streak counter updates correctly when a daily todo is completed consecutively.
+   - ✅ Verify the streak counter updates correctly when a daily todo is completed consecutively.
    - Validate the streak counter resets when a daily todo is missed.
 
 **Learnings Section:**
