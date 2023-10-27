@@ -50,11 +50,11 @@
 
 4. **Complete Daily Todo:**
    - Verify a daily todo can be marked as complete.
-   - Validate the todo is grayed out and marked as completed.
+   - Verify the todo is grayed out and marked as completed.
 
 5. **Next Day Activation:**
    - Verify completed daily todos are reactivated at the start of the next day.
-   - Validate completed todos become active again.
+   - Verify completed todos become active again.
 
 6. **Streak Counter:**
    - Verify the streak counter updates correctly when a daily todo is completed consecutively.
@@ -63,20 +63,20 @@
 **Learnings Section:**
 1. **Add Learning:**
    - Verify a new learning can be added.
-   - Validate the learning appears in the learnings table.
+   - Verify the learning appears in the learnings table.
 
 2. **Ordering of Learnings:**
    - Verify learnings are ordered based on the number of occurrences.
-   - Validate most repeated learnings appear first.
+   - Verify most repeated learnings appear first.
 
 **Blog Section:**
 1. **Write a Blog Post:**
    - Verify a user can create and save a new blog post.
-   - Validate the post appears in the drafts section.
+   - Verify the post appears in the drafts section.
 
 2. **Publish a Blog Post:**
    - Verify a draft blog post can be published.
-   - Validate the post is visible publicly.
+   - Verify the post is visible publicly.
 
 #### **API Testing:**
 **Todo Section:**
