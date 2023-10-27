@@ -53,8 +53,7 @@
    - Verify the todo is grayed out and marked as completed.
 
 5. **Next Day Activation:**
-   - Verify completed daily todos are reactivated at the start of the next day.
-   - Verify completed todos become active again.
+   - Verify completed daily todos are reactivated at the start of the next day
 
 6. **Streak Counter:**
    - Verify the streak counter updates correctly when a daily todo is completed consecutively.
