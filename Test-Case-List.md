@@ -49,7 +49,7 @@
    - ✅ Verify a daily todo can be deleted and removed from the todo list.
 
 4. **Complete Daily Todo:**
-   - Verify a daily todo can be marked as complete.
+   - ✅ Verify a daily todo can be marked as complete.
    - Verify the todo is grayed out and marked as completed.
 
 5. **Next Day Activation:**
