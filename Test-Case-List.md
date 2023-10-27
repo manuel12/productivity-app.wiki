@@ -91,7 +91,6 @@
 
 4. **Delete Todo:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/delete-todo.cy.js)
    - ✅ Verify a specific todo can be deleted when requesting with valid id.
-   - ✅ Verify the id returned is the id from the deleted todo.
    - ✅ Verify deleting a todo subtracts -1 to the current number of todos.
    - ✅ Verify a todo is not deleted when requesting with invalid id.
 
