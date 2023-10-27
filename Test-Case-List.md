@@ -57,7 +57,7 @@
 
 6. **Streak Counter:**
    - ✅ Verify the streak counter updates correctly when a daily todo is completed consecutively.
-   - Validate the streak counter resets when a daily todo is missed.
+   - Verify the streak counter resets when a daily todo is missed.
 
 **Learnings Section:**
 1. **Add Learning:**
@@ -120,13 +120,13 @@
 
 2. **Responsiveness:**
    - Test the app's responsiveness on desktop, tablet, and mobile devices.
-   - Validate the user interface elements adjust correctly to different screen sizes.
+   - Verify the user interface elements adjust correctly to different screen sizes.
 
 #### **Security Testing:**
 
 1. **Data Encryption:**
    - Verify user data, including todos and learnings, is securely stored and encrypted.
-   - Validate data cannot be accessed without proper authentication.
+   - Verify data cannot be accessed without proper authentication.
 
 #### **Scalability Testing:**
 
@@ -138,21 +138,21 @@
 
 1. **User Interface Intuitiveness:**
    - Evaluate the intuitiveness of the user interface.
-   - Validate that users can easily navigate through different sections of the app.
+   - Verify that users can easily navigate through different sections of the app.
 
 2. **Clear Instructions and Tooltips:**
    - Verify the presence of clear instructions and tooltips for features.
-   - Validate that users can understand the functionality of different elements.
+   - Verify that users can understand the functionality of different elements.
 
 #### **Compatibility Testing:**
 
 1. **Browser Compatibility:**
    - Test the app on Chrome, Firefox, and Safari browsers.
-   - Validate that all features work as expected without any layout or functionality issues.
+   - Verify that all features work as expected without any layout or functionality issues.
 
 2. **Device Compatibility:**
    - Test the app on desktop, tablet, and mobile devices.
-   - Validate that the app is usable and responsive on different devices.
+   - Verify that the app is usable and responsive on different devices.
 
 --- 
 
