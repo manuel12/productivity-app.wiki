@@ -7,10 +7,11 @@
 **Todo Section:** [Functional Requirements](https://github.com/manuel12/productivity-app/wiki/Requirements-Document#21-todo-section)
 
 1. **Add Todo:**  [(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/add-todo.cy.js)
-   - ✅ Verify user can add todo by clicking on a "Add todo" button.
-   - ✅ Verify user can add todo by pressing enter.
-   - Verify the todo appears in the todo list.
+   - ✅ Verify a todo can be added by writing on input and clicking on a "Add todo" button.
+   - ✅ Verify a todo can be added by writing on input and pressing enter key.
+   - Verify the todo appears correctly on the list.
    - ✅ Verify todos cannot be added with more than 40 characters.
+   - Verify todos cannot be added with when leaving the input empty.
 
 2. **Edit Todo:** [(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/edit-todo.cy.js)
    - ✅ Verify an existing todo can be edited and updates correctly.
@@ -35,18 +36,27 @@
 
 **Dailies Section:**
 1. **Add Daily Todo:**
-   - Verify a new daily todo can be added.
-   - Validate the todo appears in the daily todos list.
+   - Verify a daily todo can be added by writing on input and clicking the Add Todo button.
+   - Verify a daily todo can be added by writing on input and pressing enter key.
+   - Verify the daily todo appears correctly on the list.
+   - Verify daily todos cannot be added with more than 40 characters.
+   - Verify daily todos cannot be added with when leaving the input empty.
 
-2. **Complete Daily Todo:**
+2. **Edit Daily Todo:**
+   - Verify an existing daily todo can be edited and updates correctly.
+
+3. **Delete Daily Todo:**
+   - Verify a daily todo can be deleted and removed from the todo list.
+
+4. **Complete Daily Todo:**
    - Verify a daily todo can be marked as complete.
    - Validate the todo is grayed out and marked as completed.
 
-3. **Next Day Activation:**
+5. **Next Day Activation:**
    - Verify completed daily todos are reactivated at the start of the next day.
    - Validate completed todos become active again.
 
-4. **Streak Counter:**
+6. **Streak Counter:**
    - Verify the streak counter updates correctly when a daily todo is completed consecutively.
    - Validate the streak counter resets when a daily todo is missed.
 
