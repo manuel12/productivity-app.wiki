@@ -36,17 +36,17 @@
 
 **Dailies Section:**
 1. **Add Daily Todo:**
-   - Verify a daily todo can be added by writing on input and clicking the Add Todo button.
-   - Verify a daily todo can be added by writing on input and pressing enter key.
-   - Verify the daily todo appears correctly on the list.
-   - Verify daily todos cannot be added with more than 40 characters.
-   - Verify daily todos cannot be added with when leaving the input empty.
+   - ✅ Verify a daily todo can be added by writing on input and clicking the Add Todo button.
+   - ✅ Verify a daily todo can be added by writing on input and pressing enter key.
+   - ✅ Verify the daily todo appears correctly on the list.
+   - ✅ Verify daily todos cannot be added with more than 40 characters.
+   - ✅ Verify daily todos cannot be added with when leaving the input empty.
 
 2. **Edit Daily Todo:**
-   - Verify an existing daily todo can be edited and updates correctly.
+   - ✅ Verify an existing daily todo can be edited and updates correctly.
 
 3. **Delete Daily Todo:**
-   - Verify a daily todo can be deleted and removed from the todo list.
+   - ✅ Verify a daily todo can be deleted and removed from the todo list.
 
 4. **Complete Daily Todo:**
    - Verify a daily todo can be marked as complete.
