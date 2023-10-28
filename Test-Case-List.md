@@ -50,7 +50,7 @@
 
 4. **Complete Daily Todo:**
    - ✅ Verify a daily todo can be marked as complete.
-   - Verify the todo is grayed out and marked as completed.
+   - ✅ Verify a daily todo text gets a line-though when marked as completed.
 
 5. **Next Day Activation:**
    - ✅ Verify completed daily todos are reactivated at the start of the next day
