@@ -57,7 +57,7 @@
 
 6. **Streak Counter:**
    - ✅ Verify the streak counter updates correctly when a daily todo is completed consecutively.
-   - Verify the streak counter resets when a daily todo is missed.
+   - ✅ Verify the streak counter resets to 0 when a daily todo is not completed for more than 1 day.
 
 **Learnings Section:**
 1. **Add Learning:**
