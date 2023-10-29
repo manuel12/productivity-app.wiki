@@ -13,7 +13,7 @@ The Productivity App is a web-based application designed to enhance users' produ
 * Todos will have a 40 character limit. 
 * Todos can be marked as complete, moving them to a completed todos list.
 * Users can reorder todos by dragging them up or down the list.
-* Added edited and deleted todos persists after a page reload.
+* Added, edited and deleted todos persists after a page reload.
 
 **2.1.2 Todo Statistics**
 * Display the number of completed todos for the day.
@@ -29,7 +29,7 @@ The Productivity App is a web-based application designed to enhance users' produ
 * Users can add, edit and delete, and view daily todos .
 * Completed daily todos  are grayed out and reactivated at the start of the next day.
 * Display a streak counter indicating the number of consecutive days a daily todo has been completed.
-* Added edited and deleted daily todos persists after a page reload.
+* Added, edited and deleted daily todos persists after a page reload.
 
 ### 2.3 Learnings Section
 
