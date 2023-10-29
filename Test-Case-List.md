@@ -35,27 +35,27 @@
    - Verify the correct calculation of percentage steps for comparison: 5%, 10%, 15%, 20%, 25%, 50%, 75%, 90%, 100%.
 
 **Dailies Section:**
-1. **Add Daily Todo:**
+1. **Add Daily Todo:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/add-daily-todo.cy.js)
    - ✅ Verify a daily todo can be added by writing on input and clicking the Add Todo button.
    - ✅ Verify a daily todo can be added by writing on input and pressing enter key.
    - ✅ Verify the daily todo appears correctly on the list.
    - ✅ Verify daily todos cannot be added with more than 40 characters.
    - ✅ Verify daily todos cannot be added with when leaving the input empty.
 
-2. **Edit Daily Todo:**
+2. **Edit Daily Todo:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/edit-daily-todo.cy.js)
    - ✅ Verify an existing daily todo can be edited and updates correctly.
 
-3. **Delete Daily Todo:**
+3. **Delete Daily Todo:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/delete-daily-todo.cy.js)
    - ✅ Verify a daily todo can be deleted and removed from the todo list.
 
-4. **Complete Daily Todo:**
+4. **Complete Daily Todo:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/complete-daily-todo.cy.js)
    - ✅ Verify a daily todo can be marked as complete.
    - ✅ Verify a daily todo text gets a line-though when marked as completed.
 
-5. **Next Day Activation:**
+5. **Next Day Activation:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/next-day-activation.cy.js)
    - ✅ Verify completed daily todos are reactivated at the start of the next day
 
-6. **Streak Counter:**
+6. **Streak Counter:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/streak-counter.cy.js)
    - ✅ Verify the streak counter updates correctly when a daily todo is completed consecutively.
    - ✅ Verify the streak counter resets to 0 when a daily todo is not completed for more than 1 day.
 
