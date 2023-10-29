@@ -88,7 +88,7 @@
    - Verify a draft blog post can be published.
    - Verify the post is visible publicly.
 
-#### **API Testing:**
+## **API Testing:**
 **Todo Section:**
 1. **Create Todo:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/create-todo.cy.js)
    - ✅ Verify a todo is created when requesting with valid data.
