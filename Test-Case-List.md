@@ -9,10 +9,10 @@
 1. **Add Todo:**  [(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/add-todo.cy.js)
    - ✅ Verify a todo can be added by writing on input and clicking on a "Add todo" button.
    - ✅ Verify a todo can be added by writing on input and pressing enter key.
-   - Verify the todo appears correctly on the list.
-   - Verify added todos persist after page reload.
+   - ✅ Verify the todo appears correctly on the list.
+   - ✅ Verify added todos persist after page reload.
    - ✅ Verify todos cannot be added with more than 40 characters.
-   - Verify todos cannot be added with when leaving the input empty.
+   - ✅ Verify todos cannot be added with when leaving the input empty.
 
 2. **Edit Todo:** [(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/edit-todo.cy.js)
    - ✅ Verify an existing todo can be edited and updates correctly.
