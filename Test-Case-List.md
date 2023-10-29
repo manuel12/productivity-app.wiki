@@ -124,7 +124,7 @@
 - ✅ Verify the input has placeholder text "Add new todos...".
 - ✅ Verify the button has text "Add Todo".
 
-#### **Performance Testing:**
+## **Performance Testing:**
 
 1. **Loading Time:**
    - Measure and validate the app's loading time on standard internet connections (should load within 3 seconds).
@@ -139,13 +139,13 @@
    - Verify user data, including todos and learnings, is securely stored and encrypted.
    - Verify data cannot be accessed without proper authentication.
 
-#### **Scalability Testing:**
+## **Scalability Testing:**
 
 1. **Concurrency Test:**
    - Simulate a load of 10,000 concurrent users.
    - Verify the app's performance and responsiveness under high load.
 
-#### **Usability Testing:**
+## **Usability Testing:**
 
 1. **User Interface Intuitiveness:**
    - Evaluate the intuitiveness of the user interface.
@@ -155,7 +155,7 @@
    - Verify the presence of clear instructions and tooltips for features.
    - Verify that users can understand the functionality of different elements.
 
-#### **Compatibility Testing:**
+## **Compatibility Testing:**
 
 1. **Browser Compatibility:**
    - Test the app on Chrome, Firefox, and Safari browsers.
