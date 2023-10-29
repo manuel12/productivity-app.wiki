@@ -16,11 +16,11 @@
 
 2. **Edit Todo:** [(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/edit-todo.cy.js)
    - ✅ Verify an existing todo can be edited and updates correctly.
-   - Verify edited todos persist after page reload.
+   - ✅ Verify edited todos persist after page reload.
 
 3. **Delete Todo:** [(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/delete-todo.cy.js)
    - ✅ Verify a todo can be deleted and removed from the todo list.
-   - Verify deleted todos persist after page reload.
+   - ✅ Verify deleted todos persist after page reload.
 
 4. **Mark Todo as Complete:** [(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/complete-todo.cy.js)
    - ✅ Verify a todo can be marked as complete.
