@@ -15,8 +15,7 @@ The Productivity App is a web-based application designed to enhance users' produ
 * Todos can be marked as complete, moving them to a completed todos list.
 * Users can reorder todos by dragging them up or down the list.
 * Reordered todos persists after a page reload.
-
-
+* Users can edit a todos description after re-ordering.
 
 **2.1.2 Todo Statistics**
 * Display the number of completed todos for the day.
@@ -29,13 +28,13 @@ The Productivity App is a web-based application designed to enhance users' produ
 ### 2.2 Dailies Section
 
 **2.2.1 Daily Todos Management**
-* Users can add, edit and delete, and view daily todos .
-* Added, edited and deleted daily todos persists after a page reload.
-* Completed daily todos  are grayed out and reactivated at the start of the next day.
-* Display a streak counter indicating the number of consecutive days a daily todo has been completed.4
-* Users can reorder daily todos by dragging them up or down the list.
-* Reordered daily todos persists after a page reload.
-
+* Users can add, edit and delete, and view dailies.
+* Added, edited and deleted dailies persists after a page reload.
+* Completed dailies are grayed out and reactivated at the start of the next day.
+* Display a streak counter indicating the number of consecutive days a daily todo has been completed.
+* Users can reorder dailies by dragging them up or down the list.
+* Reordered dailies persists after a page reload.
+* Users can edit a dailies description after re-ordering.
 
 ### 2.3 Learnings Section
 
