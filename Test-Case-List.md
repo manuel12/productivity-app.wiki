@@ -10,14 +10,17 @@
    - ✅ Verify a todo can be added by writing on input and clicking on a "Add todo" button.
    - ✅ Verify a todo can be added by writing on input and pressing enter key.
    - Verify the todo appears correctly on the list.
+   - Verify added todos persist after page reload.
    - ✅ Verify todos cannot be added with more than 40 characters.
    - Verify todos cannot be added with when leaving the input empty.
 
 2. **Edit Todo:** [(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/edit-todo.cy.js)
    - ✅ Verify an existing todo can be edited and updates correctly.
+   - Verify edited todos persist after page reload.
 
 3. **Delete Todo:** [(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/delete-todo.cy.js)
    - ✅ Verify a todo can be deleted and removed from the todo list.
+   - Verify deleted todos persist after page reload.
 
 4. **Mark Todo as Complete:** [(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/complete-todo.cy.js)
    - ✅ Verify a todo can be marked as complete.
@@ -25,6 +28,8 @@
 
 5. **Reorder Todos:** [(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/reorder-todo.cy.js)
    - ✅ Verify todos can be reordered by dragging them up and down and the order updates correctly.
+   - Verify reordered todos persists after a page reload.
+   - Verify reordered todos can be edited and update correctly.
 
 6. **Todo Statistics Display:** [(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/statistics-display.cy.js)
    - ✅ Verify the number of completed todos for the day is displayed.
@@ -36,28 +41,36 @@
 
 **Dailies Section:**
 1. **Add Daily Todo:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/add-daily-todo.cy.js)
-   - ✅ Verify a daily todo can be added by writing on input and clicking the Add Todo button.
-   - ✅ Verify a daily todo can be added by writing on input and pressing enter key.
-   - ✅ Verify the daily todo appears correctly on the list.
-   - ✅ Verify daily todos cannot be added with more than 40 characters.
-   - ✅ Verify daily todos cannot be added with when leaving the input empty.
+   - ✅ Verify a daily can be added by writing on input and clicking the Add Todo button.
+   - ✅ Verify a daily can be added by writing on input and pressing enter key.
+   - ✅ Verify the daily appears correctly on the list.
+   - Verify added dailies persist after page reload.
+   - ✅ Verify dailies cannot be added with more than 40 characters.
+   - ✅ Verify dailies cannot be added with when leaving the input empty.
 
 2. **Edit Daily Todo:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/edit-daily-todo.cy.js)
-   - ✅ Verify an existing daily todo can be edited and updates correctly.
+   - ✅ Verify an existing daily can be edited and updates correctly.
+   - Verify edited dailies persist after page reload.
 
 3. **Delete Daily Todo:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/delete-daily-todo.cy.js)
-   - ✅ Verify a daily todo can be deleted and removed from the todo list.
+   - ✅ Verify a daily can be deleted and removed from the todo list.
+   - Verify deleted dailies persist after page reload.
 
 4. **Complete Daily Todo:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/complete-daily-todo.cy.js)
-   - ✅ Verify a daily todo can be marked as complete.
-   - ✅ Verify a daily todo text gets a line-though when marked as completed.
+   - ✅ Verify a daily can be marked as complete.
+   - ✅ Verify a daily text gets a line-though when marked as completed.
 
-5. **Next Day Activation:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/next-day-activation.cy.js)
-   - ✅ Verify completed daily todos are reactivated at the start of the next day
+5. **Reorder Daily Todos:** 
+   - Verify dailies can be reordered by dragging them up and down and the order updates correctly.
+   - Verify reordered dailies persists after a page reload.
+   - Verify reordered dailies can be edited and update correctly.
 
-6. **Streak Counter:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/streak-counter.cy.js)
-   - ✅ Verify the streak counter updates correctly when a daily todo is completed consecutively.
-   - ✅ Verify the streak counter resets to 0 when a daily todo is not completed for more than 1 day.
+6. **Next Day Activation:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/next-day-activation.cy.js)
+   - ✅ Verify completed dailies are reactivated at the start of the next day
+
+7. **Streak Counter:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/streak-counter.cy.js)
+   - ✅ Verify the streak counter updates correctly when a daily is completed consecutively.
+   - ✅ Verify the streak counter resets to 0 when a daily is not completed for more than 1 day.
 
 **Learnings Section:**
 1. **Add Learning:**
