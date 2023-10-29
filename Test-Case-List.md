@@ -31,7 +31,7 @@
    - ✅ Verify reordered todos persists after a page reload.
    - ✅ Verify reordered todos can be edited and update correctly.
 
-6. **Todo Statistics Display:** [(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/statistics-display.cy.js)
+6. **[Todo Statistics Display](#):** [(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/statistics-display.cy.js)
    - ✅ Verify the number of completed todos for the day is displayed.
    - Verify the average number of completed todos per day is displayed.
    - ✅ Verify the percentage increase/decrease indicator for completed todos is displayed.
