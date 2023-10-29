@@ -28,8 +28,8 @@
 
 5. **Reorder Todos:** [(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/reorder-todo.cy.js)
    - ✅ Verify todos can be reordered by dragging them up and down and the order updates correctly.
-   - Verify reordered todos persists after a page reload.
-   - Verify reordered todos can be edited and update correctly.
+   - ✅ Verify reordered todos persists after a page reload.
+   - ✅ Verify reordered todos can be edited and update correctly.
 
 6. **Todo Statistics Display:** [(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/statistics-display.cy.js)
    - ✅ Verify the number of completed todos for the day is displayed.
