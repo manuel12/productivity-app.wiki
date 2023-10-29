@@ -114,7 +114,7 @@
    - ✅ Verify deleting a todo subtracts -1 to the current number of todos.
    - ✅ Verify a todo is not deleted when requesting with invalid id.
 
-#### **Components:**
+## **Component Testing:**
 
 **Todo Section:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/component/todo/TodoPage.cy.js)
 - ✅ Verify an h1 heading with the text "To Dos" is displayed.
