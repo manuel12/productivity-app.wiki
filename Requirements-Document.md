@@ -27,7 +27,7 @@ The Productivity App is a web-based application designed to enhance users' produ
 
 ### 2.2 Dailies Section
 
-**2.2.1 Daily Todos Management**
+**2.2.1 Daily Todos Management** [(Add)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#1-add-daily-todo-test-code) | [(Edit)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#2-edit-daily-todo-test-code) | [(Delete)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#3-delete-daily-todo-test-code) |  [(Complete)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#4-complete-daily-todo-test-code) |  [(Reorder)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#5-reorder-daily-todos)
 * Users can add, edit and delete, and view dailies.
 * Added, edited and deleted dailies persists after a page reload.
 * Completed dailies are grayed out and reactivated at the start of the next day.
