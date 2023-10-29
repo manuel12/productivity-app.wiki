@@ -6,7 +6,7 @@ The Productivity App is a web-based application designed to enhance users' produ
 ## 2. Functional Requirements
 
 ### 2.1 Todo Section
-**2.1.1 Todo List Functionality**   [(Add)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#functional-testing) [(Edit)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#functional-testing) [(Delete)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#functional-testing) [(Complete)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#functional-testing) [(Reorder)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#functional-testing) 
+**2.1.1 Todo List Functionality**   [(Add)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#1-add-todo--tests-code) | [(Edit)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#2-edit-todo-tests-code) | [(Delete)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#3-delete-todo-tests-code) |  [(Complete)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#4-mark-todo-as-complete-tests-code) |  [(Reorder)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#5-reorder-todos-tests-code) 
 * Users can add, edit, and delete and view todos.
 * Added, edited and deleted todos persists after a page reload.
 * User can add todo by clicking on a "Add todo" button
@@ -17,12 +17,12 @@ The Productivity App is a web-based application designed to enhance users' produ
 * Reordered todos persists after a page reload.
 * Users can edit a todos description after re-ordering.
 
-**2.1.2 Todo Statistics** [(Statistics Display)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#functional-testing) 
+**2.1.2 Todo Statistics** [(Statistics Display)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#6-todo-statistics-display-tests-code) 
 * Display the number of completed todos for the day.
 * Display the average number of completed todos per day.
 * Show a percentage increase/decrease indicator comparing daily completed todos to the average.
 
-**2.1.3 Percentage Steps Calculation**  [(Percentage Steps)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#functional-testing) 
+**2.1.3 Percentage Steps Calculation**  [(Percentage Steps)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#7-percentage-steps-calculation-tests-code) 
 * Calculate percentage steps for comparison: 5%, 10%, 15%, 20%, 25%, 50%, 75%, 90%, 100%.
 
 ### 2.2 Dailies Section
