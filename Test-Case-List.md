@@ -5,7 +5,7 @@
 
 ### **Todo Section:** [Functional Requirements](https://github.com/manuel12/productivity-app/wiki/Requirements-Document#21-todo-section)
 
-1. **Add Todo:**  [(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/add-todo.cy.js)
+#### 1. **Add Todo:**  [(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/add-todo.cy.js)
    - ✅ Verify a todo can be added by writing on input and clicking on a "Add todo" button.
    - ✅ Verify a todo can be added by writing on input and pressing enter key.
    - ✅ Verify the todo appears correctly on the list.
