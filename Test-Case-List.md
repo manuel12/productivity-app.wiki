@@ -97,20 +97,20 @@
 [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/streak-counter.cy.js)
 
 ### **Learnings Section:**
-1. **Add Learning:**
+#### 1. **Add Learning:**
    - Verify a new learning can be added.
    - Verify the learning appears in the learnings table.
 
-2. **Ordering of Learnings:**
+#### 2. **Ordering of Learnings:**
    - Verify learnings are ordered based on the number of occurrences.
    - Verify most repeated learnings appear first.
 
-**Blog Section:**
-1. **Write a Blog Post:**
+### **Blog Section:**
+#### 1. **Write a Blog Post:**
    - Verify a user can create and save a new blog post.
    - Verify the post appears in the drafts section.
 
-2. **Publish a Blog Post:**
+#### 2. **Publish a Blog Post:**
    - Verify a draft blog post can be published.
    - Verify the post is visible publicly.
 
