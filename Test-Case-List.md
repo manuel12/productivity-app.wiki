@@ -116,7 +116,8 @@
 
 ## **API Testing:**
 ### **Todo Section:**
-1. **Create Todo:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/create-todo.cy.js)
+
+#### 1. **Create Todo:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/create-todo.cy.js)
    - ✅ Verify a todo is created when requesting with valid data.
    - ✅ Verify created todo has correct success message on response.
    - ✅ Verify created todo properties have correct type.  
@@ -124,18 +125,18 @@
    - ✅ Verify creating a todo add +1 to the current number of todos.
    - ✅ Verify a todo is not created with invalid data.
 
-2. **Read Todo:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/read-todo.cy.js)
+#### 2. **Read Todo:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/read-todo.cy.js)
    - ✅ Verify all existing todos can be retrieved.
    - ✅ Verify a specific todo can be retrieved.
    - ✅ Verify returned todos have completed and description properties.
    - ✅ Verify returned todos have the correct type.
 
-3. **Update Todo:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/update-todo.cy.js)
+#### 3. **Update Todo:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/update-todo.cy.js)
    - ✅ Verify a specific todo can be updated when requesting with valid data.
    - ✅ Verify a todo is not updated with invalid data.
    - ✅ Verify a todo is not updated when requesting with invalid id.
 
-4. **Delete Todo:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/delete-todo.cy.js)
+#### 4. **Delete Todo:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/delete-todo.cy.js)
    - ✅ Verify a specific todo can be deleted when requesting with valid id.
    - ✅ Verify deleting a todo subtracts -1 to the current number of todos.
    - ✅ Verify a todo is not deleted when requesting with invalid id.
