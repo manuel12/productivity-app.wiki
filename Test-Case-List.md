@@ -96,7 +96,7 @@
 
 [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/streak-counter.cy.js)
 
-**Learnings Section:**
+### **Learnings Section:**
 1. **Add Learning:**
    - Verify a new learning can be added.
    - Verify the learning appears in the learnings table.
