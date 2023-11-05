@@ -115,7 +115,7 @@
    - Verify the post is visible publicly.
 
 ## **API Testing:**
-**Todo Section:**
+###**Todo Section:**
 1. **Create Todo:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/create-todo.cy.js)
    - ✅ Verify a todo is created when requesting with valid data.
    - ✅ Verify created todo has correct success message on response.
