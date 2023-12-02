@@ -10,7 +10,7 @@ The Productivity App is a web-based application designed to enhance users' produ
 #### 1. **Add Todo:** 
 - The app shall allow to add a todo by writing on input and clicking on a "Add todo" button.
 - The app shall allow to add a todo by writing on input and pressing enter key.
-- The app shall display addded todos correctly on the list.
+- The app shall display added todos correctly on the list.
 - The app shall persist todos after page reload.
 - The app shall not allow to add a todo with more than 40 characters.
 - The app shall not allow to add a todo when leaving input field empty.
