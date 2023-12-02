@@ -5,94 +5,96 @@
 ### **Todo Section:**
 
 #### 1. **Add Todo:** 
-   - ✅ Verify a todo can be added by writing on input and clicking on a "Add todo" button.
-   - ✅ Verify a todo can be added by writing on input and pressing enter key.
-   - ✅ Verify the todo appears correctly on the list.
-   - ✅ Verify added todos persist after page reload.
-   - ✅ Verify todos cannot be added with more than 40 characters.
-   - ✅ Verify todos cannot be added with when leaving the input empty.
+   - ✅ should add a todo by writing on input and clicking on a "Add todo" button.
+   - ✅ should add a todo by writing on input and pressing enter key.
+   - ✅ should display addded todos correctly on the list.
+   - ✅ should persist todos after page reload.
+   - ✅ should not allow to add a todo with more than 40 characters.
+   - ✅ should not allow to add a todo when leaving input field empty.
 
 [(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/add-todo.cy.js)
 
 #### 2. **Edit Todo:** 
-   - ✅ Verify an existing todo can be edited and updates correctly.
-   - ✅ Verify edited todos persist after page reload.
+   - ✅ should edit a todo correctly.
+   - ✅ should persist edited todos after page reload.
 
 [(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/edit-todo.cy.js)
 
 #### 3. **Delete Todo:**
-   - ✅ Verify a todo can be deleted and removed from the todo list.
-   - ✅ Verify deleted todos persist after page reload.
+   - ✅ should delete a todo and remove it from the list.
+   - ✅ should not show deleted todos after page reload.
 
 [(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/delete-todo.cy.js)
 
 #### 4. **Mark Todo as Complete:** 
-   - ✅ Verify a todo can be marked as complete.
-   - Verify the todo moves to the completed todo list.
+   - ✅ should mark a todo as complete.
+   - should move the completed todo to the completed todos list.
 
 [(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/complete-todo.cy.js)
 
 #### 5. **Reorder Todos:** 
-   - ✅ Verify todos can be reordered by dragging them up and down and the order updates correctly.
-   - ✅ Verify reordered todos persists after a page reload.
-   - ✅ Verify reordered todos can be edited and update correctly.
+   - ✅ should reorder todos by dragging them up and down.
+   - ✅ should persist reordered todos after page reload.
+   - ✅ should edit reordered todos correctly.
 
 [(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/reorder-todo.cy.js)
 
 #### 6. **Todo Statistics Display:** 
-   - ✅ Verify the number of completed todos for the day is displayed.
-   - Verify the average number of completed todos per day is displayed.
-   - ✅ Verify the percentage increase/decrease indicator for completed todos is displayed.
+   - ✅ should display the number of completed todos for the day.
+   - should display the average number of completed todos per day.
+   - ✅ should display the percentage increase/decrease indicator for completed todos.
+
 
 [(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/statistics-display.cy.js)
    
 #### 7. **Percentage Steps Calculation:** 
-   - Verify the correct calculation of percentage steps for comparison: 5%, 10%, 15%, 20%, 25%, 50%, 75%, 90%, 100%.
+   - should display the correct calculation of percentage steps for comparison: 5%, 10%, 15%, 20%, 25%, 50%, 75%, 90%, 100%.
+
 
 [(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/statistics-display.cy.js)
 
 ### **Dailies Section:**
 #### 1. **Add Daily Todo:** 
-   - ✅ Verify a daily can be added by writing on input and clicking the Add Todo button.
-   - ✅ Verify a daily can be added by writing on input and pressing enter key.
-   - ✅ Verify the daily appears correctly on the list.
-   - Verify added dailies persist after page reload.
-   - ✅ Verify dailies cannot be added with more than 40 characters.
-   - ✅ Verify dailies cannot be added with when leaving the input empty.
+   - ✅ should add a daily by writing on input and clicking the Add Todo button.
+   - ✅ should add a daily by writing on input and pressing enter key.
+   - ✅ should display the daily correctly on the list.
+   - should persist added dailies after page reload.
+   - ✅ should not add dailies with more than 40 characters.
+   - ✅ should not add dailies when leaving the input empty.
 
 [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/add-daily-todo.cy.js)
 
 #### 2. **Edit Daily Todo:** 
-   - ✅ Verify an existing daily can be edited and updates correctly.
-   - Verify edited dailies persist after page reload.
+   - ✅ should edit an existing daily correctly.
+   - should persist edited dailies after page reload.
 
 [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/edit-daily-todo.cy.js)
 
 #### 3. **Delete Daily Todo:** 
-   - ✅ Verify a daily can be deleted and removed from the todo list.
-   - Verify deleted dailies persist after page reload.
+   - ✅ should delete a daily and remove it from the daily list.
+   - should persist deleted dailies after page reload.
 
 [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/delete-daily-todo.cy.js)
 
 #### 4. **Complete Daily Todo:** 
-   - ✅ Verify a daily can be marked as complete.
-   - ✅ Verify a daily text gets a line-though when marked as completed.
+   - ✅ should mark a daily as complete.
+   - ✅ should add a line-through to daily text when marked as completed.
 
 [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/complete-daily-todo.cy.js)
 
 #### 5. **Reorder Daily Todos:** 
-   - Verify dailies can be reordered by dragging them up and down and the order updates correctly.
-   - Verify reordered dailies persists after a page reload.
-   - Verify reordered dailies can be edited and update correctly.
+   - should reordered dailies by dragging them up and down.
+   - should persist reordered dailies after a page reload.
+   - should edit reordered dailies correctly.
 
 #### 6. **Next Day Activation:** 
-   - ✅ Verify completed dailies are reactivated at the start of the next day.
+   - ✅ should reactivate completed dailies at the start of the next day.
 
 [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/next-day-activation.cy.js)
 
 #### 7. **Streak Counter:** 
-   - ✅ Verify the streak counter updates correctly when a daily is completed consecutively.
-   - ✅ Verify the streak counter resets to 0 when a daily is not completed for more than 1 day.
+   - ✅ should update streak counter correctly when a daily is completed consecutively.
+   - ✅ should reset the streak counter to 0 when a daily is not completed for more than 1 day.
 
 [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/streak-counter.cy.js)
 
@@ -118,38 +120,38 @@
 ### **Todo Section:**
 
 #### 1. **Create Todo:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/create-todo.cy.js)
-   - ✅ Verify a todo is created when requesting with valid data.
-   - ✅ Verify created todo has correct success message on response.
-   - ✅ Verify created todo properties have correct type.  
-   - ✅ Verify created todo has last id on response.
-   - ✅ Verify creating a todo add +1 to the current number of todos.
-   - ✅ Verify a todo is not created with invalid data.
+   - ✅ should create a todo when requesting with valid data.
+   - ✅ should have correct success message on response.
+   - ✅ should have properties of correct type.  
+   - ✅ should have last id on response.
+   - ✅ should add +1 to the current number of todos.
+   - ✅ should not create a todo with invalid data.
 
 #### 2. **Read Todo:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/read-todo.cy.js)
-   - ✅ Verify all existing todos can be retrieved.
-   - ✅ Verify a specific todo can be retrieved.
-   - ✅ Verify returned todos have completed and description properties.
-   - ✅ Verify returned todos have the correct type.
+   - ✅ should retrieve all existing todos.
+   - ✅ should retrieve a specific todo.
+   - ✅ should have completed and description properties on returned todos.
+   - ✅ should have the correct type on returned todos.
 
 #### 3. **Update Todo:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/update-todo.cy.js)
-   - ✅ Verify a specific todo can be updated when requesting with valid data.
-   - ✅ Verify a todo is not updated with invalid data.
-   - ✅ Verify a todo is not updated when requesting with invalid id.
+   - ✅ should update a specific todo when requesting with valid data.
+   - ✅ should not update a todo with invalid data.
+   - ✅ should not update a todo with invalid id.
 
 #### 4. **Delete Todo:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/delete-todo.cy.js)
-   - ✅ Verify a specific todo can be deleted when requesting with valid id.
-   - ✅ Verify deleting a todo subtracts -1 to the current number of todos.
-   - ✅ Verify a todo is not deleted when requesting with invalid id.
+   - ✅ should delete a specific todo with valid id.
+   - ✅ should subtract -1 to the current number of todos when deleting one.
+   - ✅ should not delete a todo with invalid id.
 
 ## **Component Testing:**
 
 **Todo Section:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/component/todo/TodoPage.cy.js)
-- ✅ Verify an h1 heading with the text "To Dos" is displayed.
-- ✅ Verify the first statistics block displays the text "Completed todos:".
-- ✅ Verify the second statistics block displays the text "Avg daily completed todos:".
-- ✅ Verify the third statistics block displays the text "Percentage difference:".
-- ✅ Verify the input has placeholder text "Add new todos...".
-- ✅ Verify the button has text "Add Todo".
+- ✅ should display h1 heading with the text "To Dos".
+- ✅ should display the text "Completed todos:" on  the first statistics block.
+- ✅ should display the text "Avg daily completed todos:" second statistics block.
+- ✅ should display the text "Percentage difference:"  third statistics block.
+- ✅ should display placeholder text "Add new todos..." on input.
+- ✅ should display text "Add Todo" on button.
 
 ## **Performance Testing:**
 
