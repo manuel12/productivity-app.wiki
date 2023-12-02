@@ -15,6 +15,23 @@ The Productivity App is a web-based application designed to enhance users' produ
 - The app shall not allow to add a todo with more than 40 characters.
 - The app shall not allow to add a todo when leaving input field empty.
 
+#### 2. **Edit Todo:** 
+- The app shall allow to edit a todo.
+- The app shall persist edited todos after page reload.
+
+#### 3. **Delete Todo:**
+- The app shall allow to delete a todo and remove it from the list.
+- The app shall not show deleted todos after page reload.
+
+#### 4. **Mark Todo as Complete:** 
+- The app shall allow to mark a todo as complete.
+- The app shall allow to move the completed todo to the completed todos list.
+
+#### 5. **Reorder Todos:** 
+- The app shall allow to reorder todos by dragging them up and down.
+- The app shall persist reordered todos order after page reload.
+- The app shall allow to edit reordered todos.
+
 **2.1.1 Todo List Functionality** 
 * Users can add, edit, and delete and view todos.
 * Added, edited and deleted todos persists after a page reload.
