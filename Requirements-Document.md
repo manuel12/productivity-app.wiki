@@ -32,6 +32,12 @@ The Productivity App is a web-based application designed to enhance users' produ
 - The app shall persist reordered todos order after page reload.
 - The app shall allow to edit reordered todos.
 
+
+#### 6. **Todo Statistics Display:** 
+- The app shall display the number of completed todos for the day.
+- The app shall display the average number of completed todos per day.
+- The app shall display the percentage increase/decrease indicator for completed todos.
+
 **2.1.1 Todo List Functionality** 
 * Users can add, edit, and delete and view todos.
 * Added, edited and deleted todos persists after a page reload.
