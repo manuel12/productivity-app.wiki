@@ -69,13 +69,45 @@ _Test Cases:_ [(Percentage Steps)](https://github.com/manuel12/productivity-app/
 ### 2.2 Dailies Section
 
 **2.2.1 Daily Todos Management** 
-* Users can add, edit and delete, and view dailies.
-* Added, edited and deleted dailies persists after a page reload.
-* Completed dailies are grayed out and reactivated at the start of the next day.
-* Display a streak counter indicating the number of consecutive days a daily todo has been completed.
-* Users can reorder dailies by dragging them up or down the list.
-* Reordered dailies persists after a page reload.
-* Users can edit a dailies description after re-ordering.
+#### 1. **Add Daily Todo:** 
+- The app shall allow to add a daily by writing on input and clicking the "Add daily" button.
+- The app shall allow to add a daily by writing on input and pressing enter key.
+- The app shall display the daily correctly on the list.
+- The app shall persist added dailies after page reload.
+- The app shall not add dailies with more than 40 characters.
+- The app shall not add dailies when leaving the input empty.
+
+[(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/add-daily-todo.cy.js)
+
+#### 2. **Edit Daily Todo:** 
+- The app shall allow to edit an existing daily.
+- The app shall persist edited dailies after page reload.
+
+[(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/edit-daily-todo.cy.js)
+
+#### 3. **Delete Daily Todo:** 
+- The app shall allow to delete a daily and remove it from the daily list.
+- The app shall persist deleted dailies after page reload.
+
+#### 4. **Complete Daily Todo:** 
+- The app shall allow to mark a daily as complete.
+- The app shall add a line-through to daily text when marked as completed.
+
+[(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/complete-daily-todo.cy.js)
+
+#### 5. **Reorder Daily Todos:** 
+- The app shall allow to reorder dailies by dragging them up and down.
+- The app shall persist reordered dailies after a page reload.
+- The app shall allow to edit reordered dailies.
+
+#### 6. **Next Day Activation:** 
+- The app shall reactivate completed dailies at the start of the next day.
+
+[(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/next-day-activation.cy.js)
+
+#### 7. **Streak Counter:** 
+- The app shall update streak counter correctly when a daily is completed consecutively.
+- The app shall reset the streak counter to 0 when a daily is not completed for more than 1 day.
 
 _Test Cases:_ [(Add)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#1-add-daily-todo-test-code) | [(Edit)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#2-edit-daily-todo-test-code) | [(Delete)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#3-delete-daily-todo-test-code) |  [(Complete)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#4-complete-daily-todo-test-code) |  [(Reorder)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#5-reorder-daily-todos)
 
