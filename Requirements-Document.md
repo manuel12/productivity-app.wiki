@@ -52,7 +52,7 @@ _Test Cases:_   [(Statistics)](https://github.com/manuel12/productivity-app/wiki
 #### 7. **Percentage Steps Calculation:** 
 - The app shall display the correct calculation of percentage steps for comparison: 5%, 10%, 15%, 20%, 25%, 50%, 75%, 90%, 100%.
 
-_Test Cases:_   [(Reorder)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#5-reorder-todos-tests-code) 
+_Test Cases:_   [(Percentage Steps)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#7-percentage-steps-calculation) 
 
 **2.1.2 Todo Statistics** 
 * Display the number of completed todos for the day.
