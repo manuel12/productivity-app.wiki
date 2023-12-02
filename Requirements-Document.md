@@ -15,43 +15,44 @@ The Productivity App is a web-based application designed to enhance users' produ
 - The app shall not allow to add a todo with more than 40 characters.
 - The app shall not allow to add a todo when leaving input field empty.
 
+_Test Cases:_  [(Add)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#1-add-todo--tests-code)
+
 #### 2. **Edit Todo:** 
 - The app shall allow to edit a todo.
 - The app shall persist edited todos after page reload.
+
+_Test Cases:_  [(Edit)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#2-edit-todo-tests-code)
 
 #### 3. **Delete Todo:**
 - The app shall allow to delete a todo and remove it from the list.
 - The app shall not show deleted todos after page reload.
 
+_Test Cases:_  [(Delete)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#3-delete-todo-tests-code)
+
 #### 4. **Mark Todo as Complete:** 
 - The app shall allow to mark a todo as complete.
 - The app shall allow to move the completed todo to the completed todos list.
+
+_Test Cases:_  [(Complete)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#4-mark-todo-as-complete-tests-code)
 
 #### 5. **Reorder Todos:** 
 - The app shall allow to reorder todos by dragging them up and down.
 - The app shall persist reordered todos order after page reload.
 - The app shall allow to edit reordered todos.
 
+_Test Cases:_   [(Reorder)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#5-reorder-todos-tests-code) 
+
 #### 6. **Todo Statistics Display:** 
 - The app shall display the number of completed todos for the day.
 - The app shall display the average number of completed todos per day.
 - The app shall display the percentage increase/decrease indicator for completed todos.
 
+_Test Cases:_   [(Statistics)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#6-todo-statistics-display) 
+
 #### 7. **Percentage Steps Calculation:** 
 - The app shall display the correct calculation of percentage steps for comparison: 5%, 10%, 15%, 20%, 25%, 50%, 75%, 90%, 100%.
 
-**2.1.1 Todo List Functionality** 
-* Users can add, edit, and delete and view todos.
-* Added, edited and deleted todos persists after a page reload.
-* User can add todo by clicking on a "Add todo" button
-* User can add todo by pressing enter. 
-* Todos will have a 40 character limit. 
-* Todos can be marked as complete, moving them to a completed todos list.
-* Users can reorder todos by dragging them up or down the list.
-* Reordered todos persists after a page reload.
-* Users can edit a todos description after re-ordering.
-
-_Test Cases:_  [(Add)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#1-add-todo--tests-code) | [(Edit)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#2-edit-todo-tests-code) | [(Delete)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#3-delete-todo-tests-code) |  [(Complete)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#4-mark-todo-as-complete-tests-code) |  [(Reorder)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#5-reorder-todos-tests-code) 
+_Test Cases:_   [(Reorder)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#5-reorder-todos-tests-code) 
 
 **2.1.2 Todo Statistics** 
 * Display the number of completed todos for the day.
