@@ -128,10 +128,10 @@
    - ✅ should not create a todo with invalid data.
 
 #### 2. **Read Todo:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/read-todo.cy.js)
-   - ✅ should retrieve all existing todos.
-   - ✅ should retrieve a specific todo.
-   - ✅ should have completed and description properties on returned todos.
-   - ✅ should have the correct type on returned todos.
+   -  should retrieve all existing todos.
+   -  should retrieve a specific todo.
+   -  should have completed and description properties on returned todos.
+   -  should have the correct type on returned todos.
 
 #### 3. **Update Todo:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/update-todo.cy.js)
    - ✅ should update a specific todo with valid data.
