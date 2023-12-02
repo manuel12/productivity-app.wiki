@@ -83,7 +83,7 @@
 [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/complete-daily-todo.cy.js)
 
 #### 5. **Reorder Daily Todos:** 
-   - should reordered dailies by dragging them up and down.
+   - should reorder dailies by dragging them up and down.
    - should persist reordered dailies after a page reload.
    - should edit reordered dailies.
 
