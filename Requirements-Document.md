@@ -54,18 +54,6 @@ _Test Cases:_   [(Statistics)](https://github.com/manuel12/productivity-app/wiki
 
 _Test Cases:_   [(Percentage Steps)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#7-percentage-steps-calculation) 
 
-**2.1.2 Todo Statistics** 
-* Display the number of completed todos for the day.
-* Display the average number of completed todos per day.
-* Show a percentage increase/decrease indicator comparing daily completed todos to the average.
-
-_Test Cases:_ [(Statistics Display)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#6-todo-statistics-display-tests-code) 
-
-**2.1.3 Percentage Steps Calculation**  [(Percentage Steps)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#7-percentage-steps-calculation-tests-code) 
-* Calculate percentage steps for comparison: 5%, 10%, 15%, 20%, 25%, 50%, 75%, 90%, 100%.
-
-_Test Cases:_ [(Percentage Steps)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#7-percentage-steps-calculation-tests-code) 
-
 ### 2.2 Dailies Section
 
 **2.2.1 Daily Todos Management** 
