@@ -126,10 +126,12 @@ _Test Cases:_  [(Streak Counter)](https://github.com/manuel12/productivity-app/w
 ### Components
 
 **Todo Section**
-* A h1 heading with text "To Dos".
-* The 3 statistics blocks have text "Completed todos:", "Avg daily completed todos:" and "Percentage difference:" respectively.
-* The input should have placeholder text "Add new todos...".
-* The button should  have text "Add Todo".
+- The app shall display h1 heading with the text "To Dos".
+- The app shall display first statistics block with the text "Completed todos:".
+- The app shall display second statistics block with the text "Avg daily completed todos:".
+- The app shall display third statistics block with the text "Percentage difference:".
+- The app shall display input with placeholder text "Add new todos...".
+- The app shall display button with the text "Add Todo".
 
 ### 3.1 Performance
 * The application should load within 3 seconds on standard internet connections.
