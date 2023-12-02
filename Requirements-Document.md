@@ -37,6 +37,9 @@ The Productivity App is a web-based application designed to enhance users' produ
 - The app shall display the average number of completed todos per day.
 - The app shall display the percentage increase/decrease indicator for completed todos.
 
+#### 7. **Percentage Steps Calculation:** 
+- The app shall display the correct calculation of percentage steps for comparison: 5%, 10%, 15%, 20%, 25%, 50%, 75%, 90%, 100%.
+
 **2.1.1 Todo List Functionality** 
 * Users can add, edit, and delete and view todos.
 * Added, edited and deleted todos persists after a page reload.
