@@ -77,39 +77,43 @@ _Test Cases:_ [(Percentage Steps)](https://github.com/manuel12/productivity-app/
 - The app shall not add dailies with more than 40 characters.
 - The app shall not add dailies when leaving the input empty.
 
-[(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/add-daily-todo.cy.js)
+_Test Cases:_ [(Add)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#1-add-daily-todo-test-code)
 
 #### 2. **Edit Daily Todo:** 
 - The app shall allow to edit an existing daily.
 - The app shall persist edited dailies after page reload.
 
-[(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/edit-daily-todo.cy.js)
+_Test Cases:_  [(Edit)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#2-edit-daily-todo-test-code)
 
 #### 3. **Delete Daily Todo:** 
 - The app shall allow to delete a daily and remove it from the daily list.
 - The app shall persist deleted dailies after page reload.
 
+_Test Cases:_  [(Delete)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#3-delete-daily-todo-test-code)
+
 #### 4. **Complete Daily Todo:** 
 - The app shall allow to mark a daily as complete.
 - The app shall add a line-through to daily text when marked as completed.
 
-[(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/complete-daily-todo.cy.js)
+_Test Cases:_  [(Complete)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#4-complete-daily-todo-test-code)
 
 #### 5. **Reorder Daily Todos:** 
 - The app shall allow to reorder dailies by dragging them up and down.
 - The app shall persist reordered dailies after a page reload.
 - The app shall allow to edit reordered dailies.
 
+_Test Cases:_  [(Reorder)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#5-reorder-daily-todos)
+
 #### 6. **Next Day Activation:** 
 - The app shall reactivate completed dailies at the start of the next day.
 
-[(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/next-day-activation.cy.js)
+_Test Cases:_  [(Next Day Activation)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#6-next-day-activation)
 
 #### 7. **Streak Counter:** 
 - The app shall update streak counter correctly when a daily is completed consecutively.
 - The app shall reset the streak counter to 0 when a daily is not completed for more than 1 day.
 
-_Test Cases:_ [(Add)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#1-add-daily-todo-test-code) | [(Edit)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#2-edit-daily-todo-test-code) | [(Delete)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#3-delete-daily-todo-test-code) |  [(Complete)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#4-complete-daily-todo-test-code) |  [(Reorder)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#5-reorder-daily-todos)
+_Test Cases:_  [(Streak Counter)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#7-streak-counter)
 
 ### 2.3 Learnings Section
 
