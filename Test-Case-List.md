@@ -18,6 +18,7 @@ Negative tests
 [(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/add-todo.cy.js)
 
 #### **Edit Todo:** 
+Positive tests
 - ✅ should edit a todo.
 - ✅ should persist edited todos after page reload.
 
