@@ -149,7 +149,7 @@ Positive tests
 ## **API Testing:**
 ### **Todo Section:**
 
-#### **Create Todo:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/create-todo.cy.js)
+#### **Create Todo:** 
 Positive tests
 - ✅ should create a todo with valid data.
 - ✅ should have correct success message on response.
@@ -160,14 +160,18 @@ Positive tests
 Negative tests
 - ✅ should not create a todo with invalid data.
 
-#### **Read Todo:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/read-todo.cy.js)
+[(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/create-todo.cy.js)
+
+#### **Read Todo:** 
 Positive tests
 - should retrieve all existing todos.
 - should retrieve a specific todo.
 - should have completed and description properties on returned todos.
 - should have the correct type on returned todos.
 
-#### **Update Todo:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/update-todo.cy.js)
+[(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/read-todo.cy.js)
+
+#### **Update Todo:** 
 Positive tests
 - ✅ should update a specific todo with valid data.
 
@@ -175,13 +179,17 @@ Negative tests
 - ✅ should not update a todo with invalid data.
 - ✅ should not update a todo with invalid id.
 
-#### **Delete Todo:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/delete-todo.cy.js)
+[(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/update-todo.cy.js)
+
+#### **Delete Todo:** 
 Positive tests
 - ✅ should delete a specific todo with valid id.
 - ✅ should subtract -1 to the current number of todos when deleting one.
 
 Negative tests
 - ✅ should not delete a todo with invalid id.
+
+[(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/delete-todo.cy.js)
 
 ## **Component Testing:**
 
