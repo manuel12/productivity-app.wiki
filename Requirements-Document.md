@@ -54,6 +54,14 @@ _Test Cases:_   [(Statistics)](https://github.com/manuel12/productivity-app/wiki
 
 _Test Cases:_   [(Percentage Steps)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#7-percentage-steps-calculation) 
 
+#### 8. **Tabs:** 
+- The app shall display 3 tabs above the todos list: All, Completed, Uncompleted.
+- The app shall by default have All tab active.
+- The app shall by default display all existing todos.
+- The shall allow display all todos when user clicks on the All tab.
+- The shall allow display only completed todos when user clicks on the Completed tab.
+- The shall allow display only uncomplete todos when user clicks on the Uncomplete tab.
+
 
 ### 2.2 Dailies Section
 
