@@ -15,7 +15,7 @@ The Productivity App is a web-based application designed to enhance users' produ
 - The app shall not allow to add a todo with more than 40 characters.
 - The app shall not allow to add a todo when leaving input field empty.
 
-_Test Cases:_  [(Add)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#1-add-todo--tests-code)
+[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#1-add-todo--tests-code)
 
 #### **Edit Todo:** 
 - The app shall allow to edit a todo.
