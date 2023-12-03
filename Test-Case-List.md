@@ -47,7 +47,7 @@
 
 [(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/statistics-display.cy.js)
    
-#### 7. **Percentage Steps Calculation:** 
+#### **Percentage Steps Calculation:** 
    - should display the correct calculation of percentage steps for comparison: 5%, 10%, 15%, 20%, 25%, 50%, 75%, 90%, 100%.
 
 [(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/statistics-display.cy.js)
