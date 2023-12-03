@@ -8,6 +8,7 @@ The Productivity App is a web-based application designed to enhance users' produ
 ### Todo Section
 
 #### **Add Todo:** 
+Positive Requirements
 - The app shall allow to add a todo by writing on input and clicking on a "Add todo" button.
 - The app shall allow to add a todo by writing on input and pressing enter key.
 - The app shall display added todos correctly on the list.
