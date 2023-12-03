@@ -53,12 +53,12 @@
 [(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/statistics-display.cy.js)
 
 #### 8. **Tabs:** 
-   - should display 3 tabs above the todos list: "All", "Completed", "Uncompleted".
-   - should by default have All tab active.
-   - should by default display all existing todos.
-   - should display all todos when user clicks on the "All" tab.
-   - should display only completed todos when user clicks on the "Completed" tab.
-   - should display only uncomplete todos when user clicks on the "Uncompleted" tab.
+   - ✅ should display 3 tabs above the todos list: "All", "Completed", "Uncompleted".
+   - ✅ should by default have All tab active.
+   - ✅ should by default display all existing todos.
+   - ✅ should display all todos when user clicks on the "All" tab.
+   - ✅ should display only completed todos when user clicks on the "Completed" tab.
+   - ✅ should display only uncomplete todos when user clicks on the "Uncompleted" tab.
 
 [(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/tabs.cy.js)
 
