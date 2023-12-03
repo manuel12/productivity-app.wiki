@@ -1,13 +1,13 @@
 # Productivity App Requirements Document
 
-## 1. Introduction
+## Introduction
 The Productivity App is a web-based application designed to enhance users' productivity by providing a comprehensive platform for managing tasks, setting daily goals, recording learnings, and sharing insights through a blog section. This document outlines the functional and non-functional requirements of the application based on the provided overview.
 
-## 2. Functional Requirements
+## Functional Requirements
 
-### 2.1 Todo Section
+### Todo Section
 
-#### 1. **Add Todo:** 
+#### **Add Todo:** 
 - The app shall allow to add a todo by writing on input and clicking on a "Add todo" button.
 - The app shall allow to add a todo by writing on input and pressing enter key.
 - The app shall display added todos correctly on the list.
@@ -17,13 +17,13 @@ The Productivity App is a web-based application designed to enhance users' produ
 
 _Test Cases:_  [(Add)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#1-add-todo--tests-code)
 
-#### 2. **Edit Todo:** 
+#### **Edit Todo:** 
 - The app shall allow to edit a todo.
 - The app shall persist edited todos after page reload.
 
 _Test Cases:_  [(Edit)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#2-edit-todo-tests-code)
 
-#### 3. **Delete Todo:**
+#### **Delete Todo:**
 - The app shall allow to delete a todo and remove it from the list.
 - The app shall not show deleted todos after page reload.
 
@@ -35,26 +35,26 @@ _Test Cases:_  [(Delete)](https://github.com/manuel12/productivity-app/wiki/Test
 
 _Test Cases:_  [(Complete)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#4-mark-todo-as-complete-tests-code)
 
-#### 5. **Reorder Todos:** 
+#### **Reorder Todos:** 
 - The app shall allow to reorder todos by dragging them up and down.
 - The app shall persist reordered todos order after page reload.
 - The app shall allow to edit reordered todos.
 
 _Test Cases:_   [(Reorder)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#5-reorder-todos-tests-code) 
 
-#### 6. **Todo Statistics Display:** 
+#### **Todo Statistics Display:** 
 - The app shall display the number of completed todos for the day.
 - The app shall display the average number of completed todos per day.
 - The app shall display the percentage increase/decrease indicator for completed todos.
 
 _Test Cases:_   [(Statistics)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#6-todo-statistics-display) 
 
-#### 7. **Percentage Steps Calculation:** 
+#### **Percentage Steps Calculation:** 
 - The app shall display the correct calculation of percentage steps for comparison: 5%, 10%, 15%, 20%, 25%, 50%, 75%, 90%, 100%.
 
 _Test Cases:_   [(Percentage Steps)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#7-percentage-steps-calculation) 
 
-#### 8. **Tabs:** 
+#### **Tabs:** 
 - The app shall display 3 tabs above the todos list: All, Completed, Uncompleted.
 - The app shall by default have All tab active.
 - The app shall by default display all existing todos.
@@ -63,10 +63,10 @@ _Test Cases:_   [(Percentage Steps)](https://github.com/manuel12/productivity-ap
 - The shall allow display only uncomplete todos when user clicks on the Uncomplete tab.
 
 
-### 2.2 Dailies Section
+### Dailies Section
 
-**2.2.1 Daily Todos Management** 
-#### 1. **Add Daily Todo:** 
+**Daily Todos Management** 
+#### **Add Daily Todo:** 
 - The app shall allow to add a daily by writing on input and clicking the "Add daily" button.
 - The app shall allow to add a daily by writing on input and pressing enter key.
 - The app shall display the daily correctly on the list.
@@ -76,61 +76,61 @@ _Test Cases:_   [(Percentage Steps)](https://github.com/manuel12/productivity-ap
 
 _Test Cases:_ [(Add)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#1-add-daily-todo-test-code)
 
-#### 2. **Edit Daily Todo:** 
+#### **Edit Daily Todo:** 
 - The app shall allow to edit an existing daily.
 - The app shall persist edited dailies after page reload.
 
 _Test Cases:_  [(Edit)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#2-edit-daily-todo-test-code)
 
-#### 3. **Delete Daily Todo:** 
+#### **Delete Daily Todo:** 
 - The app shall allow to delete a daily and remove it from the daily list.
 - The app shall persist deleted dailies after page reload.
 
 _Test Cases:_  [(Delete)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#3-delete-daily-todo-test-code)
 
-#### 4. **Complete Daily Todo:** 
+#### **Complete Daily Todo:** 
 - The app shall allow to mark a daily as complete.
 - The app shall add a line-through to daily text when marked as completed.
 
 _Test Cases:_  [(Complete)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#4-complete-daily-todo-test-code)
 
-#### 5. **Reorder Daily Todos:** 
+#### **Reorder Daily Todos:** 
 - The app shall allow to reorder dailies by dragging them up and down.
 - The app shall persist reordered dailies after a page reload.
 - The app shall allow to edit reordered dailies.
 
 _Test Cases:_  [(Reorder)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#5-reorder-daily-todos)
 
-#### 6. **Next Day Activation:** 
+#### **Next Day Activation:** 
 - The app shall reactivate completed dailies at the start of the next day.
 
 _Test Cases:_  [(Next Day Activation)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#6-next-day-activation)
 
-#### 7. **Streak Counter:** 
+#### **Streak Counter:** 
 - The app shall update streak counter correctly when a daily is completed consecutively.
 - The app shall reset the streak counter to 0 when a daily is not completed for more than 1 day.
 
 _Test Cases:_  [(Streak Counter)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#7-streak-counter)
 
-### 2.3 Learnings Section
+### Learnings Section
 
-**2.3.1 Learning Input and Display**
+**Learning Input and Display**
 * Users can input learnings related to productivity.
 * Learnings are displayed in a table format with the learning text and the number of occurrences.
 * Learnings are ordered based on the number of occurrences, with the most repeated learnings displayed first.
 
-**2.3.2 Learning Chart**
+**Learning Chart**
 * Display a bar chart showing learnings from highest to lowest occurrences.
 * Allow users to quickly assess the frequency of repeated learnings.
 
-### 2.4 Blog Section
+### Blog Section
 
-**2.4.1 Blog Posting**
+**Blog Posting**
 * Users can write and upload blog posts related to productivity.
 * Blog posts can include text, images, and links.
 * Posts can be saved as drafts or published publicly.
 
-## 3. Non-Functional Requirements
+## Non-Functional Requirements
 
 ### Components
 
@@ -142,24 +142,24 @@ _Test Cases:_  [(Streak Counter)](https://github.com/manuel12/productivity-app/w
 - The app shall display input with placeholder text "Add new todos...".
 - The app shall display button with the text "Add Todo".
 
-### 3.1 Performance
+### Performance
 * The application should load within 3 seconds on standard internet connections.
 * The app should be responsive, providing a seamless experience on various devices and screen sizes.
 
-### 3.2 Security
+### Security
 * User data, including todos and learnings, should be securely stored and encrypted.
 * Users should be required to log in with secure authentication methods.
 
-### 3.3 Scalability
+### Scalability
 * The application should handle a minimum of 10,000 concurrent users without significant performance degradation.
 
-### 3.4 Usability
+### Usability
 * The user interface should be intuitive and user-friendly.
 * Provide clear instructions and tooltips for features.
 
-## 4. Assumptions and Constraints
+## Assumptions and Constraints
 * Assumption: Users have a basic understanding of web applications.
 * Constraint: The application will be developed using specific technologies and frameworks (to be determined based on the development environment).
 
-## 5. Conclusion
+## Conclusion
 This Requirements Document provides a detailed overview of the functionalities and features expected in the Productivity App. Developers and stakeholders should use this document as a guide throughout the development process to ensure the successful implementation of the application.
