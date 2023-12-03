@@ -26,6 +26,7 @@ Negative tests
 #### **Delete Todo:**
 Positive tests
 - ✅ should delete a todo and remove it from the list.
+
 Negative tests
 - ✅ should not show deleted todos after page reload.
 
@@ -79,6 +80,7 @@ Positive tests
 - ✅ should add a daily by writing on input and pressing enter key.
 - ✅ should display the daily correctly on the list.
 - should persist added dailies after page reload.
+
 Negative tests
 - ✅ should not add dailies with more than 40 characters.
 - ✅ should not add dailies when leaving the input empty.
@@ -153,6 +155,7 @@ Positive tests
 - ✅ should have properties of correct type.  
 - ✅ should have last id on response.
 - ✅ should add +1 to the current number of todos.
+
 Negative tests
 - ✅ should not create a todo with invalid data.
 
@@ -166,6 +169,7 @@ Positive tests
 #### **Update Todo:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/update-todo.cy.js)
 Positive tests
 - ✅ should update a specific todo with valid data.
+
 Negative tests
 - ✅ should not update a todo with invalid data.
 - ✅ should not update a todo with invalid id.
@@ -174,6 +178,7 @@ Negative tests
 Positive tests
 - ✅ should delete a specific todo with valid id.
 - ✅ should subtract -1 to the current number of todos when deleting one.
+
 Negative tests
 - ✅ should not delete a todo with invalid id.
 
