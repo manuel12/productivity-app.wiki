@@ -54,6 +54,7 @@ _Test Cases:_   [(Statistics)](https://github.com/manuel12/productivity-app/wiki
 
 _Test Cases:_   [(Percentage Steps)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#7-percentage-steps-calculation) 
 
+
 ### 2.2 Dailies Section
 
 **2.2.1 Daily Todos Management** 
