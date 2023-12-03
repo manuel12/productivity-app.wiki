@@ -21,38 +21,38 @@ _Test Cases:_  [(Add)](https://github.com/manuel12/productivity-app/wiki/Test-Ca
 - The app shall allow to edit a todo.
 - The app shall persist edited todos after page reload.
 
-_Test Cases:_  [(Edit)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#2-edit-todo-tests-code)
+[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#2-edit-todo-tests-code)
 
 #### **Delete Todo:**
 - The app shall allow to delete a todo and remove it from the list.
 - The app shall not show deleted todos after page reload.
 
-_Test Cases:_  [(Delete)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#3-delete-todo-tests-code)
+[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#3-delete-todo-tests-code)
 
 #### 4. **Mark Todo as Complete:** 
 - The app shall allow to mark a todo as complete.
 - The app shall allow to move the completed todo to the completed todos list.
 
-_Test Cases:_  [(Complete)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#4-mark-todo-as-complete-tests-code)
+[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#4-mark-todo-as-complete-tests-code)
 
 #### **Reorder Todos:** 
 - The app shall allow to reorder todos by dragging them up and down.
 - The app shall persist reordered todos order after page reload.
 - The app shall allow to edit reordered todos.
 
-_Test Cases:_   [(Reorder)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#5-reorder-todos-tests-code) 
+[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#5-reorder-todos-tests-code) 
 
 #### **Todo Statistics Display:** 
 - The app shall display the number of completed todos for the day.
 - The app shall display the average number of completed todos per day.
 - The app shall display the percentage increase/decrease indicator for completed todos.
 
-_Test Cases:_   [(Statistics)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#6-todo-statistics-display) 
+[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#6-todo-statistics-display) 
 
 #### **Percentage Steps Calculation:** 
 - The app shall display the correct calculation of percentage steps for comparison: 5%, 10%, 15%, 20%, 25%, 50%, 75%, 90%, 100%.
 
-_Test Cases:_   [(Percentage Steps)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#7-percentage-steps-calculation) 
+[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#7-percentage-steps-calculation) 
 
 #### **Tabs:** 
 - The app shall display 3 tabs above the todos list: All, Completed, Uncompleted.
@@ -62,6 +62,7 @@ _Test Cases:_   [(Percentage Steps)](https://github.com/manuel12/productivity-ap
 - The shall allow display only completed todos when user clicks on the Completed tab.
 - The shall allow display only uncomplete todos when user clicks on the Uncomplete tab.
 
+[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#8-tabs) 
 
 ### Dailies Section
 
@@ -74,43 +75,43 @@ _Test Cases:_   [(Percentage Steps)](https://github.com/manuel12/productivity-ap
 - The app shall not add dailies with more than 40 characters.
 - The app shall not add dailies when leaving the input empty.
 
-_Test Cases:_ [(Add)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#1-add-daily-todo-test-code)
+[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#1-add-daily-todo-test-code)
 
 #### **Edit Daily Todo:** 
 - The app shall allow to edit an existing daily.
 - The app shall persist edited dailies after page reload.
 
-_Test Cases:_  [(Edit)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#2-edit-daily-todo-test-code)
+[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#2-edit-daily-todo-test-code)
 
 #### **Delete Daily Todo:** 
 - The app shall allow to delete a daily and remove it from the daily list.
 - The app shall persist deleted dailies after page reload.
 
-_Test Cases:_  [(Delete)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#3-delete-daily-todo-test-code)
+[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#3-delete-daily-todo-test-code)
 
 #### **Complete Daily Todo:** 
 - The app shall allow to mark a daily as complete.
 - The app shall add a line-through to daily text when marked as completed.
 
-_Test Cases:_  [(Complete)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#4-complete-daily-todo-test-code)
+[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#4-complete-daily-todo-test-code)
 
 #### **Reorder Daily Todos:** 
 - The app shall allow to reorder dailies by dragging them up and down.
 - The app shall persist reordered dailies after a page reload.
 - The app shall allow to edit reordered dailies.
 
-_Test Cases:_  [(Reorder)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#5-reorder-daily-todos)
+[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#5-reorder-daily-todos)
 
 #### **Next Day Activation:** 
 - The app shall reactivate completed dailies at the start of the next day.
 
-_Test Cases:_  [(Next Day Activation)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#6-next-day-activation)
+[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#6-next-day-activation)
 
 #### **Streak Counter:** 
 - The app shall update streak counter correctly when a daily is completed consecutively.
 - The app shall reset the streak counter to 0 when a daily is not completed for more than 1 day.
 
-_Test Cases:_  [(Streak Counter)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#7-streak-counter)
+[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#7-streak-counter)
 
 ### Learnings Section
 
