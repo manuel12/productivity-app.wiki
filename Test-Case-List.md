@@ -15,14 +15,14 @@ Negative tests
 - ✅ should not allow to add a todo with more than 40 characters.
 - ✅ should not allow to add a todo when leaving input field empty.
 
-[(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/add-todo.cy.js)
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/add-todo.cy.js)
 
 #### **Edit Todo:** 
 Positive tests
 - ✅ should edit a todo.
 - ✅ should persist edited todos after page reload.
 
-[(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/edit-todo.cy.js)
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/edit-todo.cy.js)
 
 #### **Delete Todo:**
 Positive tests
@@ -31,14 +31,14 @@ Positive tests
 Negative tests
 - ✅ should not show deleted todos after page reload.
 
-[(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/delete-todo.cy.js)
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/delete-todo.cy.js)
 
 #### **Mark Todo as Complete:** 
 Positive tests
 - ✅ should mark a todo as complete.
 - should move the completed todo to the completed todos list.
 
-[(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/complete-todo.cy.js)
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/complete-todo.cy.js)
 
 #### **Reorder Todos:** 
 Positive tests
@@ -46,7 +46,7 @@ Positive tests
 - ✅ should persist reordered todos order after page reload.
 - ✅ should edit reordered todos.
 
-[(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/reorder-todo.cy.js)
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/reorder-todo.cy.js)
 
 #### **Todo Statistics Display:** 
 Positive tests
@@ -55,13 +55,13 @@ Positive tests
 - ✅ should display the percentage increase/decrease indicator for completed todos.
 
 
-[(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/statistics-display.cy.js)
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/statistics-display.cy.js)
    
 #### **Percentage Steps Calculation:** 
 Positive tests
 - should display the correct calculation of percentage steps for comparison: 5%, 10%, 15%, 20%, 25%, 50%, 75%, 90%, 100%.
 
-[(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/statistics-display.cy.js)
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/statistics-display.cy.js)
 
 #### **Tabs:** 
 Positive tests
@@ -72,7 +72,7 @@ Positive tests
 - ✅ should display only completed todos when user clicks on the "Completed" tab.
 - ✅ should display only uncomplete todos when user clicks on the "Uncompleted" tab.
 
-[(tests code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/tabs.cy.js)
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/tabs.cy.js)
 
 ### **Dailies Section:**
 #### **Add Daily Todo:** 
@@ -86,28 +86,28 @@ Negative tests
 - ✅ should not add dailies with more than 40 characters.
 - ✅ should not add dailies when leaving the input empty.
 
-[(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/add-daily-todo.cy.js)
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/add-daily-todo.cy.js)
 
 #### **Edit Daily Todo:** 
 Positive tests
 - ✅ should edit an existing daily.
 - should persist edited dailies after page reload.
 
-[(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/edit-daily-todo.cy.js)
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/edit-daily-todo.cy.js)
 
 #### **Delete Daily Todo:** 
 Positive tests
 - ✅ should delete a daily and remove it from the daily list.
 - should persist deleted dailies after page reload.
 
-[(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/delete-daily-todo.cy.js)
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/delete-daily-todo.cy.js)
 
 #### **Complete Daily Todo:** 
 Positive tests
 - ✅ should mark a daily as complete.
 - ✅ should add a line-through to daily text when marked as completed.
 
-[(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/complete-daily-todo.cy.js)
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/complete-daily-todo.cy.js)
 
 #### **Reorder Daily Todos:** 
 Positive tests
@@ -119,14 +119,14 @@ Positive tests
 Positive tests
 - ✅ should reactivate completed dailies at the start of the next day.
 
-[(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/next-day-activation.cy.js)
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/next-day-activation.cy.js)
 
 #### **Streak Counter:** 
 Positive tests
 - ✅ should update streak counter correctly when a daily is completed consecutively.
 - ✅ should reset the streak counter to 0 when a daily is not completed for more than 1 day.
 
-[(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/streak-counter.cy.js)
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/streak-counter.cy.js)
 
 ### **Learnings Section:**
 #### **Add Learning:**
@@ -160,7 +160,7 @@ Positive tests
 Negative tests
 - ✅ should not create a todo with invalid data.
 
-[(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/create-todo.cy.js)
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/create-todo.cy.js)
 
 #### **Read Todo:** 
 Positive tests
@@ -169,7 +169,7 @@ Positive tests
 - should have completed and description properties on returned todos.
 - should have the correct type on returned todos.
 
-[(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/read-todo.cy.js)
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/read-todo.cy.js)
 
 #### **Update Todo:** 
 Positive tests
@@ -179,7 +179,7 @@ Negative tests
 - ✅ should not update a todo with invalid data.
 - ✅ should not update a todo with invalid id.
 
-[(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/update-todo.cy.js)
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/update-todo.cy.js)
 
 #### **Delete Todo:** 
 Positive tests
@@ -189,17 +189,19 @@ Positive tests
 Negative tests
 - ✅ should not delete a todo with invalid id.
 
-[(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/delete-todo.cy.js)
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/delete-todo.cy.js)
 
 ## **Component Testing:**
 
-**Todo Section:** [(test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/component/todo/TodoPage.cy.js)
+**Todo Section:** 
 - ✅ should display h1 heading with the text "To Dos".
 - ✅ should display first statistics block with the text "Completed todos:".
 - ✅ should display second statistics block with the text "Avg daily completed todos:".
 - ✅ should display third statistics block with the text "Percentage difference:".
 - ✅ should display input with placeholder text "Add new todos...".
 - ✅ should display button with the text "Add Todo".
+
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/component/todo/TodoPage.cy.js)
 
 ## **Performance Testing:**
 
