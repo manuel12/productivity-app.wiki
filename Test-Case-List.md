@@ -10,6 +10,7 @@ Positive tests
    - ✅ should add a todo by writing on input and pressing enter key.
    - ✅ should display added todos correctly on the list.
    - ✅ should persist todos after page reload.
+
 Negative tests
    - ✅ should not allow to add a todo with more than 40 characters.
    - ✅ should not allow to add a todo when leaving input field empty.
