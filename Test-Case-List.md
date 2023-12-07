@@ -15,7 +15,7 @@ Negative tests
 - ✅ should not allow to add a todo with more than 40 characters.
 - should display an error label indicating the todo cannot be more than 40 characters.
 - ✅ should not allow to add a todo when leaving input field empty.
-- display an error label indicating the input field cannot be empty.
+- display an error label indicating the input field cannot be less than 3 characters.
 
 [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/add-todo.cy.js)
 
