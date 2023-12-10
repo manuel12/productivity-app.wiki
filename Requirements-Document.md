@@ -65,6 +65,11 @@ Positive Requirements
 - The app shall display the average number of completed todos per day.
 - The app shall display the percentage increase/decrease indicator for completed todos.
 
+Negative Requirements
+- The app shall display 0 as the number of completed todos today when user sets todos as complete and then sets them as uncomplete.
+- The app shall display 0 as the number of average daily completed todos today when user sets todos as complete and then sets them as uncomplete.
+- The app shall display 0% as the number of percentage difference when user sets todos as complete and then sets them as uncomplete.
+
 [(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#6-todo-statistics-display) 
 
 #### **Percentage Steps Calculation:** 
