@@ -83,9 +83,11 @@ Positive Requirements
 - The app shall display 3 tabs above the todos list: All, Completed, Uncompleted.
 - The app shall by default have All tab active.
 - The app shall by default display all existing todos.
-- The shall allow display all todos when user clicks on the All tab.
-- The shall allow display only completed todos when user clicks on the Completed tab.
-- The shall allow display only uncomplete todos when user clicks on the Uncomplete tab.
+- The app shall allow display all todos when user clicks on the All tab.
+- The app shall allow display only completed todos when user clicks on the Completed tab.
+- The app shall allow display only uncomplete todos when user clicks on the Uncomplete tab.
+- The app shall only have 1 active tab at any moment.
+- The app shall have as active tab the last tab clicked.
 
 [(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#8-tabs) 
 
