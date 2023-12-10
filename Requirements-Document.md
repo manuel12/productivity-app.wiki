@@ -26,6 +26,12 @@ Negative Requirements
 Positive Requirements
 - The app shall allow to edit a todo.
 - The app shall persist edited todos after page reload.
+Negative Requirements
+- The app shall now allow to edit a todo so it has more than 40 characters.
+- The app shall display an error label "Todo cannot contain more than 40 characters" when edited todo exceeds that amount.
+- The app shall not allow to edit a todo so it has less than 3 characters.
+- The app shall display an error label "Todo cannot contain less than 3 characters" when edited todo falls below that amount.
+
 
 [(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#2-edit-todo-tests-code)
 
