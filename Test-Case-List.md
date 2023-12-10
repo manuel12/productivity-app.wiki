@@ -42,7 +42,7 @@ Positive tests
 #### **Mark Todo as Complete:** 
 Positive tests
 - ✅ should mark a todo as complete.
-- should move the completed todo to the completed todos list.
+- ✅ should move the completed todo to the completed todos list.
 
 [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/complete-todo.cy.js)
 
@@ -57,7 +57,7 @@ Positive tests
 #### **Todo Statistics Display:** 
 Positive tests
 - ✅ should display the number of completed todos for the day.
-- should display the average number of completed todos per day.
+- ✅ should display the average number of completed todos per day.
 - ✅ should display the percentage increase/decrease indicator for completed todos.
 
 Negative Requirements
