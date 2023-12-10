@@ -61,9 +61,9 @@ Positive tests
 - ✅ should display the percentage increase/decrease indicator for completed todos.
 
 Negative Requirements
-- should display 0 as the number of completed todos today when user sets todos as complete and then sets them as uncomplete.
-- should display 0 as the number of average daily completed todos today when user sets todos as complete and then sets them as uncomplete.
-- should display 0% as the number of percentage difference when user sets todos as complete and then sets them as uncomplete.
+- ✅ should display 0 as the number of completed todos today when user sets todos as complete and then sets them as uncomplete.
+- ✅ should display 0 as the number of average daily completed todos today when user sets todos as complete and then sets them as uncomplete.
+- ✅ should display 0% as the number of percentage difference when user sets todos as complete and then sets them as uncomplete.
 
 [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/statistics-display.cy.js)
    
@@ -81,8 +81,8 @@ Positive tests
 - ✅ should display all todos when user clicks on the "All" tab.
 - ✅ should display only completed todos when user clicks on the "Completed" tab.
 - ✅ should display only uncomplete todos when user clicks on the "Uncompleted" tab.
-- should only have 1 active tab at any moment.
-- should have as active tab the last tab clicked.
+- ✅ should only have 1 active tab at any moment.
+- ✅ should have as active tab the last tab clicked.
 
 [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/tabs.cy.js)
 
