@@ -35,8 +35,6 @@ Negative Requirements
 #### **Delete Todo:**
 Positive tests
 - ✅ should delete a todo and remove it from the list.
-
-Negative tests
 - ✅ should not show deleted todos after page reload.
 
 [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/delete-todo.cy.js)
