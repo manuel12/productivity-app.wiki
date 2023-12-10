@@ -60,6 +60,10 @@ Positive tests
 - should display the average number of completed todos per day.
 - ✅ should display the percentage increase/decrease indicator for completed todos.
 
+Negative Requirements
+- should display 0 as the number of completed todos today when user sets todos as complete and then sets them as uncomplete.
+- should display 0 as the number of average daily completed todos today when user sets todos as complete and then sets them as uncomplete.
+- should display 0% as the number of percentage difference when user sets todos as complete and then sets them as uncomplete.
 
 [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/statistics-display.cy.js)
    
