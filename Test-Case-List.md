@@ -24,6 +24,12 @@ Positive tests
 - ✅ should edit a todo.
 - ✅ should persist edited todos after page reload.
 
+Negative Requirements
+- should not allow to edit a todo so it has more than 40 characters.
+- should display an error label "Todo cannot contain more than 40 characters" when edited todo exceeds that amount.
+- should not allow to edit a todo so it has less than 3 characters.
+- should display an error label "Todo cannot contain less than 3 characters" when edited todo falls below that amount.
+
 [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/edit-todo.cy.js)
 
 #### **Delete Todo:**
