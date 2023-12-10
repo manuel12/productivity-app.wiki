@@ -16,9 +16,9 @@ Positive Requirements
 
 Negative Requirements
 - The app shall not allow to add a todo with more than 40 characters.
-- The app shall display an error label indicating the todo cannot be more than 40 characters.
+- The app shall display an error label "Todos cannot be more than 40 characters" when exceeding that amount.
 - The app shall not allow to add a todo when leaving input field empty.
-- The app shall display an error label indicating the input field cannot be less than 3 characters.
+- The app shall display an error label indicating "Todos cannot be less than 3 characters" when falling below that amount.
 
 [(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#1-add-todo--tests-code)
 
