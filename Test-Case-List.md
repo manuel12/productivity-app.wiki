@@ -13,9 +13,9 @@ Positive tests
 
 Negative tests
 - ✅ should not allow to add a todo with more than 40 characters.
-- should display an error label "Todos cannot be more than 40 characters" when exceeding that amount.
+- ✅ should display an error label "Todos cannot be more than 40 characters" when exceeding that amount.
 - ✅ should not allow to add a todo when leaving input field empty.
-- should display an error label indicating "Todos cannot be less than 3 characters" when falling below that amount.
+- ✅ should display an error label indicating "Todos cannot be less than 3 characters" when falling below that amount.
 
 [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/add-todo.cy.js)
 
@@ -25,10 +25,10 @@ Positive tests
 - ✅ should persist edited todos after page reload.
 
 Negative Requirements
-- should not allow to edit a todo so it has more than 40 characters.
-- should display an error label "Todo cannot contain more than 40 characters" when edited todo exceeds that amount.
-- should not allow to edit a todo so it has less than 3 characters.
-- should display an error label "Todo cannot contain less than 3 characters" when edited todo falls below that amount.
+- ✅ should not allow to edit a todo so it has more than 40 characters.
+- ✅ should display an error label "Todo cannot contain more than 40 characters" when edited todo exceeds that amount.
+- ✅ should not allow to edit a todo so it has less than 3 characters.
+- ✅ should display an error label "Todo cannot contain less than 3 characters" when edited todo falls below that amount.
 
 [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/todo/edit-todo.cy.js)
 
