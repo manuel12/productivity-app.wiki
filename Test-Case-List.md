@@ -127,6 +127,8 @@ Positive tests
 - should persist reordered dailies after a page reload.
 - should edit reordered dailies.
 
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/daily/reorder-daily.cy.js)
+
 #### **Next Day Activation:** 
 Positive tests
 - ✅ should reactivate completed dailies at the start of the next day.
