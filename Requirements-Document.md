@@ -20,7 +20,7 @@ Negative Requirements
 - The app shall not allow to add a todo when leaving input field empty.
 - The app shall display an error label indicating "Todos cannot be less than 3 characters" when falling below that amount.
 
-[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#1-add-todo--tests-code)
+[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#add-todo)
 
 #### **Edit Todo:** 
 Positive Requirements
