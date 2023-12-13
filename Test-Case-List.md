@@ -98,28 +98,28 @@ Negative tests
 - ✅ should not add dailies with more than 40 characters.
 - ✅ should not add dailies when leaving the input empty.
 
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/add-daily-todo.cy.js)
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/daily/add-daily-todo.cy.js)
 
 #### **Edit Daily Todo:** 
 Positive tests
 - ✅ should edit an existing daily.
 - should persist edited dailies after page reload.
 
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/edit-daily-todo.cy.js)
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/daily/edit-daily-todo.cy.js)
 
 #### **Delete Daily Todo:** 
 Positive tests
 - ✅ should delete a daily and remove it from the daily list.
 - should persist deleted dailies after page reload.
 
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/delete-daily-todo.cy.js)
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/daily/delete-daily-todo.cy.js)
 
 #### **Complete Daily Todo:** 
 Positive tests
 - ✅ should mark a daily as complete.
 - ✅ should add a line-through to daily text when marked as completed.
 
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/complete-daily-todo.cy.js)
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/daily/complete-daily-todo.cy.js)
 
 #### **Reorder Daily Todos:** 
 Positive tests
@@ -131,14 +131,14 @@ Positive tests
 Positive tests
 - ✅ should reactivate completed dailies at the start of the next day.
 
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/next-day-activation.cy.js)
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/daily/next-day-activation.cy.js)
 
 #### **Streak Counter:** 
 Positive tests
 - ✅ should update streak counter correctly when a daily is completed consecutively.
 - ✅ should reset the streak counter to 0 when a daily is not completed for more than 1 day.
 
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/daily/streak-counter.cy.js)
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/daily/streak-counter.cy.js)
 
 ### **Learnings Section:**
 #### **Add Learning:**
