@@ -44,7 +44,7 @@ Negative Requirements
 
 [(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#3-delete-todo-tests-code)
 
-#### 4. **Mark Todo as Complete:** 
+#### **Mark Todo as Complete:** 
 Positive Requirements
 - The app shall allow to mark a todo as complete.
 - The app shall allow to move the completed todo to the completed todos list.
@@ -71,12 +71,6 @@ Negative Requirements
 - The app shall display 0% as the number of percentage difference when user sets todos as complete and then sets them as uncomplete.
 
 [(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#6-todo-statistics-display) 
-
-#### **Percentage Steps Calculation:** 
-Positive Requirements
-- The app shall display the correct calculation of percentage steps for comparison: 5%, 10%, 15%, 20%, 25%, 50%, 75%, 90%, 100%.
-
-[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#7-percentage-steps-calculation) 
 
 #### **Tabs:** 
 Positive Requirements
