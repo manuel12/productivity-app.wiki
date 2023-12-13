@@ -66,12 +66,6 @@ Negative Requirements
 - ✅ should display 0% as the number of percentage difference when user sets todos as complete and then sets them as uncomplete.
 
 [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/todo/statistics-display.cy.js)
-   
-#### **Percentage Steps Calculation:** 
-Positive tests
-- should display the correct calculation of percentage steps for comparison: 5%, 10%, 15%, 20%, 25%, 50%, 75%, 90%, 100%.
-
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/todo/statistics-display.cy.js)
 
 #### **Tabs:** 
 Positive tests
