@@ -34,7 +34,7 @@ Negative Requirements
 - The app shall display an error label "Todo cannot contain less than 3 characters" when edited todo falls below that amount.
 
 
-[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#2-edit-todo-tests-code)
+[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#edit-todo)
 
 #### **Delete Todo:**
 Positive Requirements
@@ -42,14 +42,14 @@ Positive Requirements
 Negative Requirements
 - The app shall not show deleted todos after page reload.
 
-[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#3-delete-todo-tests-code)
+[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#delete-todo)
 
 #### **Mark Todo as Complete:** 
 Positive Requirements
 - The app shall allow to mark a todo as complete.
 - The app shall allow to move the completed todo to the completed todos list.
 
-[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#4-mark-todo-as-complete-tests-code)
+[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#mark-todo-as-complete)
 
 #### **Reorder Todos:** 
 Positive Requirements
@@ -57,7 +57,7 @@ Positive Requirements
 - The app shall persist reordered todos order after page reload.
 - The app shall allow to edit reordered todos.
 
-[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#5-reorder-todos-tests-code) 
+[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#reorder-todos) 
 
 #### **Todo Statistics Display:** 
 Positive Requirements
@@ -70,7 +70,7 @@ Negative Requirements
 - The app shall display 0 as the number of average daily completed todos today when user sets todos as complete and then sets them as uncomplete.
 - The app shall display 0% as the number of percentage difference when user sets todos as complete and then sets them as uncomplete.
 
-[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#6-todo-statistics-display) 
+[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#todo-statistics-display) 
 
 #### **Tabs:** 
 Positive Requirements
@@ -83,7 +83,7 @@ Positive Requirements
 - The app shall only have 1 active tab at any moment.
 - The app shall have as active tab the last tab clicked.
 
-[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#8-tabs) 
+[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#tabs) 
 
 ### Dailies Section
 
@@ -98,28 +98,28 @@ Negative Requirements
 - The app shall not add dailies with more than 40 characters.
 - The app shall not add dailies when leaving the input empty.
 
-[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#1-add-daily-todo-test-code)
+[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#add-daily-todo)
 
 #### **Edit Daily Todo:** 
 Positive Requirements
 - The app shall allow to edit an existing daily.
 - The app shall persist edited dailies after page reload.
 
-[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#2-edit-daily-todo-test-code)
+[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#edit-daily-todo)
 
 #### **Delete Daily Todo:** 
 Positive Requirements
 - The app shall allow to delete a daily and remove it from the daily list.
 - The app shall persist deleted dailies after page reload.
 
-[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#3-delete-daily-todo-test-code)
+[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#delete-daily-todo)
 
 #### **Complete Daily Todo:** 
 Positive Requirements
 - The app shall allow to mark a daily as complete.
 - The app shall add a line-through to daily text when marked as completed.
 
-[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#4-complete-daily-todo-test-code)
+[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#complete-daily-todo)
 
 #### **Reorder Daily Todos:** 
 Positive Requirements
@@ -127,20 +127,20 @@ Positive Requirements
 - The app shall persist reordered dailies after a page reload.
 - The app shall allow to edit reordered dailies.
 
-[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#5-reorder-daily-todos)
+[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#reorder-daily-todos)
 
 #### **Next Day Activation:** 
 Positive Requirements
 - The app shall reactivate completed dailies at the start of the next day.
 
-[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#6-next-day-activation)
+[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#next-day-activation)
 
 #### **Streak Counter:** 
 Positive Requirements
 - The app shall update streak counter correctly when a daily is completed consecutively.
 - The app shall reset the streak counter to 0 when a daily is not completed for more than 1 day.
 
-[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#7-streak-counter)
+[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#streak-counter)
 
 ### Learnings Section
 
