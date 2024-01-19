@@ -99,7 +99,12 @@
 * Do not use any hardcoded data in tests. Use fixtures.
 * Add component tests inside the front-end folder.
 * When testing on an input check that input value cannot:
-
+  - Be empty.
+  - Be shorter than expected(if alpha chars expected). 
+  - Be longer than expected(if alpha chars expected).
+  - Be minus(if numeric chars expected)
+  - Be 0(in case this makes sense like when choosing a product quantity).
+  - Be higher than expected(in case this makes sense like choosing product amount then 9.999.999 should not be a possibility).
 
 
 
