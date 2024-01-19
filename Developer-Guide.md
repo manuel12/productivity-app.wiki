@@ -20,10 +20,7 @@
 * Cypress Image Snapshot
 
 
-# Coding Style and Naming Conventions
-
-_**TODO:**_ add coding style conventions:
-* Think on current coding style conventions we've been following and add them here.
+# Coding Naming Conventions
 
 ## Front-end:
 
