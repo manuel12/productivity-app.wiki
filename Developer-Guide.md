@@ -92,6 +92,13 @@
 # Best Practices
 
 ## Automated Tests
+* When all tests are implemented we should have the following folders for tests:
+  - api
+  - e2e
+  - functional
+  - responsiveness
+  - smoke
+* Integrate visual tests along the flow of responsiveness and smoke tests. Functional or component tests are too numerous and integrating visual tests there could hinder performance.
 * Divide tests cases in Positive and Negative contexts.
 * Really implements lots of component tests cases so the amount of functional e2e and smoke test cases is lower.
 * When mentioning(in requirements/test cases) that a form allows a user to login or register or in general submit with valid data then whatever valid data is should be defined somewhere:
