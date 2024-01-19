@@ -1,12 +1,5 @@
 # Development
 
-* Make sure to add package.json scripts for all kinds of tests:
-  * Api
-  * Functinal
-  * Regression
-  * Smoke
-  * Others...
-
 ## Our stack is:
 
 ### Front-end:
