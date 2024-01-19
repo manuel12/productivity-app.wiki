@@ -79,8 +79,8 @@ _**TODO:**_ add coding style conventions:
 * We name endpoints `/api/[modelNameInPlural]/[:id] (in case id required)` so for Learning models CRUD actions endpoints `/api/learnings/:id` would be used.
 
 
-## End-to-end Tests:
-* We divide tests between UI and API tests by separating into folders `/ui` and `/api` respectively.
+## Automated Tests:
+* These tests include: api, end-to-end, functional, smoke, responsiveness, etc
 
 ### UI Tests:
 * For UI tests we name test files `<[(functionality|component)to test].cy.js>` so a test for Login functionality test file would be `login.cy.js` and a test for Post functionality would be `post.cy.js`.
