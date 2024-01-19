@@ -93,11 +93,11 @@
 
 ## Automated Tests
 * When all tests are implemented we should have the following folders for tests:
-  - api
-  - e2e
-  - functional
-  - responsiveness
-  - smoke
+  - API
+  - E2E
+  - Functional
+  - Responsiveness
+  - Smoke
 * Integrate visual tests along the flow of responsiveness and smoke tests. Functional or component tests are too numerous and integrating visual tests there could hinder performance.
 * Divide tests cases in Positive and Negative contexts.
 * Really implements lots of component tests cases so the amount of functional e2e and smoke test cases is lower.
