@@ -1,20 +1,18 @@
-# Development
+# App Tech-stack
 
-## Our stack is:
-
-### Front-end:
+## Front-end:
 * JavaScript/TypeScript
 * React
 * FontAwesome
 * Chart.js
 * ESlint
 
-### Back-end:
+## Back-end:
 * JavaScript/TypeScript
 * Express
 * Sqlite3
 
-### Tests:
+## Tests:
 * JavaScript/TypeScript
 * Cypress
 * Cypress Image Snapshot
@@ -90,6 +88,17 @@
   * `"GET - /api/todos/:id - should retrieve a specific todo"`
   * `"PATCH - /api/todos/:id - should update a specific todo"`
   * `"DELETE - /api/todos/:id - should delete a specific todo"`
+
+# Best Practices
+
+## Automated Tests
+* Divide tests cases in Positive and Negative contexts.
+* Really implements lots of component tests cases so the amount of functional e2e and smoke test cases is lower.
+* When mentioning(in requirements/test cases) that a form allows a user to login or register or in general submit with valid data then whatever valid data is should be defined somewhere:
+  - Valid username: (min 4 alphanumeric chars/max 20 alphanumeric chars).
+* Do not use any hardcoded data in tests. Use fixtures.
+* Add component tests inside the front-end folder.
+* When testing on an input check that input value cannot:
 
 
 
