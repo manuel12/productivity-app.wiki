@@ -92,6 +92,7 @@
 # Best Practices
 
 ## Automated Tests
+* On functional tests do operations like login programmatically and stub and mock as many requests as possible in order to improve test performance.
 * When all tests are implemented we should have the following folders for tests:
   - API
   - E2E
