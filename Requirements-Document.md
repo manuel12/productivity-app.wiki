@@ -247,23 +247,23 @@ Positive Requirements
 
 #### **Login User:**
 
-- The system shall allow a user to log in with valid (existing) data.
-- The system shall include a success message in its response.
-- The system shall include the correct user properties in its response.
-- The system shall not allow a user to log in with invalid (unexisting) data.
-- The system shall not allow a user to log in with empty data.
-- The system shall respond with a message indicating any missing credentials.
+- The app shall allow a user to log in with valid (existing) data.
+- The app shall include a success message in its response.
+- The app shall include the correct user properties in its response.
+- The app shall not allow a user to log in with invalid (unexisting) data.
+- The app shall not allow a user to log in with empty data.
+- The app shall respond with a message indicating any missing credentials.
 
 [(See test cases)](TEST_CASE_LIST.md/#login-user-api)
 
 #### **Register User:**
 
-- The system shall allow a user to register with valid data.
-- The system shall respond with a success message when registering user.
-- The system shall respond with the correct properties for the registered user
-- The system shall not allow a user to register with invalid (existing) data.
-- The system shall not allow a user to register with empty data.
-- The system shall respond with a message indicating any missing credentials.
+- The app shall allow a user to register with valid data.
+- The app shall respond with a success message when registering user.
+- The app shall respond with the correct properties for the registered user
+- The app shall not allow a user to register with invalid (existing) data.
+- The app shall not allow a user to register with empty data.
+- The app shall respond with a message indicating any missing credentials.
 
 [(See test cases)](TEST_CASE_LIST.md/#register-user-api)
 
