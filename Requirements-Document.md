@@ -5,6 +5,87 @@ The Productivity App is a web-based application designed to enhance users' produ
 
 ## Functional Requirements
 
+### Authentication Section
+
+**Login User Functionality**
+
+Component requirements
+
+- The app shall display the login form.
+- The app shall display the site logo.
+- The app shall display a 'You need to login to continue.' text.
+- The app shall display an email input.
+- The app shall display an password input
+- The app shall display a 'Remember Me' button.
+- The app shall display a 'LOGIN' button.
+- The app shall display a 'CREATE ACCOUNT' button.
+- The app shall have focus set on then email field.
+- The app shall display a password input field of type password.
+
+Functional requirements
+
+Positive Requirements
+
+- The app shall refirect to login page when user is not logged in.
+- The app shall allow the user to login with valid credentials.
+- The app shall display a success message on login success.
+- The app shall allow the user to check a 'Remember Me' checkbox and have his email pre-written on the email input on next visit.
+- The app shall not display the user's email on the email field when "Remember Me" checkbox isn not checked.
+- The app shall redirect to the 'Register User' form when CREATE ACCOUNT button is clicked.
+
+Negative Requirements
+
+- The app shall not allow the user to login with invalid credentials.
+- The app shall display an alert message when either email or password are invalid.
+- The app shall display error label 'Email address not registered.' when submitting an unregistered email.
+- The app shall display error label 'An email address is required.' when submitting an empty email address.
+- The app shall display error label 'A password is required.' when submitting an empty password.
+
+[(See test cases)](TEST_CASE_LIST.md/#login-user)
+
+**Register User Functionality**
+
+Component requirements
+
+- The app shall display the site logo.
+- The app shall display the register form.
+- The app shall display an username input.
+- The app shall display an email input.
+- The app shall display an password input.
+- The app shall display an password confirmation input.
+- The app shall display a 'REGISTER' button.
+- The app shall have focus set on then username field.
+- The app shall display a password input field of type password.
+- The app shall display a password confirmation input field of type password.
+- The app shall display a 'Already have an account? Login here!' link that redirects to login page.
+
+Functioanal requirements
+
+Positive Requirements
+
+- The app shall allow the user to register with valid credentials.
+- The app shall display a success message on register success.
+
+Negative Requirements
+
+- The app shall not allow user to register with existing credentials.
+- The app shall display an alert message when username, email, password or password confirmation are invalid.
+- The app shall display error label 'A username is required.' when submitting empty username.
+- The app shall display error label 'A email address is required.' when submitting empty email address.
+- The app shall display error label 'Email address is invalid.' when submitting an invalid email address.
+- The app shall display error label 'A password is required.' submitting empty password.
+- The app shall display error label 'Password is invalid.' when submitting an invalid password .
+- The app shall display error label 'A password confirmation is required.' when submitting empty password confirmation.
+- The app shall display error label 'Passwords do not match.' when submitting incorrect password confirmation
+- The app shall display error label 'password must be at least 8 characters' when submitting a password without at least 8 characters.
+- The app shall display error label 'password must contain at least 1 uppercase character' when submitting a password without at least 1 uppercase character.
+- The app shall display error label 'password must contain at least 1 lowercase character' when submitting a
+  password without at least 1 lowercase character.
+- The app shall display error label 'password must contain at least 1 number character' when submitting a password without at least 1 number character.
+- The app shall display error label 'password must contain at least 1 special character' when submitting a password without at least 1 special character.
+
+[(See test cases)](TEST_CASE_LIST.md/#register-user)
+
 ### Todo Section
 
 #### **Add Todo:** 
