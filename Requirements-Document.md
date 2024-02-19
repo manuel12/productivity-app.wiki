@@ -241,6 +241,32 @@ Positive Requirements
 * Blog posts can include text, images, and links.
 * Posts can be saved as drafts or published publicly.
 
+## **API Requirements:**
+
+### **Authentication Section:**
+
+#### **Login User:**
+
+- The system shall allow a user to log in with valid (existing) data.
+- The system shall include a success message in its response.
+- The system shall include the correct user properties in its response.
+- The system shall not allow a user to log in with invalid (unexisting) data.
+- The system shall not allow a user to log in with empty data.
+- The system shall respond with a message indicating any missing credentials.
+
+[(See test cases)](TEST_CASE_LIST.md/#login-user-api)
+
+#### **Register User:**
+
+- The system shall allow a user to register with valid data.
+- The system shall respond with a success message when registering user.
+- The system shall respond with the correct properties for the registered user
+- The system shall not allow a user to register with invalid (existing) data.
+- The system shall not allow a user to register with empty data.
+- The system shall respond with a message indicating any missing credentials.
+
+[(See test cases)](TEST_CASE_LIST.md/#register-user-api)
+
 ## Non-Functional Requirements
 
 ### Components
