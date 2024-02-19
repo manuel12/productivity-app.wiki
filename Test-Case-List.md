@@ -293,9 +293,9 @@ Positive tests
 Negative tests
 - ✅ should not update a todo with invalid data.
 - ✅ should not update a todo with invalid id.
-- should not update todo with empty data.
-- should respond with a message indicating any missing data.
-- should not update a todo with invalid token.
+- ✅ should not update todo with empty data.
+- ✅ should respond with a message indicating any missing data.
+- ✅ should not update a todo with invalid token.
 
 [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/update-todo.cy.js)
 
@@ -306,9 +306,7 @@ Positive tests
 
 Negative tests
 - ✅ should not delete a todo with invalid id.
-- should not delete todo with empty data.
-- should respond with a message indicating any missing data.
-- should not delete a todo with invalid token.
+- ✅ should not delete a todo with invalid token.
 
 [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/delete-todo.cy.js)
 
