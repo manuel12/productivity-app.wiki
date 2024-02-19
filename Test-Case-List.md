@@ -2,6 +2,41 @@
 ✅ = Automated Test Case implemented
 ## **Functional Testing:**
 
+### **Authentication Section:**
+
+#### **Login User:**
+
+Component tests
+
+- should display the login form.
+- should display the site logo.
+- should display a "You need to login to continue." text.
+- should display an email input.
+- should display an password input.
+- should display a "Remember Me" button.
+- should display a "LOGIN" button.
+- should display a "CREATE ACCOUNT" button.
+- should have focus set on then email field.
+- should display a password input field of type password.
+
+Functional tests
+
+Positive tests
+
+- should redirect to login page when user is not logged in.
+- should allow the user to login with valid credentials.
+- should display a success message on login success.
+- should allow the user to check a 'Remember Me' button and have his email pre-written on the email input on next visit.
+- should not display the user's email on the email field when "Remember Me" checkbox isn not checked.
+- should redirect to the 'Register User' form when CREATE ACCOUNT button is clicked.
+
+Negative tests
+
+- should not allow the user to login with invalid credentials.
+- should display an alert message when either email or password are invalid.
+- should display error label 'An email address is required.' when submitting an empty email address.
+- should display error label 'A password is required.' when submitting an empty password.
+
 ### **Todo Section:**
 
 #### **Add Todo:** 
