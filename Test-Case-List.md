@@ -268,18 +268,21 @@ Positive tests
 
 Negative tests
 - ✅ should not create a todo with invalid data.
-- should not allow a user to create todo with empty data.
-- should respond with a message indicating any missing data.
-- should not create a todo with invalid token.
+- ✅ should not allow a user to create todo with empty data.
+- ✅ should respond with a message indicating any missing data.
+- ✅ should not create a todo with invalid token.
 
 [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/create-todo.cy.js)
 
 #### **Read Todo:** 
 Positive tests
-- should retrieve all existing todos.
-- should retrieve a specific todo.
-- should have completed and description properties on returned todos.
-- should have the correct type on returned todos.
+- ✅ should retrieve all existing todos.
+- ✅ should retrieve a specific todo.
+- ✅ should have completed and description properties on returned todos.
+- ✅ should have the correct type on returned todos.
+
+Negative tests
+- ✅ should not retrieve a todo with invalid token.
 
 [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/read-todo.cy.js)
 
