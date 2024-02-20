@@ -240,27 +240,27 @@ Positive tests
 
 #### **Login User API:**
 Positive tests
-- should allow a user to log in with valid (existing) data.
-- should include a success message in its response.
-- should include the correct user properties in its response.
+- ✅ should allow a user to log in with valid (existing) data.
+- ✅ should include a success message in its response.
+- ✅ should include the correct user properties in its response.
 
 Negative tests
-- should not allow a user to log in with invalid (unexisting) data.
-- should not allow a user to log in with empty data.
-- should respond with a message indicating any missing credentials.
+- ✅ should not allow a user to log in with invalid (unexisting) data.
+- ✅ should not allow a user to log in with empty data.
+- ✅ should respond with a message indicating any missing credentials.
 
 [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/authentication/login-user.cy.js)
 
 #### **Register User API:**
 Positive tests
-- should allow a user to register with valid data.
-- should respond with a success message when registering user.
-- should respond with the correct properties for the registered user.
+- ✅ should allow a user to register with valid data.
+- ✅ should respond with a success message when registering user.
+- ✅ should respond with the correct properties for the registered user.
 
 Negative tests
-- should not allow a user to register with invalid (existing) data.
-- should not allow a user to register with empty data.
-- should respond with a message indicating any missing credentials.
+- ✅ should not allow a user to register with invalid (existing) data.
+- ✅ should not allow a user to register with empty data.
+- ✅ should respond with a message indicating any missing credentials.
 
 [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/authentication/register-user.cy.js)
 
