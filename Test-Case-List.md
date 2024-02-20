@@ -34,6 +34,7 @@ Negative tests
 
 - should not allow the user to login with invalid credentials.
 - should display an alert message when either email or password are invalid.
+- should display error label 'Email address not registered.' when submitting an unregistered email.
 - should display error label 'An email address is required.' when submitting an empty email address.
 - should display error label 'A password is required.' when submitting an empty password.
 
