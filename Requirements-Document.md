@@ -246,10 +246,12 @@ Positive Requirements
 ### **Authentication Section:**
 
 #### **Login User:**
-
+Positive tests
 - The app shall allow a user to log in with valid (existing) data.
 - The app shall include a success message in its response.
 - The app shall include the correct user properties in its response.
+
+Negative Requirements
 - The app shall not allow a user to log in with invalid (unexisting) data.
 - The app shall not allow a user to log in with empty data.
 - The app shall respond with a message indicating any missing credentials.
@@ -257,10 +259,12 @@ Positive Requirements
 [(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#login-user-api)
 
 #### **Register User:**
-
+Positive tests
 - The app shall allow a user to register with valid data.
 - The app shall respond with a success message when registering user.
-- The app shall respond with the correct properties for the registered user
+- The app shall respond with the correct properties for the registered user.
+
+Negative Requirements
 - The app shall not allow a user to register with invalid (existing) data.
 - The app shall not allow a user to register with empty data.
 - The app shall respond with a message indicating any missing credentials.
