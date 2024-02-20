@@ -104,7 +104,7 @@ Positive tests
 - ✅ should edit a todo.
 - ✅ should persist edited todos after page reload.
 
-Negative Requirements
+Negative tests
 - ✅ should not allow to edit a todo so it has more than 40 characters.
 - ✅ should display an error label "Todo cannot contain more than 40 characters" when edited todo exceeds that amount.
 - ✅ should not allow to edit a todo so it has less than 3 characters.
@@ -140,7 +140,7 @@ Positive tests
 - ✅ should display the average number of completed todos per day.
 - ✅ should display the percentage increase/decrease indicator for completed todos.
 
-Negative Requirements
+Negative tests
 - ✅ should display 0 as the number of completed todos today when user sets todos as complete and then sets them as uncomplete.
 - ✅ should display 0 as the number of average daily completed todos today when user sets todos as complete and then sets them as uncomplete.
 - ✅ should display 0% as the number of percentage difference when user sets todos as complete and then sets them as uncomplete.
@@ -239,10 +239,12 @@ Positive tests
 ### **Authentication Section:**
 
 #### **Login User API:**
-
+Positive tests
 - should allow a user to log in with valid (existing) data.
 - should include a success message in its response.
 - should include the correct user properties in its response.
+
+Negative tests
 - should not allow a user to log in with invalid (unexisting) data.
 - should not allow a user to log in with empty data.
 - should respond with a message indicating any missing credentials.
@@ -250,10 +252,12 @@ Positive tests
 [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/authentication/login-user.cy.js)
 
 #### **Register User API:**
-
+Positive tests
 - should allow a user to register with valid data.
 - should respond with a success message when registering user.
 - should respond with the correct properties for the registered user.
+
+Negative tests
 - should not allow a user to register with invalid (existing) data.
 - should not allow a user to register with empty data.
 - should respond with a message indicating any missing credentials.
