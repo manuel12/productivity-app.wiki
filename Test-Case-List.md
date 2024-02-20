@@ -38,6 +38,8 @@ Negative tests
 - should display error label 'An email address is required.' when submitting an empty email address.
 - should display error label 'A password is required.' when submitting an empty password.
 
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/authentication/login-user.cy.js)
+
 #### **Register User:**
 
 Component tests
@@ -77,7 +79,8 @@ Negative tests
 - should display error label 'password must contain at least 1 lowercase character' when submitting a password without at least 1 lowercase character.
 - should display error label 'password must contain at least 1 number character' when submitting a password without at least 1 number character.
 - should display error label 'password must contain at least 1 special character' when submitting a password without at least 1 special character.
-[(See test code)](/e2e/cypress/e2e/functional/authentication/register-user.cy.js)
+
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/authentication/register-user.cy.js)
 
 ### **Todo Section:**
 
@@ -244,7 +247,7 @@ Positive tests
 - should not allow a user to log in with empty data.
 - should respond with a message indicating any missing credentials.
 
-[(See test code)](/e2e/cypress/e2e/api/authentication/login-user.cy.js)
+[[(See test code)][(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/authentication/login-user.cy.js)
 
 #### **Register User API:**
 
@@ -255,7 +258,7 @@ Positive tests
 - should not allow a user to register with empty data.
 - should respond with a message indicating any missing credentials.
 
-[(See test code)](/e2e/cypress/e2e/api/authentication/register-user.cy.js)
+[(See test code)][(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/authentication/register-user.cy.js)
 
 ### **Todo Section:**
 
