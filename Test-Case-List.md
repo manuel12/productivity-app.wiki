@@ -276,7 +276,7 @@ Negative tests
 - ✅ should respond with a message indicating any missing data.
 - ✅ should not create a todo with invalid token.
 
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/authentication/create-todo.cy.js)
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/todo/create-todo.cy.js)
 
 #### **Read Todo:** 
 Positive tests
@@ -288,7 +288,7 @@ Positive tests
 Negative tests
 - ✅ should not retrieve a todo with invalid token.
 
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/authentication/read-todo.cy.js)
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/todo/read-todo.cy.js)
 
 #### **Update Todo:** 
 Positive tests
@@ -301,7 +301,7 @@ Negative tests
 - ✅ should respond with a message indicating any missing data.
 - ✅ should not update a todo with invalid token.
 
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/authentication/update-todo.cy.js)
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/todo/update-todo.cy.js)
 
 #### **Delete Todo:** 
 Positive tests
@@ -312,7 +312,7 @@ Negative tests
 - ✅ should not delete a todo with invalid id.
 - ✅ should not delete a todo with invalid token.
 
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/authentication/delete-todo.cy.js)
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/todo/delete-todo.cy.js)
 
 ## **Component Testing:**
 
