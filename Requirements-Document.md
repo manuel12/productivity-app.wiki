@@ -267,6 +267,60 @@ Positive Requirements
 
 [(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#register-user-api)
 
+### **Todo Section:**
+
+#### **Create Todo:** 
+Positive tests
+- The app shall create a todo with valid data.
+- The app shall have correct success message on response.
+- The app shall have properties of correct type.  
+- The app shall have last id on response.
+- The app shall add +1 to the current number of todos.
+
+Negative tests
+- The app shall not create a todo with invalid data.
+- The app shall not allow a user to create todo with empty data.
+- The app shall respond with a message indicating any missing data.
+- The app shall not create a todo with invalid token.
+
+[(See test cases)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/create-todo.cy.js)
+
+#### **Read Todo:** 
+Positive tests
+- The app shall retrieve all existing todos.
+- The app shall retrieve a specific todo.
+- The app shall have completed and description properties on returned todos.
+- The app shall have the correct type on returned todos.
+
+Negative tests
+- The app shall not retrieve a todo with invalid token.
+
+[(See test cases)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/read-todo.cy.js)
+
+#### **Update Todo:** 
+Positive tests
+- The app shall update a specific todo with valid data.
+
+Negative tests
+- The app shall not update a todo with invalid data.
+- The app shall not update a todo with invalid id.
+- The app shall not update todo with empty data.
+- The app shall respond with a message indicating any missing data.
+- The app shall not update a todo with invalid token.
+
+[(See test cases)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/update-todo.cy.js)
+
+#### **Delete Todo:** 
+Positive tests
+- The app shall delete a specific todo with valid id.
+- The app shall subtract -1 to the current number of todos when deleting one.
+
+Negative tests
+- The app shall not delete a todo with invalid id.
+- The app shall not delete a todo with invalid token.
+
+[(See test cases)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/delete-todo.cy.js)
+
 ## Non-Functional Requirements
 
 ### Components
