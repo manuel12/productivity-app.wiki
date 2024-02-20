@@ -254,7 +254,7 @@ Positive Requirements
 - The app shall not allow a user to log in with empty data.
 - The app shall respond with a message indicating any missing credentials.
 
-[(See test cases)](TEST_CASE_LIST.md/#login-user-api)
+[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#login-user-api)
 
 #### **Register User:**
 
@@ -265,7 +265,7 @@ Positive Requirements
 - The app shall not allow a user to register with empty data.
 - The app shall respond with a message indicating any missing credentials.
 
-[(See test cases)](TEST_CASE_LIST.md/#register-user-api)
+[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#register-user-api)
 
 ## Non-Functional Requirements
 
