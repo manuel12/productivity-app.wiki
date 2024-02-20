@@ -41,7 +41,7 @@ Negative Requirements
 - The app shall display error label 'An email address is required.' when submitting an empty email address.
 - The app shall display error label 'A password is required.' when submitting an empty password.
 
-[(See test cases)](TEST_CASE_LIST.md/#login-user)
+[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#login-user)
 
 **Register User Functionality**
 
@@ -84,7 +84,7 @@ Negative Requirements
 - The app shall display error label 'password must contain at least 1 number character' when submitting a password without at least 1 number character.
 - The app shall display error label 'password must contain at least 1 special character' when submitting a password without at least 1 special character.
 
-[(See test cases)](TEST_CASE_LIST.md/#register-user)
+[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#register-user)
 
 ### Todo Section
 
