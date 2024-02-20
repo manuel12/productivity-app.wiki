@@ -279,7 +279,7 @@ Positive Requirements
 - The app shall display input with placeholder text "Add new todos...".
 - The app shall display button with the text "Add Todo".
 
-[(See test cases)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/component/todo/TodoPage.cy.js)
+[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#component-testing)
 
 ### Performance
 * The application should load within 3 seconds on standard internet connections.
