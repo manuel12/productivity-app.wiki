@@ -59,7 +59,7 @@ Component requirements
 - The app shall display a password confirmation input field of type password.
 - The app shall display a 'Already have an account? Login here!' link that redirects to login page.
 
-Functioanal requirements
+Functional requirements
 
 Positive Requirements
 
@@ -246,7 +246,7 @@ Positive Requirements
 ### **Authentication Section:**
 
 #### **Login User:**
-Positive tests
+Positive Requirements
 - The app shall allow a user to log in with valid (existing) data.
 - The app shall include a success message in its response.
 - The app shall include the correct user properties in its response.
@@ -259,7 +259,7 @@ Negative Requirements
 [(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#login-user-api)
 
 #### **Register User:**
-Positive tests
+Positive Requirements
 - The app shall allow a user to register with valid data.
 - The app shall respond with a success message when registering user.
 - The app shall respond with the correct properties for the registered user.
@@ -274,14 +274,14 @@ Negative Requirements
 ### **Todo Section:**
 
 #### **Create Todo:** 
-Positive tests
+Positive Requirements
 - The app shall allow a user to create a todo with valid data.
 - The app shall have correct success message on response.
 - The app shall have properties of correct type.  
 - The app shall have last id on response.
 - The app shall add +1 to the current number of todos.
 
-Negative tests
+Negative Requirements
 - The app shall not allow a user to create a todo with invalid data.
 - The app shall not allow a user to create todo with empty data.
 - The app shall respond with a message indicating any missing data.
@@ -290,22 +290,22 @@ Negative tests
 [(See test cases)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/create-todo.cy.js)
 
 #### **Read Todo:** 
-Positive tests
+Positive Requirements
 - The app shall allow a user to retrieve all existing todos.
 - The app shall allow a user to retrieve a specific todo.
 - The app shall have completed and description properties on returned todos.
 - The app shall have the correct type on returned todos.
 
-Negative tests
+Negative Requirements
 - The app shall not allow a user to retrieve a todo with invalid token.
 
 [(See test cases)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/read-todo.cy.js)
 
 #### **Update Todo:** 
-Positive tests
+Positive Requirements
 - The app shall allow a user to update a specific todo with valid data.
 
-Negative tests
+Negative Requirements
 - The app shall not allow a user to update a todo with invalid data.
 - The app shall not allow a user to update a todo with invalid id.
 - The app shall not allow a user to update todo with empty data.
@@ -315,11 +315,11 @@ Negative tests
 [(See test cases)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/update-todo.cy.js)
 
 #### **Delete Todo:** 
-Positive tests
+Positive Requirements
 - The app shall allow a user to delete a specific todo with valid id.
 - The app shall subtract -1 to the current number of todos when deleting one.
 
-Negative tests
+Negative Requirements
 - The app shall not allow a user to delete a todo with invalid id.
 - The app shall not allow a user to delete a todo with invalid token.
 
