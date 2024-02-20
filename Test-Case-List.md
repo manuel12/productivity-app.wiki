@@ -247,7 +247,7 @@ Positive tests
 - should not allow a user to log in with empty data.
 - should respond with a message indicating any missing credentials.
 
-[[(See test code)][(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/authentication/login-user.cy.js)
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/authentication/login-user.cy.js)
 
 #### **Register User API:**
 
@@ -258,7 +258,7 @@ Positive tests
 - should not allow a user to register with empty data.
 - should respond with a message indicating any missing credentials.
 
-[(See test code)][(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/authentication/register-user.cy.js)
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/authentication/register-user.cy.js)
 
 ### **Todo Section:**
 
