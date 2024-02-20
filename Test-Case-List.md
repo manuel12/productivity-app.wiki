@@ -23,17 +23,17 @@ Functional tests
 
 Positive tests
 
-- should redirect to login page when user is not logged in.
-- should allow the user to login with valid credentials.
-- should display a success message on login success.
-- should allow the user to check a 'Remember Me' button and have his email pre-written on the email input on next visit.
-- should not display the user's email on the email field when "Remember Me" checkbox isn not checked.
-- should redirect to the 'Register User' form when CREATE ACCOUNT button is clicked.
+- ✅ should redirect to login page when user is not logged in.
+- ✅ should allow the user to login with valid credentials.
+- ✅ should display a success message on login success.
+- ✅ should allow the user to check a 'Remember Me' button and have his email pre-written on the email input on next visit.
+- ✅ should not display the user's email on the email field when "Remember Me" checkbox isn not checked.
+- ✅ should redirect to the 'Register User' form when CREATE ACCOUNT button is clicked.
 
 Negative tests
 
-- should not allow the user to login with invalid credentials.
-- should display an alert message when either email or password are invalid.
+- ✅ should not allow the user to login with invalid credentials.
+- ✅ should display an alert message when either email or password are invalid.
 - should display error label 'Email address not registered.' when submitting an unregistered email.
 - should display error label 'An email address is required.' when submitting an empty email address.
 - should display error label 'A password is required.' when submitting an empty password.
@@ -60,12 +60,12 @@ Functional tests
 
 Positive tests
 
-- should allow the user to register with valid credentials.
-- should display a success message on register success.
+- ✅ should allow the user to register with valid credentials.
+- ✅ should display a success message on register success.
 
 Negative tests
 
-- should not allow user to register with existing credentials.
+- ✅ should not allow user to register with existing credentials.
 - should display an alert message when username, email, password or password confirmation are invalid.
 - should display error label 'A username is required.' when submitting empty username.
 - should display error label 'username must be at least 6 characters' when submitting an invalid username.
