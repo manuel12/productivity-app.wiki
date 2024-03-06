@@ -7,22 +7,25 @@ The Productivity App is a web-based application designed to enhance users' produ
 
 ### Authentication Section
 
-**Login User Functionality**
+**Login User**
 
-Component requirements
+_Component requirements_
 
-- The app shall display the login form.
-- The app shall display the site logo.
-- The app shall display a 'You need to login to continue.' text.
-- The app shall display an email input.
-- The app shall display an password input
-- The app shall display a 'Remember Me' button.
-- The app shall display a 'LOGIN' button.
-- The app shall display a 'CREATE ACCOUNT' button.
-- The app shall have focus set on then email field.
-- The app shall display a password input field of type password.
+LoginPage
+- Shall display the login form.
+- Shall display the site logo.
 
-Functional requirements
+LoginForm
+- Shall display a 'You need to login to continue.' text.
+- Shall display an email input.
+- Shall display an password input
+- Shall display a 'Remember Me' button.
+- Shall display a 'LOGIN' button.
+- Shall display a 'CREATE ACCOUNT' button.
+- Shall have focus set on then email field.
+- Shall display a password input field of type password.
+ 
+_Functional requirements_
 
 Positive Requirements
 
@@ -43,23 +46,26 @@ Negative Requirements
 
 [(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#login-user)
 
-**Register User Functionality**
+**Register User**
 
-Component requirements
+_Component requirements_
 
-- The app shall display the site logo.
-- The app shall display the register form.
-- The app shall display an username input.
-- The app shall display an email input.
-- The app shall display an password input.
-- The app shall display an password confirmation input.
-- The app shall display a 'REGISTER' button.
-- The app shall have focus set on then username field.
-- The app shall display a password input field of type password.
-- The app shall display a password confirmation input field of type password.
-- The app shall display a 'Already have an account? Login here!' link that redirects to login page.
+RegisterPage
+- Shall display the site logo.
+- Shall display the register form.
 
-Functional requirements
+RegisterForm
+- Shall display an username input.
+- Shall display an email input.
+- Shall display an password input.
+- Shall display an password confirmation input.
+- Shall display a 'REGISTER' button.
+- Shall have focus set on then username field.
+- Shall display a password input field of type password.
+- Shall display a password confirmation input field of type password.
+- Shall display a 'Already have an account? Login here!' link that redirects to login page.
+
+_Functional requirements_
 
 Positive Requirements
 
@@ -87,6 +93,21 @@ Negative Requirements
 [(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#register-user)
 
 ### Todo Section
+
+_Component requirements_
+
+TodoPage
+- Shall display h1 heading with the text "To Dos".
+
+TodoStatistics
+- Shall display first statistics block with the text "Completed todos:".
+- Shall display second statistics block with the text "Avg daily completed todos:".
+- Shall display third statistics block with the text "Percentage difference:".
+
+TodoList
+- Shall display input with placeholder text "Add new todos...".
+- Shall display button with the text "Add Todo".
+
 
 #### **Add Todo:** 
 Positive Requirements
