@@ -6,10 +6,13 @@
 
 #### **Login User:**
 
-Component tests
+_Component tests_
 
+LoginPage
 - should display the login form.
 - should display the site logo.
+
+LoginForm
 - should display a "You need to login to continue." text.
 - should display an email input.
 - should display an password input.
@@ -19,7 +22,7 @@ Component tests
 - should have focus set on then email field.
 - should display a password input field of type password.
 
-Functional tests
+_Functional tests_
 
 Positive tests
 
@@ -42,10 +45,13 @@ Negative tests
 
 #### **Register User:**
 
-Component tests
+_Component tests_
 
+RegisterPage
 - should display the site logo.
 - should display the register form.
+
+RegisterForm
 - should display an username input.
 - should display an email input.
 - should display an password input.
@@ -56,7 +62,7 @@ Component tests
 - should display a password confirmation input field of type password.
 - should display a 'Already have an account? Login here!' link that redirects to login page.
 
-Functional tests
+_Functional tests_
 
 Positive tests
 
@@ -83,6 +89,20 @@ Negative tests
 [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/authentication/register-user.cy.js)
 
 ### **Todo Section:**
+
+_Component tests_
+
+TodoPage
+- should display h1 heading with the text "To Dos".
+
+TodoStatistics
+- should display first statistics block with the text "Completed todos:".
+- should display second statistics block with the text "Avg daily completed todos:".
+- should display third statistics block with the text "Percentage difference:".
+
+TodoList
+- should display input with placeholder text "Add new todos...".
+- should display button with the text "Add Todo".
 
 #### **Add Todo:** 
 Positive tests
