@@ -99,16 +99,22 @@ Negative tests
 _Component tests_
 
 TodoPage
-- should display h1 heading with the text "To Dos".
+- ✅ should display h1 heading with the text "To Dos".
+
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/component/todo/TodoPage.cy.js)
 
 TodoStatistics
-- should display first statistics block with the text "Completed todos:".
-- should display second statistics block with the text "Avg daily completed todos:".
-- should display third statistics block with the text "Percentage difference:".
+- ✅ should display first statistics block with the text "Completed todos:".
+- ✅ should display second statistics block with the text "Avg daily completed todos:".
+- ✅ should display third statistics block with the text "Percentage difference:".
+
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/component/todo/TodoStatistics.cy.js)
 
 TodoList
-- should display input with placeholder text "Add new todos...".
-- should display button with the text "Add Todo".
+- ✅ should display input with placeholder text "Add new todos...".
+- ✅ should display button with the text "Add Todo".
+
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/component/todo/TodoList.cy.js)
 
 #### **Add Todo:** 
 Positive tests
