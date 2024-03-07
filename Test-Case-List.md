@@ -192,80 +192,6 @@ Positive tests
 
 [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/todo/tabs.cy.js)
 
-### **Dailies Section:**
-#### **Add Daily Todo:** 
-Positive tests
-- ✅ should add a daily by writing on input and clicking the "Add daily" button.
-- ✅ should add a daily by writing on input and pressing enter key.
-- ✅ should display the daily correctly on the list.
-- should persist added dailies after page reload.
-
-Negative tests
-- ✅ should not add dailies with more than 40 characters.
-- ✅ should not add dailies when leaving the input empty.
-
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/daily/add-daily-todo.cy.js)
-
-#### **Edit Daily Todo:** 
-Positive tests
-- ✅ should edit an existing daily.
-- should persist edited dailies after page reload.
-
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/daily/edit-daily-todo.cy.js)
-
-#### **Delete Daily Todo:** 
-Positive tests
-- ✅ should delete a daily and remove it from the daily list.
-- should persist deleted dailies after page reload.
-
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/daily/delete-daily-todo.cy.js)
-
-#### **Complete Daily Todo:** 
-Positive tests
-- ✅ should mark a daily as complete.
-- ✅ should add a line-through to daily text when marked as completed.
-
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/daily/complete-daily-todo.cy.js)
-
-#### **Reorder Daily Todos:** 
-Positive tests
-- should reorder dailies by dragging them up and down.
-- should persist reordered dailies after a page reload.
-- should edit reordered dailies.
-
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/daily/reorder-daily.cy.js)
-
-#### **Next Day Activation:** 
-Positive tests
-- ✅ should reactivate completed dailies at the start of the next day.
-
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/daily/next-day-activation.cy.js)
-
-#### **Streak Counter:** 
-Positive tests
-- ✅ should update streak counter correctly when a daily is completed consecutively.
-- ✅ should reset the streak counter to 0 when a daily is not completed for more than 1 day.
-
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/daily/streak-counter.cy.js)
-
-### **Learnings Section:**
-#### **Add Learning:**
-- Verify a new learning can be added.
-- Verify the learning appears in the learnings table.
-
-#### **Ordering of Learnings:**
-- Verify learnings are ordered based on the number of occurrences.
-- Verify most repeated learnings appear first.
-
-### **Blog Section:**
-#### **Write a Blog Post:**
-- Verify a user can create and save a new blog post.
-- Verify the post appears in the drafts section.
-
-#### **Publish a Blog Post:**
-- Verify a draft blog post can be published.
-- Verify the post is visible publicly.
-
 ## **API Testing:**
 
 ### **Authentication Section:**
@@ -349,15 +275,3 @@ Negative tests
 - ✅ should not delete a todo with invalid token.
 
 [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/todo/delete-todo.cy.js)
-
-## **Component Testing:**
-
-**Todo Section:** 
-- ✅ should display h1 heading with the text "To Dos".
-- ✅ should display first statistics block with the text "Completed todos:".
-- ✅ should display second statistics block with the text "Avg daily completed todos:".
-- ✅ should display third statistics block with the text "Percentage difference:".
-- ✅ should display input with placeholder text "Add new todos...".
-- ✅ should display button with the text "Add Todo".
-
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/component/todo/TodoPage.cy.js)
