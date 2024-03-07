@@ -78,18 +78,18 @@ Negative tests
 
 - ✅ should not allow user to register with existing credentials.
 - should display an alert message when username, email, password or password confirmation are invalid.
-- should display error label 'A username is required.' when submitting empty username.
-- should display error label 'username must be at least 6 characters' when submitting an invalid username.
-- should display error label 'A email address is required.' when submitting empty email address.
-- should display error label 'Email address is invalid.' when submitting an invalid email address.
-- should display error label 'A password is required.' appears submitting empty password.
-- should display error label 'A password confirmation is required.' when submitting empty password confirmation.
-- should display error label 'Passwords do not match.' when submitting incorrect password confirmation.
-- should display error label 'password must be at least 8 characters' when submitting a password without at least 8 characters.
-- should display error label 'password must contain at least 1 uppercase character' when submitting a password without at least 1 uppercase character.
-- should display error label 'password must contain at least 1 lowercase character' when submitting a password without at least 1 lowercase character.
-- should display error label 'password must contain at least 1 number character' when submitting a password without at least 1 number character.
-- should display error label 'password must contain at least 1 special character' when submitting a password without at least 1 special character.
+- ✅ should display error label 'A username is required.' when submitting empty username.
+- ✅ should display error label 'username must be at least 6 characters' when submitting an invalid username.
+- ✅ should display error label 'A email address is required.' when submitting empty email address.
+- ✅ should display error label 'Email address is invalid.' when submitting an invalid email address.
+- ✅ should display error label 'A password is required.' appears submitting empty password.
+- ✅ should display error label 'A password confirmation is required.' when submitting empty password confirmation.
+- ✅ should display error label 'Passwords do not match.' when submitting incorrect password confirmation.
+- ✅ should display error label 'Password must be at least 8 characters.' when submitting a password without at least 8 characters.
+- ✅ should display error label 'Password must contain at least 1 uppercase character.' when submitting a password without at least 1 uppercase character.
+- ✅ should display error label 'Password must contain at least 1 lowercase character.' when submitting a password without at least 1 lowercase character.
+- ✅ should display error label 'Password must contain at least 1 number character.' when submitting a password without at least 1 number character.
+- ✅ should display error label 'Password must contain at least 1 special character.' when submitting a password without at least 1 special character.
 
 [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/authentication/register-user.cy.js)
 
