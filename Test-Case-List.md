@@ -9,18 +9,21 @@
 _Component tests_
 
 LoginPage
-- should display the login form.
-- should display the site logo.
+- ✅ should display the login form.
+
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/component/authentication/LoginPage.cy.js)
 
 LoginForm
-- should display a "You need to login to continue." text.
-- should display an email input.
-- should display an password input.
-- should display a "Remember Me" button.
-- should display a "LOGIN" button.
-- should display a "CREATE ACCOUNT" button.
-- should have focus set on then email field.
-- should display a password input field of type password.
+- ✅ should display a "You need to login to continue." text.
+- ✅ should display an email input.
+- ✅ should display an password input.
+- ✅ should display a "Remember Me" button.
+- ✅ should display a "LOGIN" button.
+- ✅ should display a "CREATE ACCOUNT" button.
+- ✅ should have focus set on then email field.
+- ✅ should display a password input field of type password.
+
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/component/authentication/LoginForm.cy.js)
 
 _Functional tests_
 
@@ -48,19 +51,22 @@ Negative tests
 _Component tests_
 
 RegisterPage
-- should display the site logo.
-- should display the register form.
+- ✅ should display the register form.
+
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/component/authentication/RegisterPage.cy.js)
 
 RegisterForm
-- should display an username input.
-- should display an email input.
-- should display an password input.
-- should display an password confirmation input.
-- should display a 'REGISTER' button.
-- should have focus set on then username field.
-- should display a password input field of type password.
-- should display a password confirmation input field of type password.
-- should display a 'Already have an account? Login here!' link that redirects to login page.
+- ✅ should display an username input.
+- ✅ should display an email input.
+- ✅ should display an password input.
+- ✅ should display an password confirmation input.
+- ✅ should display a 'REGISTER' button.
+- ✅ should have focus set on then username field.
+- ✅ should display a password input field of type password.
+- ✅ should display a password confirmation input field of type password.
+- ✅ should display a 'Already have an account? Login here!' link that redirects to login page.
+
+[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/component/authentication/RegisterForm.cy.js)
 
 _Functional tests_
 
