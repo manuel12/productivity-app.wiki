@@ -12,18 +12,18 @@ The Productivity App is a web-based application designed to enhance users' produ
 _Component requirements_
 
 LoginPage
-- Shall display the login form.
-- Shall display the site logo.
+- The app shall display the login form.
+- The app shall display the site logo.
 
 LoginForm
-- Shall display a 'You need to login to continue.' text.
-- Shall display an email input.
-- Shall display an password input
-- Shall display a 'Remember Me' button.
-- Shall display a 'LOGIN' button.
-- Shall display a 'CREATE ACCOUNT' button.
-- Shall have focus set on then email field.
-- Shall display a password input field of type password.
+- The app shall display a 'You need to login to continue.' text.
+- The app shall display an email input.
+- The app shall display an password input
+- The app shall display a 'Remember Me' button.
+- The app shall display a 'LOGIN' button.
+- The app shall display a 'CREATE ACCOUNT' button.
+- The app shall have focus set on then email field.
+- The app shall display a password input field of type password.
  
 _Functional requirements_
 
@@ -51,19 +51,19 @@ Negative Requirements
 _Component requirements_
 
 RegisterPage
-- Shall display the site logo.
-- Shall display the register form.
+- The app shall display the site logo.
+- The app shall display the register form.
 
 RegisterForm
-- Shall display an username input.
-- Shall display an email input.
-- Shall display an password input.
-- Shall display an password confirmation input.
-- Shall display a 'REGISTER' button.
-- Shall have focus set on then username field.
-- Shall display a password input field of type password.
-- Shall display a password confirmation input field of type password.
-- Shall display a 'Already have an account? Login here!' link that redirects to login page.
+- The app shall display an username input.
+- The app shall display an email input.
+- The app shall display an password input.
+- The app shall display an password confirmation input.
+- The app shall display a 'REGISTER' button.
+- The app shall have focus set on then username field.
+- The app shall display a password input field of type password.
+- The app shall display a password confirmation input field of type password.
+- The app shall display a 'Already have an account? Login here!' link that redirects to login page.
 
 _Functional requirements_
 
@@ -97,16 +97,16 @@ Negative Requirements
 _Component requirements_
 
 TodoPage
-- Shall display h1 heading with the text "To Dos".
+- The app shall display h1 heading with the text "To Dos".
 
 TodoStatistics
-- Shall display first statistics block with the text "Completed todos:".
-- Shall display second statistics block with the text "Avg daily completed todos:".
-- Shall display third statistics block with the text "Percentage difference:".
+- The app shall display first statistics block with the text "Completed todos:".
+- The app shall display second statistics block with the text "Avg daily completed todos:".
+- The app shall display third statistics block with the text "Percentage difference:".
 
 TodoList
-- Shall display input with placeholder text "Add new todos...".
-- Shall display button with the text "Add Todo".
+- The app shall display input with placeholder text "Add new todos...".
+- The app shall display button with the text "Add Todo".
 
 
 #### **Add Todo:** 
@@ -348,32 +348,16 @@ Negative Requirements
 
 ## Non-Functional Requirements
 
-### Components
-
-**Todo Section**
-- The app shall display h1 heading with the text "To Dos".
-- The app shall display first statistics block with the text "Completed todos:".
-- The app shall display second statistics block with the text "Avg daily completed todos:".
-- The app shall display third statistics block with the text "Percentage difference:".
-- The app shall display input with placeholder text "Add new todos...".
-- The app shall display button with the text "Add Todo".
-
-[(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#component-testing)
-
 ### Performance
 * The application should load within 3 seconds on standard internet connections.
 * The app should be responsive, providing a seamless experience on various devices and screen sizes.
 
 ### Security
-* User data, including todos and learnings, should be securely stored and encrypted.
 * Users should be required to log in with secure authentication methods.
-
-### Scalability
-* The application should handle a minimum of 10,000 concurrent users without significant performance degradation.
 
 ### Usability
 * The user interface should be intuitive and user-friendly.
-* Provide clear instructions and tooltips for features.
+* Provide clear instructions for features.
 
 ## Assumptions and Constraints
 * Assumption: Users have a basic understanding of web applications.
