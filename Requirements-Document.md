@@ -29,7 +29,7 @@ _Functional requirements_
 
 Positive Requirements
 
-- The app shall refirect to login page when user is not logged in.
+- The app shall redirect to login page when user is not logged in.
 - The app shall allow the user to login with valid credentials.
 - The app shall display a success message on login success.
 - The app shall allow the user to check a 'Remember Me' checkbox and have his email pre-written on the email input on next visit.
@@ -179,9 +179,9 @@ Positive Requirements
 - The app shall display 3 tabs above the todos list: All, Completed, Uncompleted.
 - The app shall by default have All tab active.
 - The app shall by default display all existing todos.
-- The app shall allow display all todos when user clicks on the All tab.
-- The app shall allow display only completed todos when user clicks on the Completed tab.
-- The app shall allow display only uncomplete todos when user clicks on the Uncomplete tab.
+- The app shall display all todos when user clicks on the All tab.
+- The app shall display only completed todos when user clicks on the Completed tab.
+- The app shall display only uncomplete todos when user clicks on the Uncomplete tab.
 - The app shall only have 1 active tab at any moment.
 - The app shall have as active tab the last tab clicked.
 
