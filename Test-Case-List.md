@@ -77,7 +77,7 @@ Positive tests
 Negative tests
 
 - ✅ should not allow user to register with existing credentials.
-- should display an alert message when username, email, password or password confirmation are invalid.
+- ✅ should display an alert message when username, email, password or password confirmation are invalid.
 - ✅ should display error label 'A username is required.' when submitting empty username.
 - ✅ should display error label 'username must be at least 6 characters' when submitting an invalid username.
 - ✅ should display error label 'A email address is required.' when submitting empty email address.
