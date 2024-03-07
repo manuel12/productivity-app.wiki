@@ -104,8 +104,8 @@ TodoPage
 [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/component/todo/TodoPage.cy.js)
 
 TodoStatistics
-- ✅ should display first statistics block with the text "Completed todos:".
-- ✅ should display second statistics block with the text "Avg daily completed todos:".
+- ✅ should display first statistics block with the text "Completed today:".
+- ✅ should display second statistics block with the text "Avg daily completed:".
 - ✅ should display third statistics block with the text "Percentage difference:".
 
 [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/component/todo/TodoStatistics.cy.js)
