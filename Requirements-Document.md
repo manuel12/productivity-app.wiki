@@ -76,7 +76,7 @@ Negative Requirements
 - The app shall not allow user to register with existing credentials.
 - The app shall display an alert message when username, email, password or password confirmation are invalid.
 - The app shall display error label 'A username is required.' when submitting empty username.
-- The app shall display error label 'A email address is required.' when submitting empty email address.
+- The app shall display error label 'An email address is required.' when submitting empty email address.
 - The app shall display error label 'Email address is invalid.' when submitting an invalid email address.
 - The app shall display error label 'A password is required.' submitting empty password.
 - The app shall display error label 'Password is invalid.' when submitting an invalid password .
