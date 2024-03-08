@@ -14,12 +14,12 @@ LoginPage
 [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/component/authentication/LoginPage.cy.js)
 
 LoginForm
-- ✅ should display a "You need to login to continue." text.
+- ✅ should display a 'You need to login to continue.' text.
 - ✅ should display an email input.
 - ✅ should display an password input.
-- ✅ should display a "Remember Me" button.
-- ✅ should display a "LOGIN" button.
-- ✅ should display a "CREATE ACCOUNT" button.
+- ✅ should display a 'Remember Me' button.
+- ✅ should display a 'LOGIN' button.
+- ✅ should display a 'CREATE ACCOUNT' button.
 - ✅ should have focus set on then email field.
 - ✅ should display a password input field of type password.
 
@@ -33,7 +33,7 @@ Positive tests
 - ✅ should allow the user to login with valid credentials.
 - ✅ should display a success message on login success.
 - ✅ should allow the user to check a 'Remember Me' button and have his email pre-written on the email input on next visit.
-- ✅ should not display the user's email on the email field when "Remember Me" checkbox isn not checked.
+- ✅ should not display the user's email on the email field when 'Remember Me' checkbox isn not checked.
 - ✅ should redirect to the 'Register User' form when CREATE ACCOUNT button is clicked.
 
 Negative tests
@@ -98,35 +98,35 @@ Negative tests
 _Component tests_
 
 TodoPage
-- ✅ should display h1 heading with the text "To Dos".
+- ✅ should display h1 heading with the text 'To Dos'.
 
 [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/component/todo/TodoPage.cy.js)
 
 TodoStatistics
-- ✅ should display first statistics block with the text "Completed today:".
-- ✅ should display second statistics block with the text "Avg daily completed:".
-- ✅ should display third statistics block with the text "Percentage difference:".
+- ✅ should display first statistics block with the text 'Completed today:'.
+- ✅ should display second statistics block with the text 'Avg daily completed:'.
+- ✅ should display third statistics block with the text 'Percentage difference:'.
 
 [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/component/todo/TodoStatistics.cy.js)
 
 TodoList
-- ✅ should display input with placeholder text "Add new todos...".
-- ✅ should display button with the text "Add Todo".
+- ✅ should display input with placeholder text 'Add new todos...'.
+- ✅ should display button with the text 'Add Todo'.
 
 [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/component/todo/TodoList.cy.js)
 
 #### **Add Todo:** 
 Positive tests
-- ✅ should add a todo by writing on input and clicking on a "Add todo" button.
+- ✅ should add a todo by writing on input and clicking on a 'Add todo' button.
 - ✅ should add a todo by writing on input and pressing enter key.
 - ✅ should display added todos correctly on the list.
 - ✅ should persist todos after page reload.
 
 Negative tests
 - ✅ should not allow to add a todo with more than 40 characters.
-- ✅ should display an error label "Todos cannot be more than 40 characters" when exceeding that amount.
+- ✅ should display an error label 'Todos cannot be more than 40 characters' when exceeding that amount.
 - ✅ should not allow to add a todo when leaving input field empty.
-- ✅ should display an error label indicating "Todos cannot be less than 3 characters" when falling below that amount.
+- ✅ should display an error label indicating 'Todos cannot be less than 3 characters' when falling below that amount.
 
 [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/todo/add-todo.cy.js)
 
@@ -137,9 +137,9 @@ Positive tests
 
 Negative tests
 - ✅ should not allow to edit a todo so it has more than 40 characters.
-- ✅ should display an error label "Todo cannot contain more than 40 characters" when edited todo exceeds that amount.
+- ✅ should display an error label 'Todo cannot contain more than 40 characters' when edited todo exceeds that amount.
 - ✅ should not allow to edit a todo so it has less than 3 characters.
-- ✅ should display an error label "Todo cannot contain less than 3 characters" when edited todo falls below that amount.
+- ✅ should display an error label 'Todo cannot contain less than 3 characters' when edited todo falls below that amount.
 
 [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/todo/edit-todo.cy.js)
 
@@ -180,12 +180,12 @@ Negative tests
 
 #### **Tabs:** 
 Positive tests
-- ✅ should display 3 tabs above the todos list: "All", "Completed", "Uncompleted".
+- ✅ should display 3 tabs above the todos list: 'All', 'Completed', 'Uncompleted'.
 - ✅ should by default have All tab active.
 - ✅ should by default display all existing todos.
-- ✅ should display all todos when user clicks on the "All" tab.
-- ✅ should display only completed todos when user clicks on the "Completed" tab.
-- ✅ should display only uncomplete todos when user clicks on the "Uncompleted" tab.
+- ✅ should display all todos when user clicks on the 'All' tab.
+- ✅ should display only completed todos when user clicks on the 'Completed' tab.
+- ✅ should display only uncomplete todos when user clicks on the 'Uncompleted' tab.
 - ✅ should only have 1 active tab at any moment.
 - ✅ should have as active tab the last tab clicked.
 
