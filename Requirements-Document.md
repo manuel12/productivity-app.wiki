@@ -63,8 +63,7 @@ RegisterForm
 - The app shall have focus set on then username field.
 - The app shall display a password input field of type password.
 - The app shall display a password confirmation input field of type password.
-- The app shall display a 'Already have an account? Login here!' link that redirects to login page.
-
+- The app shall display a 'Already have an account?' text and 'LOGIN' button that redirects to login page.
 _Functional requirements_
 
 Positive Requirements
