@@ -63,7 +63,7 @@ RegisterForm
 - ✅ should have focus set on then username field.
 - ✅ should display a password input field of type password.
 - ✅ should display a password confirmation input field of type password.
-- ✅ should display a 'Already have an account? Login here!' link that redirects to login page.
+- ✅ should display a 'Already have an account?' text and 'LOGIN' button that redirects to login page.
 
 [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/component/authentication/RegisterForm.cy.js)
 
