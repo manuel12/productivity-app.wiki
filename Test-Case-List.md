@@ -80,7 +80,7 @@ Negative tests
 - ✅ should display an alert message when username, email, password or password confirmation are invalid.
 - ✅ should display error label 'A username is required.' when submitting empty username.
 - ✅ should display error label 'username must be at least 6 characters' when submitting an invalid username.
-- ✅ should display error label 'A email address is required.' when submitting empty email address.
+- ✅ should display error label 'An email address is required.' when submitting empty email address.
 - ✅ should display error label 'Email address is invalid.' when submitting an invalid email address.
 - ✅ should display error label 'A password is required.' appears submitting empty password.
 - ✅ should display error label 'A password confirmation is required.' when submitting empty password confirmation.
