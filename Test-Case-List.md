@@ -11,7 +11,7 @@ _Component tests_
 LoginPage
 - ✅ should display the login form.
 
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/component/authentication/LoginPage.cy.js)
+[(See test cases)](https://docs.google.com/spreadsheets/d/1s-elyy1fJ3Rk5xlKMCOGPWBd-pHyG4rGmyZOD-Ow090/edit#gid=1152460124) [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/component/authentication/LoginPage.cy.js) 
 
 LoginForm
 - ✅ should display a 'You need to login to continue.' text.
@@ -23,7 +23,7 @@ LoginForm
 - ✅ should have focus set on then email field.
 - ✅ should display a password input field of type password.
 
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/component/authentication/LoginForm.cy.js)
+[(See test cases)](https://docs.google.com/spreadsheets/d/1s-elyy1fJ3Rk5xlKMCOGPWBd-pHyG4rGmyZOD-Ow090/edit#gid=4525572) [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/component/authentication/LoginForm.cy.js)
 
 _Functional tests_
 
@@ -43,7 +43,7 @@ Negative tests
 - ✅ should display error label 'An email address is required.' when submitting an empty email address.
 - ✅ should display error label 'A password is required.' when submitting an empty password.
 
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/authentication/login-user.cy.js)
+[(See test cases)](https://docs.google.com/spreadsheets/d/1s-elyy1fJ3Rk5xlKMCOGPWBd-pHyG4rGmyZOD-Ow090/edit#gid=0) [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/authentication/login-user.cy.js)
 
 #### **Register User:**
 
@@ -52,7 +52,7 @@ _Component tests_
 RegisterPage
 - ✅ should display the register form.
 
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/component/authentication/RegisterPage.cy.js)
+[(See test cases)](https://docs.google.com/spreadsheets/d/1s-elyy1fJ3Rk5xlKMCOGPWBd-pHyG4rGmyZOD-Ow090/edit#gid=44945272) [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/component/authentication/RegisterPage.cy.js)
 
 RegisterForm
 - ✅ should display an username input.
@@ -65,7 +65,7 @@ RegisterForm
 - ✅ should display a password confirmation input field of type password.
 - ✅ should display a 'Already have an account?' text and 'LOGIN' button that redirects to login page.
 
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/component/authentication/RegisterForm.cy.js)
+[(See test cases)](https://docs.google.com/spreadsheets/d/1s-elyy1fJ3Rk5xlKMCOGPWBd-pHyG4rGmyZOD-Ow090/edit#gid=633742571) [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/component/authentication/RegisterForm.cy.js)
 
 _Functional tests_
 
@@ -91,7 +91,7 @@ Negative tests
 - ✅ should display error label 'Password must contain at least 1 number character.' when submitting a password without at least 1 number character.
 - ✅ should display error label 'Password must contain at least 1 special character.' when submitting a password without at least 1 special character.
 
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/authentication/register-user.cy.js)
+[(See test cases)](https://docs.google.com/spreadsheets/d/1s-elyy1fJ3Rk5xlKMCOGPWBd-pHyG4rGmyZOD-Ow090/edit#gid=1183102036) [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/authentication/register-user.cy.js)
 
 ### **Todo Section:**
 
@@ -100,7 +100,7 @@ _Component tests_
 TodoPage
 - ✅ should display h1 heading with the text 'To Dos'.
 
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/component/todo/TodoPage.cy.js)
+[(See test cases)](https://docs.google.com/spreadsheets/d/1s-elyy1fJ3Rk5xlKMCOGPWBd-pHyG4rGmyZOD-Ow090/edit#gid=1747891876) [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/component/todo/TodoPage.cy.js)
 
 TodoStatistics
 - ✅ should display first statistics block with the text 'Completed today:'.
