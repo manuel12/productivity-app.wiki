@@ -206,7 +206,7 @@ Negative tests
 - ✅ should not allow a user to log in with empty data.
 - ✅ should respond with a message indicating any missing credentials.
 
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/authentication/login-user.cy.js)
+[(See test cases)](https://docs.google.com/spreadsheets/d/1tIyyx_mVRb1-13qacRfBGAMCOuYCbs0bEzvpxm9Uldk/edit#gid=0) [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/authentication/login-user.cy.js)
 
 #### **Register User API:**
 Positive tests
@@ -219,7 +219,7 @@ Negative tests
 - ✅ should not allow a user to register with empty data.
 - ✅ should respond with a message indicating any missing credentials.
 
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/authentication/register-user.cy.js)
+[(See test cases)](https://docs.google.com/spreadsheets/d/1tIyyx_mVRb1-13qacRfBGAMCOuYCbs0bEzvpxm9Uldk/edit#gid=775691388) [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/authentication/register-user.cy.js)
 
 ### **Todo Section:**
 
@@ -237,7 +237,7 @@ Negative tests
 - ✅ should respond with a message indicating any missing data.
 - ✅ should not create a todo with invalid token.
 
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/todo/create-todo.cy.js)
+[(See test cases)](https://docs.google.com/spreadsheets/d/1tIyyx_mVRb1-13qacRfBGAMCOuYCbs0bEzvpxm9Uldk/edit#gid=1919746477) [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/todo/create-todo.cy.js)
 
 #### **Read Todo:** 
 Positive tests
@@ -249,7 +249,7 @@ Positive tests
 Negative tests
 - ✅ should not retrieve a todo with invalid token.
 
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/todo/read-todo.cy.js)
+[(See test cases)](https://docs.google.com/spreadsheets/d/1tIyyx_mVRb1-13qacRfBGAMCOuYCbs0bEzvpxm9Uldk/edit#gid=1695519782) [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/todo/read-todo.cy.js)
 
 #### **Update Todo:** 
 Positive tests
@@ -262,7 +262,7 @@ Negative tests
 - ✅ should respond with a message indicating any missing data.
 - ✅ should not update a todo with invalid token.
 
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/todo/update-todo.cy.js)
+[(See test cases)](https://docs.google.com/spreadsheets/d/1tIyyx_mVRb1-13qacRfBGAMCOuYCbs0bEzvpxm9Uldk/edit#gid=715699145) [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/todo/update-todo.cy.js)
 
 #### **Delete Todo:** 
 Positive tests
@@ -273,4 +273,4 @@ Negative tests
 - ✅ should not delete a todo with invalid id.
 - ✅ should not delete a todo with invalid token.
 
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/todo/delete-todo.cy.js)
+[(See test cases)](https://docs.google.com/spreadsheets/d/1tIyyx_mVRb1-13qacRfBGAMCOuYCbs0bEzvpxm9Uldk/edit#gid=700563679) [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/todo/delete-todo.cy.js)
