@@ -107,13 +107,13 @@ TodoStatistics
 - ✅ should display second statistics block with the text 'Avg daily completed:'.
 - ✅ should display third statistics block with the text 'Percentage difference:'.
 
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/component/todo/TodoStatistics.cy.js)
+[(See test cases)](https://docs.google.com/spreadsheets/d/1s-elyy1fJ3Rk5xlKMCOGPWBd-pHyG4rGmyZOD-Ow090/edit#gid=1562698825) [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/component/todo/TodoStatistics.cy.js)
 
 TodoList
 - ✅ should display input with placeholder text 'Add new todos...'.
 - ✅ should display button with the text 'Add Todo'.
 
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/component/todo/TodoList.cy.js)
+[(See test cases)](https://docs.google.com/spreadsheets/d/1s-elyy1fJ3Rk5xlKMCOGPWBd-pHyG4rGmyZOD-Ow090/edit#gid=2093713455) [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/component/todo/TodoList.cy.js)
 
 #### **Add Todo:** 
 Positive tests
@@ -128,7 +128,7 @@ Negative tests
 - ✅ should not allow to add a todo when leaving input field empty.
 - ✅ should display an error label indicating 'Todos cannot be less than 3 characters' when falling below that amount.
 
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/todo/add-todo.cy.js)
+[(See test cases)](https://docs.google.com/spreadsheets/d/1s-elyy1fJ3Rk5xlKMCOGPWBd-pHyG4rGmyZOD-Ow090/edit#gid=875166166) [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/todo/add-todo.cy.js)
 
 #### **Edit Todo:** 
 Positive tests
@@ -141,21 +141,21 @@ Negative tests
 - ✅ should not allow to edit a todo so it has less than 3 characters.
 - ✅ should display an error label 'Todo cannot contain less than 3 characters' when edited todo falls below that amount.
 
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/todo/edit-todo.cy.js)
+[(See test cases)](https://docs.google.com/spreadsheets/d/1s-elyy1fJ3Rk5xlKMCOGPWBd-pHyG4rGmyZOD-Ow090/edit#gid=1097595137) [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/todo/edit-todo.cy.js)
 
 #### **Delete Todo:**
 Positive tests
 - ✅ should delete a todo and remove it from the list.
 - ✅ should not show deleted todos after page reload.
 
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/todo/delete-todo.cy.js)
+[(See test cases)](https://docs.google.com/spreadsheets/d/1s-elyy1fJ3Rk5xlKMCOGPWBd-pHyG4rGmyZOD-Ow090/edit#gid=1034571558) [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/todo/delete-todo.cy.js)
 
 #### **Mark Todo as Complete:** 
 Positive tests
 - ✅ should mark a todo as complete.
 - ✅ should move the completed todo to the completed todos list.
 
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/todo/complete-todo.cy.js)
+[(See test cases)](https://docs.google.com/spreadsheets/d/1s-elyy1fJ3Rk5xlKMCOGPWBd-pHyG4rGmyZOD-Ow090/edit#gid=1087290644) [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/todo/complete-todo.cy.js)
 
 #### **Reorder Todos:** 
 Positive tests
@@ -163,7 +163,7 @@ Positive tests
 - ✅ should persist reordered todos order after page reload.
 - ✅ should edit reordered todos.
 
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/todo/reorder-todo.cy.js)
+[(See test cases)](https://docs.google.com/spreadsheets/d/1s-elyy1fJ3Rk5xlKMCOGPWBd-pHyG4rGmyZOD-Ow090/edit#gid=735377770) [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/todo/reorder-todo.cy.js)
 
 #### **Todo Statistics Display:** 
 Positive tests
@@ -176,7 +176,7 @@ Negative tests
 - ✅ should display 0 as the number of average daily completed todos today when user sets todos as complete and then sets them as uncomplete.
 - ✅ should display 0% as the number of percentage difference when user sets todos as complete and then sets them as uncomplete.
 
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/todo/statistics-display.cy.js)
+[(See test cases)](https://docs.google.com/spreadsheets/d/1s-elyy1fJ3Rk5xlKMCOGPWBd-pHyG4rGmyZOD-Ow090/edit#gid=505379854) [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/todo/statistics-display.cy.js)
 
 #### **Tabs:** 
 Positive tests
@@ -189,7 +189,7 @@ Positive tests
 - ✅ should only have 1 active tab at any moment.
 - ✅ should have as active tab the last tab clicked.
 
-[(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/todo/tabs.cy.js)
+[(See test cases)](https://docs.google.com/spreadsheets/d/1s-elyy1fJ3Rk5xlKMCOGPWBd-pHyG4rGmyZOD-Ow090/edit#gid=171577426) [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/todo/tabs.cy.js)
 
 ## **API Testing:**
 
