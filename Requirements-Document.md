@@ -42,7 +42,7 @@ Negative Requirements
 - The app shall display an alert message when either email or password are invalid.
 - The app shall display error label 'Email address not registered.' when submitting an unregistered email.
 - The app shall display error label 'An email address is required.' when submitting an empty email address.
-- The app shall display 'Email must be valid.' when submitting an invalid email address
+- The app shall display 'Email must be valid.' when submitting an invalid email address.
 - The app shall display error label 'A password is required.' when submitting an empty password.
 
 [(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#login-user)
