@@ -13,7 +13,6 @@ _Component requirements_
 
 LoginPage
 - The app shall display the login form.
-- The app shall display the site logo.
 
 LoginForm
 - The app shall display a 'You need to login to continue.' text.
@@ -36,13 +35,12 @@ Positive Requirements
 - The app shall persist user being logged in after page reload when 'Remember Me' checkbox is checked.
 - The app shall persist user being logged in after page reload when 'Remember Me' checkbox is not checked.
 - The app shall not display the user's email on the email field when "Remember Me" checkbox is not checked.
-- The app shall redirect to the 'Register User' form when CREATE ACCOUNT button is clicked.
+- The app shall redirect to the 'Register User' form when 'CREATE ACCOUNT' button is clicked.
 
 Negative Requirements
 
 - The app shall not allow the user to login with invalid credentials.
 - The app shall display an alert message when either email or password are invalid.
-- The app shall display error label 'Email address not registered.' when submitting an unregistered email.
 - The app shall display error label 'An email address is required.' when submitting an empty email address.
 - The app shall display 'Email must be valid.' when submitting an invalid email address.
 - The app shall display error label 'A password is required.' when submitting an empty password.
@@ -54,7 +52,6 @@ Negative Requirements
 _Component requirements_
 
 RegisterPage
-- The app shall display the site logo.
 - The app shall display the register form.
 
 RegisterForm
@@ -102,8 +99,8 @@ TodoPage
 - The app shall display h1 heading with the text "To Dos".
 
 TodoStatistics
-- The app shall display first statistics block with the text "Completed todos:".
-- The app shall display second statistics block with the text "Avg daily completed todos:".
+- The app shall display first statistics block with the text "Completed today:".
+- The app shall display second statistics block with the text "Avg daily completed:".
 - The app shall display third statistics block with the text "Percentage difference:".
 
 TodoList
@@ -122,7 +119,7 @@ Negative Requirements
 - The app shall not allow to add a todo with more than 40 characters.
 - The app shall display an error label "Todos cannot be more than 40 characters" when exceeding that amount.
 - The app shall not allow to add a todo when leaving input field empty.
-- The app shall display an error label indicating "Todos cannot be less than 3 characters" when falling below that amount.
+- The app shall display an error label "Todos cannot be less than 3 characters" when falling below that amount.
 
 [(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#add-todo)
 
@@ -143,6 +140,7 @@ Negative Requirements
 #### **Delete Todo:**
 Positive Requirements
 - The app shall allow to delete a todo and remove it from the list.
+
 Negative Requirements
 - The app shall not show deleted todos after page reload.
 
@@ -165,7 +163,7 @@ Positive Requirements
 
 #### **Todo Statistics Display:** 
 Positive Requirements
-- The app shall display the number of completed todos for the day.
+- The app shall display the number of completed todos today.
 - The app shall display the average number of completed todos per day.
 - The app shall display the percentage increase/decrease indicator for completed todos.
 
