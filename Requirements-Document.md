@@ -33,7 +33,9 @@ Positive Requirements
 - The app shall allow the user to login with valid credentials.
 - The app shall display a success message on login success.
 - The app shall allow the user to check a 'Remember Me' checkbox and have his email pre-written on the email input on next visit.
-- The app shall not display the user's email on the email field when "Remember Me" checkbox isn not checked.
+- The app shall persist user being logged in after page reload when 'Remember Me' checkbox is checked.
+- The app shall persist user being logged in after page reload when 'Remember Me' checkbox is not checked.
+- The app shall not display the user's email on the email field when "Remember Me" checkbox is not checked.
 - The app shall redirect to the 'Register User' form when CREATE ACCOUNT button is clicked.
 
 Negative Requirements
