@@ -32,8 +32,10 @@ Positive tests
 - ✅ should redirect to login page when user is not logged in.
 - ✅ should allow the user to login with valid credentials.
 - ✅ should display a success message on login success.
-- ✅ should allow the user to check a 'Remember Me' button and have his email pre-written on the email input on next visit.
-- ✅ should not display the user's email on the email field when 'Remember Me' checkbox isn not checked.
+- ✅ should allow the user to check a 'Remember Me' checkbox and have his email pre-written on the email input on next visit.
+- ✅ should persist user being logged in after page reload when 'Remember Me' checkbox is checked.
+- ✅ should persist user being logged in after page reload when 'Remember Me' checkbox is not checked.
+- ✅ should not display the user's email on the email field when 'Remember Me' checkbox is not checked.
 - ✅ should redirect to the 'Register User' form when CREATE ACCOUNT button is clicked.
 
 Negative tests
