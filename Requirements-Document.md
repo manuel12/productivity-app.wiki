@@ -18,7 +18,7 @@ LoginPage
 LoginForm
 - The app shall display a 'You need to login to continue.' text.
 - The app shall display an email input.
-- The app shall display an password input
+- The app shall display an password input.
 - The app shall display a 'Remember Me' button.
 - The app shall display a 'LOGIN' button.
 - The app shall display a 'CREATE ACCOUNT' button.
