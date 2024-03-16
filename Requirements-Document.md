@@ -7,7 +7,7 @@ The Productivity App is a web-based application designed to enhance users' produ
 
 ### Authentication Section
 
-####**Login User**
+#### **Login User**
 
 _Component requirements_
 
@@ -51,7 +51,7 @@ Negative Requirements
 
 [(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#login-user)
 
-####**Register User**
+#### **Register User**
 
 _Component requirements_
 
