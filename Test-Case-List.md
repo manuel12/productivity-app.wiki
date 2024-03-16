@@ -85,20 +85,16 @@ Negative tests
 
 - ✅ should not allow user to register with existing credentials.
 - ✅ should display an alert message when username, email, password or password confirmation are invalid.
-
-
 - ✅ should display error label 'A username is required.' when submitting empty username.
-- should display error label 'Username must be at least 6 characters.' when submitting a shorter username.
-- should display error label 'Username must be shorter than 20 characters.' when submitting longer username.
-
-
+- ✅ should display error label 'Username must be at least 6 characters.' when submitting a shorter username.
+- ✅ should display error label 'Username must be shorter than 20 characters.' when submitting longer username.
 - ✅ should display error label 'An email address is required.' when submitting empty email address.
-- should display error label 'Email must be at least 6 characters.' when submitting a shorter email address.
-- should display error label 'Email must be shorter than 255 characters.' when submitting a longer email address.
+- ✅ should display error label 'Email must be at least 6 characters.' when submitting a shorter email address.
+- ✅ should display error label 'Email must be shorter than 255 characters.' when submitting a longer email address.
 - ✅ should display error label 'Email address is invalid.' when submitting an invalid email address.
-
-
 - ✅ should display error label 'A password is required.' appears submitting empty password.
+- ✅ should display error label 'Password cannot be less than 8 characters.' when submitting a shorter password.
+- ✅ should display error label 'Password cannot be more than 128 characters.' when submitting a longer password.
 - ✅ should display error label 'A password confirmation is required.' when submitting empty password confirmation.
 - ✅ should display error label 'Passwords do not match.' when submitting incorrect password confirmation.
 - ✅ should display error label 'Password must be at least 8 characters.' when submitting a password without at least 8 characters.
