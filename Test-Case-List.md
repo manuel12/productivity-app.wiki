@@ -88,7 +88,7 @@ Negative tests
 
 
 - ✅ should display error label 'A username is required.' when submitting empty username.
-- should display error label 'Username must be at least 5 characters.' when submitting a shorter username.
+- should display error label 'Username must be at least 6 characters.' when submitting a shorter username.
 - should display error label 'Username must be shorter than 20 characters.' when submitting longer username.
 
 
