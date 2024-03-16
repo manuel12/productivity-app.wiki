@@ -43,8 +43,12 @@ Negative tests
 - ✅ should not allow the user to login with invalid credentials.
 - ✅ should display an alert message when either email or password are invalid.
 - ✅ should display error label 'An email address is required.' when submitting an empty email address.
+- should display error label 'Email cannot be less than 6 characters.' when submitting a shorter email address.
+- should display error label 'Email cannot be more than 254 characters.' when submitting a longer email address.
 - ✅ should display 'Email must be valid.' when submitting an invalid email address
 - ✅ should display error label 'A password is required.' when submitting an empty password.
+- should display error label 'Password cannot be less than 8 characters.' when submitting a shorter password.
+- should display error label 'Password cannot be more than 128 characters.' when submitting a longer password.
 
 [(See test cases)](https://docs.google.com/spreadsheets/d/1s-elyy1fJ3Rk5xlKMCOGPWBd-pHyG4rGmyZOD-Ow090/edit#gid=0) [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/authentication/login-user.cy.js)
 
