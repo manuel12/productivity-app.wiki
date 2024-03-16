@@ -44,10 +44,8 @@ Negative Requirements
 - The app shall display error label 'An email address is required.' when submitting an empty email address.
 - The app shall display error label 'Email cannot be less than 6 characters.' when submitting a shorter email address.
 - The app shall display error label 'Email cannot be more than 254 characters.' when submitting a longer email address.
-
 - The app shall display 'Email must be valid.' when submitting an invalid email address.
 - The app shall display error label 'A password is required.' when submitting an empty password.
-
 - The app shall display error label 'Password cannot be less than 8 characters.' when submitting a shorter password.
 - The app shall display error label 'Password cannot be more than 128 characters.' when submitting a longer password.
 
