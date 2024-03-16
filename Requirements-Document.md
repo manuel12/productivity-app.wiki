@@ -81,7 +81,7 @@ Negative Requirements
 - The app shall display an alert message when username, email, password or password confirmation are invalid.
 
 - The app shall display error label 'A username is required.' when submitting empty username.
-- The app shall display error label 'Username must be at least 5 characters.' when submitting a shorter username.
+- The app shall display error label 'Username must be at least 6 characters.' when submitting a shorter username.
 - The app shall display error label 'Username must be shorter than 20 characters.' when submitting longer username.
 
 - The app shall display error label 'An email address is required.' when submitting empty email address.
