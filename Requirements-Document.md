@@ -91,6 +91,10 @@ Negative Requirements
 
 - The app shall display error label 'Email address is invalid.' when submitting an invalid email address.
 - The app shall display error label 'A password is required.' submitting empty password.
+
+- The app shall display error label 'Password cannot be less than 8 characters.' when submitting a shorter password.
+- The app shall display error label 'Password cannot be more than 128 characters.' when submitting a longer password.
+
 - The app shall display error label 'Password is invalid.' when submitting an invalid password .
 - The app shall display error label 'A password confirmation is required.' when submitting empty password confirmation.
 - The app shall display error label 'Passwords do not match.' when submitting incorrect password confirmation
