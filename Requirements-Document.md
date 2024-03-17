@@ -42,12 +42,12 @@ Negative Requirements
 - The app shall not allow the user to login with invalid credentials.
 - The app shall display an alert message when either email or password are invalid.
 - The app shall display error label 'An email address is required.' when submitting an empty email address.
-- The app shall display error label 'Email cannot be less than 6 characters.' when submitting a shorter email address.
-- The app shall display error label 'Email cannot be more than 254 characters.' when submitting a longer email address.
+- The app shall display error label 'Email must be at least 6 characters.' when submitting a shorter email address.
+- The app shall display error label 'Email must be shorter than 255 characters.' when submitting a longer email address.
 - The app shall display 'Email must be valid.' when submitting an invalid email address.
 - The app shall display error label 'A password is required.' when submitting an empty password.
-- The app shall display error label 'Password cannot be less than 8 characters.' when submitting a shorter password.
-- The app shall display error label 'Password cannot be more than 128 characters.' when submitting a longer password.
+- The app shall display error label 'Password must be at least 8 characters.' when submitting a shorter password.
+- The app shall display error label 'Password must be less than 128 characters.' when submitting a longer password.
 
 [(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#login-user)
 
@@ -211,6 +211,8 @@ Negative Requirements
 - The app shall not allow a user to log in with invalid (unexisting) data.
 - The app shall not allow a user to log in with empty data.
 - The app shall respond with a message indicating any missing credentials.
+- The app shall respond with error message 'Email cannot be less than 6 characters.' when submitting a shorter email address.
+- The app shall respond with error message 'Email cannot be more than 254 characters.' when submitting a longer email address.
 
 [(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#login-user-api)
 
