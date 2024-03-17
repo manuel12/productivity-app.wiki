@@ -213,6 +213,8 @@ Negative Requirements
 - The app shall respond with a message indicating any missing credentials.
 - The app shall respond with error message 'Email must be at least 6 characters.' when submitting a shorter email address.
 - The app shall respond with error message 'Email must be shorter than 255 characters.' when submitting a longer email address.
+- The app shall respond with error message 'Password must be at least 8 characters.' when submitting a shorter password.
+- The app shall respond with error message 'Password must be less than 128 characters.' when submitting a longer password.
 
 [(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#login-user-api)
 
@@ -226,6 +228,12 @@ Negative Requirements
 - The app shall not allow a user to register with invalid (existing) data.
 - The app shall not allow a user to register with empty data.
 - The app shall respond with a message indicating any missing credentials.
+- The app shall respond with error message 'Username must be at least 6 characters.' when submitting a shorter username.
+- The app shall respond with error message 'Username must be shorter than 20 characters.' when submitting a longer username.
+- The app shall respond with error message 'Email must be at least 6 characters.' when submitting a shorter email address.
+- The app shall respond with error message 'Email must be shorter than 255 characters.' when submitting a longer email address.
+- The app shall respond with error message 'Password must be at least 8 characters.' when submitting a shorter password.
+- The app shall respond with error message 'Password must be less than 128 characters.' when submitting a longer password.
 
 [(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#register-user-api)
 
@@ -244,6 +252,8 @@ Negative Requirements
 - The app shall not allow a user to create todo with empty data.
 - The app shall respond with a message indicating any missing data.
 - The app shall not create a todo with invalid token.
+- The app shall respond with error message 'Description must be at least 3 characters.' when submitting a shorter description.
+- The app shall respond with error message 'Description must be shorter than 40 characters.' when submitting a longer description.
 
 [(See test cases)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/create-todo.cy.js)
 
@@ -269,6 +279,8 @@ Negative Requirements
 - The app shall not allow a user to update todo with empty data.
 - The app shall respond with a message indicating any missing data.
 - The app shall not allow a user to update a todo with invalid token.
+- The app shall respond with error message 'Description must be at least 3 characters.' when submitting a shorter description.
+- The app shall respond with error message 'Description must be shorter than 40 characters.' when submitting a longer description.
 
 [(See test cases)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/update-todo.cy.js)
 
