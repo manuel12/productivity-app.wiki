@@ -217,8 +217,6 @@ Negative tests
 - ✅ should not allow a user to log in with invalid (unexisting) data.
 - ✅ should not allow a user to log in with empty data.
 - ✅ should respond with a message indicating any missing credentials.
-- should respond with error message 'Email must be at least 6 characters.' when submitting a shorter email address.
-- should respond with error message 'Email must be shorter than 255 characters.' when submitting a longer email address.
 - should respond with error message 'Password must be at least 8 characters.' when submitting a shorter password.
 - should respond with error message 'Password must be less than 128 characters.' when submitting a longer password.
 
@@ -258,8 +256,8 @@ Negative tests
 - ✅ should not allow a user to create todo with empty data.
 - ✅ should respond with a message indicating any missing data.
 - ✅ should not create a todo with invalid token.
-- should respond with error message 'Description must be at least 3 characters.' when submitting a shorter description.
-- should respond with error message 'Description must be shorter than 40 characters.' when submitting a longer description.
+- ✅ should respond with error message 'Description must be at least 3 characters.' when submitting a shorter description.
+- ✅ should respond with error message 'Description must be shorter than 40 characters.' when submitting a longer description.
 
 
 [(See test cases)](https://docs.google.com/spreadsheets/d/1tIyyx_mVRb1-13qacRfBGAMCOuYCbs0bEzvpxm9Uldk/edit#gid=1919746477) [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/todo/create-todo.cy.js)
@@ -286,8 +284,8 @@ Negative tests
 - ✅ should not update todo with empty data.
 - ✅ should respond with a message indicating any missing data.
 - ✅ should not update a todo with invalid token.
-- should respond with error message 'Description must be at least 3 characters.' when submitting a shorter description.
-- should respond with error message 'Description must be shorter than 40 characters.' when submitting a longer description.
+- ✅ should respond with error message 'Description must be at least 3 characters.' when submitting a shorter description.
+- ✅ should respond with error message 'Description must be shorter than 40 characters.' when submitting a longer description.
 
 [(See test cases)](https://docs.google.com/spreadsheets/d/1tIyyx_mVRb1-13qacRfBGAMCOuYCbs0bEzvpxm9Uldk/edit#gid=715699145) [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/todo/update-todo.cy.js)
 
