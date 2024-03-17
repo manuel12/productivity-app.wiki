@@ -234,12 +234,12 @@ Negative tests
 - ✅ should not allow a user to register with invalid (existing) data.
 - ✅ should not allow a user to register with empty data.
 - ✅ should respond with a message indicating any missing credentials.
-- should respond with error message 'Username must be at least 6 characters.' when submitting a shorter username.
-- should respond with error message 'Username must be shorter than 20 characters.' when submitting a longer username.
-- should respond with error message 'Email must be at least 6 characters.' when submitting a shorter email address.
-- should respond with error message 'Email must be shorter than 255 characters.' when submitting a longer email address.
-- should respond with error message 'Password must be at least 8 characters.' when submitting a shorter password.
-- should respond with error message 'Password must be less than 128 characters.' when submitting a longer password.
+- ✅ should respond with error message 'Username must be at least 6 characters.' when submitting a shorter username.
+- ✅ should respond with error message 'Username must be shorter than 20 characters.' when submitting a longer username.
+- ✅ should respond with error message 'Email must be at least 6 characters.' when submitting a shorter email address.
+- ✅ should respond with error message 'Email must be shorter than 255 characters.' when submitting a longer email address.
+- ✅ should respond with error message 'Password must be at least 8 characters.' when submitting a shorter password.
+- ✅ should respond with error message 'Password must be less than 128 characters.' when submitting a longer password.
 
 [(See test cases)](https://docs.google.com/spreadsheets/d/1tIyyx_mVRb1-13qacRfBGAMCOuYCbs0bEzvpxm9Uldk/edit#gid=775691388) [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/authentication/register-user.cy.js)
 
