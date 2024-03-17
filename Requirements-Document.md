@@ -87,8 +87,8 @@ Negative Requirements
 - The app shall display error label 'Email must be shorter than 255 characters.' when submitting a longer email address.
 - The app shall display error label 'Email address is invalid.' when submitting an invalid email address.
 - The app shall display error label 'A password is required.' submitting empty password.
-- The app shall display error label 'Password cannot be less than 8 characters.' when submitting a shorter password.
-- The app shall display error label 'Password cannot be more than 128 characters.' when submitting a longer password.
+- The app shall display error label 'Password must be at least 8 characters.' when submitting a shorter password.
+- The app shall display error label 'Password must be less than 128 characters.' when submitting a longer password.
 - The app shall display error label 'Password is invalid.' when submitting an invalid password .
 - The app shall display error label 'A password confirmation is required.' when submitting empty password confirmation.
 - The app shall display error label 'Passwords do not match.' when submitting incorrect password confirmation
@@ -127,9 +127,9 @@ Positive Requirements
 
 Negative Requirements
 - The app shall not allow to add a todo with more than 40 characters.
-- The app shall display an error label "Todos cannot be more than 40 characters" when exceeding that amount.
+- The app shall display an error label 'Todos must be shorter than 40 characters.' when exceeding that amount.
 - The app shall not allow to add a todo when leaving input field empty.
-- The app shall display an error label "Todos cannot be less than 3 characters" when falling below that amount.
+- The app shall display an error label 'Todos must be at least 3 characters.' when falling below that amount.
 
 [(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#add-todo)
 
@@ -140,9 +140,9 @@ Positive Requirements
 
 Negative Requirements
 - The app shall now allow to edit a todo so it has more than 40 characters.
-- The app shall display an error label "Todo cannot contain more than 40 characters" when edited todo exceeds that amount.
+- The app shall display an error label "Todos must be shorter than 40 characters." when edited todo exceeds that amount.
 - The app shall not allow to edit a todo so it has less than 3 characters.
-- The app shall display an error label "Todo cannot contain less than 3 characters" when edited todo falls below that amount.
+- The app shall display an error label "Todos must be at least 3 characters." when edited todo falls below that amount.
 
 
 [(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#edit-todo)
@@ -211,8 +211,8 @@ Negative Requirements
 - The app shall not allow a user to log in with invalid (unexisting) data.
 - The app shall not allow a user to log in with empty data.
 - The app shall respond with a message indicating any missing credentials.
-- The app shall respond with error message 'Email cannot be less than 6 characters.' when submitting a shorter email address.
-- The app shall respond with error message 'Email cannot be more than 254 characters.' when submitting a longer email address.
+- The app shall respond with error message 'Email must be at least 6 characters.' when submitting a shorter email address.
+- The app shall respond with error message 'Email must be shorter than 255 characters.' when submitting a longer email address.
 
 [(See test cases)](https://github.com/manuel12/productivity-app/wiki/Test-Case-List#login-user-api)
 
