@@ -43,12 +43,12 @@ Negative tests
 - ✅ should not allow the user to login with invalid credentials.
 - ✅ should display an alert message when either email or password are invalid.
 - ✅ should display error label 'An email address is required.' when submitting an empty email address.
-- ✅ should display error label 'Email cannot be less than 6 characters.' when submitting a shorter email address.
-- ✅ should display error label 'Email cannot be more than 254 characters.' when submitting a longer email address.
+- ✅ should display error label 'Email must be at least 6 characters.' when submitting a shorter email address.
+- ✅ should display error label 'Email must be shorter than 255 characters.' when submitting a longer email address.
 - ✅ should display 'Email must be valid.' when submitting an invalid email address
 - ✅ should display error label 'A password is required.' when submitting an empty password.
-- ✅ should display error label 'Password cannot be less than 8 characters.' when submitting a shorter password.
-- ✅ should display error label 'Password cannot be more than 128 characters.' when submitting a longer password.
+- ✅ should display error label 'Password must be at least 8 characters.' when submitting a shorter password.
+- ✅ should display error label 'Password must be less than 128 characters.' when submitting a longer password.
 
 [(See test cases)](https://docs.google.com/spreadsheets/d/1s-elyy1fJ3Rk5xlKMCOGPWBd-pHyG4rGmyZOD-Ow090/edit#gid=0) [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/authentication/login-user.cy.js)
 
@@ -93,8 +93,8 @@ Negative tests
 - ✅ should display error label 'Email must be shorter than 255 characters.' when submitting a longer email address.
 - ✅ should display error label 'Email address is invalid.' when submitting an invalid email address.
 - ✅ should display error label 'A password is required.' appears submitting empty password.
-- ✅ should display error label 'Password cannot be less than 8 characters.' when submitting a shorter password.
-- ✅ should display error label 'Password cannot be more than 128 characters.' when submitting a longer password.
+- ✅ should display error label 'Password must be at least 8 characters.' when submitting a shorter password.
+- ✅ should display error label 'Password must be less than 128 characters.' when submitting a longer password.
 - ✅ should display error label 'A password confirmation is required.' when submitting empty password confirmation.
 - ✅ should display error label 'Passwords do not match.' when submitting incorrect password confirmation.
 - ✅ should display error label 'Password must be at least 8 characters.' when submitting a password without at least 8 characters.
@@ -136,9 +136,9 @@ Positive tests
 
 Negative tests
 - ✅ should not allow to add a todo with more than 40 characters.
-- ✅ should display an error label 'Todos cannot be more than 40 characters' when exceeding that amount.
+- ✅ should display an error label 'Todos must be shorter than 40 characters.' when exceeding that amount.
 - ✅ should not allow to add a todo when leaving input field empty.
-- ✅ should display an error label indicating 'Todos cannot be less than 3 characters' when falling below that amount.
+- ✅ should display an error label indicating 'Todos must be at least 3 characters.' when falling below that amount.
 
 [(See test cases)](https://docs.google.com/spreadsheets/d/1s-elyy1fJ3Rk5xlKMCOGPWBd-pHyG4rGmyZOD-Ow090/edit#gid=875166166) [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/todo/add-todo.cy.js)
 
@@ -149,9 +149,9 @@ Positive tests
 
 Negative tests
 - ✅ should not allow to edit a todo so it has more than 40 characters.
-- ✅ should display an error label 'Todo cannot contain more than 40 characters' when edited todo exceeds that amount.
+- ✅ should display an error label 'Todos must be shorter than 40 characters.' when edited todo exceeds that amount.
 - ✅ should not allow to edit a todo so it has less than 3 characters.
-- ✅ should display an error label 'Todo cannot contain less than 3 characters' when edited todo falls below that amount.
+- ✅ should display an error label 'Todos must be at least 3 characters.' when edited todo falls below that amount.
 
 [(See test cases)](https://docs.google.com/spreadsheets/d/1s-elyy1fJ3Rk5xlKMCOGPWBd-pHyG4rGmyZOD-Ow090/edit#gid=1097595137) [(See test code)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/functional/todo/edit-todo.cy.js)
 
