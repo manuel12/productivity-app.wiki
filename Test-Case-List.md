@@ -193,7 +193,7 @@ Negative tests
 #### **Tabs:** 
 Positive tests
 - ✅ should display 3 tabs above the todos list: 'All', 'Completed', 'Uncompleted'.
-- ✅ should by default have All tab active.
+- ✅ should by default have 'Uncompleted' tab active.
 - ✅ should by default display all existing todos.
 - ✅ should display all todos when user clicks on the 'All' tab.
 - ✅ should display only completed todos when user clicks on the 'Completed' tab.
