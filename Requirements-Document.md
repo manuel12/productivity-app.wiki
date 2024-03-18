@@ -187,7 +187,7 @@ Negative Requirements
 #### **Tabs:** 
 Positive Requirements
 - The app shall display 3 tabs above the todos list: All, Completed, Uncompleted.
-- The app shall by default have All tab active.
+- The app shall by default have 'Uncompleted' tab active.
 - The app shall by default display all existing todos.
 - The app shall display all todos when user clicks on the All tab.
 - The app shall display only completed todos when user clicks on the Completed tab.
