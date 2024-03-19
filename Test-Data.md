@@ -28,7 +28,6 @@ As the name implies this is used for tests that check the behavior of the system
 }
 ```
 
-***
 
 # `invalidDataTypeTodo.json` 
 
@@ -40,8 +39,6 @@ This is used to test todo API CRUD requests with incorrect type data.
 }
 ```
 
-***
-
 # `invalidTodo.json` 
 This is used to test todo descriptions with invalid lengths in  lower and upper boundaries.
 ```
@@ -51,7 +48,6 @@ This is used to test todo descriptions with invalid lengths in  lower and upper 
 }
 ```
 
-***
 
 # `resolutions.json`
 
@@ -82,8 +78,6 @@ This is used for responsiveness tests.
 
 ```
 
-***
-
 # `singleTodo.json` 
 This is used for API CRUD tests.
 
@@ -94,7 +88,7 @@ This is used for API CRUD tests.
 }
 
 ```
-***
+
 # `singleUpdatedTodo.json` 
 This is used for API Update tests.
 
@@ -105,7 +99,7 @@ This is used for API Update tests.
 }
 ```
 
-***
+
 
 # `testuser.json` 
 This used for API/Functional/Smoke tests and Custom Commands.
@@ -119,7 +113,7 @@ This used for API/Functional/Smoke tests and Custom Commands.
 }
 
 ```
-***
+
 
 # `todo.json` 
 This is used for Functional and Smoke tests in order to create todos with different descriptions.
