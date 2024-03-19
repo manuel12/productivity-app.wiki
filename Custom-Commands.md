@@ -36,7 +36,17 @@ If the `user` credentials object is provided it registers those credentials and 
 
 
 # `deleteTestUsers`
+Parameters: None
+
+
+This command programmatically  deletes all test users through the `DELETE /api/users/delete-test-users/` endpoint.
 
 # `deleteTestTodos`
+Parameters: None
+
+This command programmatically  deletes all test todos through the `DELETE /api/users/delete-test-todos/` endpoint.
 
 # `deleteTestDailies`
+Parameters: None
+
+This command programmatically  deletes all test dailies through the `DELETE /api/users/delete-test-dailies/` endpoint.
