@@ -5,7 +5,7 @@ Parameters:
 This command takes a data-cy element selector and forms a string such as `[data-cy=${selector}]` then uses the `cy.get()` to locate the element.
 
 # `login`
-Parameters: None
+Parameters: _None_
 
 This command visits `/account/login` inputs email, password, clicks  on 'Remember Me' button and on submit on LoginForm.
 
