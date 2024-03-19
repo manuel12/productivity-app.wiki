@@ -53,7 +53,7 @@ This is used to test todo descriptions with invalid lengths in  lower and upper 
 
 ***
 
-# `resolutions.json` T
+# `resolutions.json`
 
 This is used for responsiveness tests.
 ```
