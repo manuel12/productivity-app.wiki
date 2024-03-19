@@ -2,7 +2,8 @@ All the currently used test data can be found under the cypress/fixtures folder.
 
 The current data is as follows:
 
-`invalidCredentials.json` as the name implies this is used for tests that check the behavior of the system and UI with using invalid credentials as input.
+# `invalidCredentials.json` 
+as the name implies this is used for tests that check the behavior of the system and UI with using invalid credentials as input.
 ```
 {
   "shortUsername": "user1",
@@ -28,7 +29,8 @@ The current data is as follows:
 
 ***
 
-`invalidDataTypeTodo.json` this is used to test todo API CRUD requests with incorrect type data.
+# `invalidDataTypeTodo.json` 
+this is used to test todo API CRUD requests with incorrect type data.
 ```
 {
   "completed": 6,
@@ -86,7 +88,7 @@ The current data is as follows:
 }
 
 ```
-
+***
 `singleUpdatedTodo.json` This is used for API Update tests.
 
 ```
@@ -94,6 +96,9 @@ The current data is as follows:
   "completed": false,
   "description": "Run a half-marathon (test)"
 }
+```
+
+***
 
 `testuser.json` This used for API/Functional/Smoke tests and Custom Commands.
 
@@ -106,7 +111,28 @@ The current data is as follows:
 }
 
 ```
+***
+
+`todo.json` This is used for Functional and Smoke tests in order to create todos with different descriptions.
+```
+{
+  "validTodoDesc": "Feed the cats (test)",
+  "validTodoDesc2": "Take out trash (test)",
+  "validTodoDesc3": "Clean room (test)",
+  "validTodoUpdateDesc": "Mow the lawn (test)",
+  "validTodoToDeleteDesc": "Pick up laundry (test)",
+  "validCompletedTodoDesc": "Workout (test)"
+}
 
 ```
 
+`unexistingUser.json` This is used for API login tests.
+
+```
+{
+  "username": "unexistingUser",
+  "email": "unexistingUser@gmail.com",
+  "password": "Testpass1!"
+}
+```
 
