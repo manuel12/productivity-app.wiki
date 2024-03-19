@@ -3,7 +3,8 @@ All the currently used test data can be found under the cypress/fixtures folder.
 The current data is as follows:
 
 # `invalidCredentials.json` 
-as the name implies this is used for tests that check the behavior of the system and UI with using invalid credentials as input.
+
+As the name implies this is used for tests that check the behavior of the system and UI with using invalid credentials as input.
 ```
 {
   "shortUsername": "user1",
@@ -30,7 +31,8 @@ as the name implies this is used for tests that check the behavior of the system
 ***
 
 # `invalidDataTypeTodo.json` 
-this is used to test todo API CRUD requests with incorrect type data.
+
+This is used to test todo API CRUD requests with incorrect type data.
 ```
 {
   "completed": 6,
@@ -40,7 +42,8 @@ this is used to test todo API CRUD requests with incorrect type data.
 
 ***
 
-`invalidTodo.json` this is used to test todo descriptions with invalid lengths in  lower and upper boundaries.
+# `invalidTodo.json` 
+This is used to test todo descriptions with invalid lengths in  lower and upper boundaries.
 ```
 {
   "todoDescShorterThan3Chars": "No",
@@ -50,7 +53,9 @@ this is used to test todo API CRUD requests with incorrect type data.
 
 ***
 
-`resolutions.json` This is used for responsiveness tests.
+# `resolutions.json` T
+
+This is used for responsiveness tests.
 ```
 [
   {
@@ -79,7 +84,8 @@ this is used to test todo API CRUD requests with incorrect type data.
 
 ***
 
-`singleTodo.json` This is used for API CRUD tests.
+# `singleTodo.json` 
+This is used for API CRUD tests.
 
 ```
 {
@@ -89,7 +95,8 @@ this is used to test todo API CRUD requests with incorrect type data.
 
 ```
 ***
-`singleUpdatedTodo.json` This is used for API Update tests.
+# `singleUpdatedTodo.json` 
+This is used for API Update tests.
 
 ```
 {
@@ -100,7 +107,8 @@ this is used to test todo API CRUD requests with incorrect type data.
 
 ***
 
-`testuser.json` This used for API/Functional/Smoke tests and Custom Commands.
+# `testuser.json` 
+This used for API/Functional/Smoke tests and Custom Commands.
 
 ```
 {
@@ -113,7 +121,8 @@ this is used to test todo API CRUD requests with incorrect type data.
 ```
 ***
 
-`todo.json` This is used for Functional and Smoke tests in order to create todos with different descriptions.
+# `todo.json` 
+This is used for Functional and Smoke tests in order to create todos with different descriptions.
 ```
 {
   "validTodoDesc": "Feed the cats (test)",
@@ -126,7 +135,8 @@ this is used to test todo API CRUD requests with incorrect type data.
 
 ```
 
-`unexistingUser.json` This is used for API login tests.
+# `unexistingUser.json` 
+This is used for API login tests.
 
 ```
 {
