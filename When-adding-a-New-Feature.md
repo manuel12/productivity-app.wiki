@@ -8,9 +8,9 @@ When adding any new feature (a comment section, for example) the following must 
 * Pages
 * Components
 * Forms (if required)
-* UI input validation 
-* UI input validation (lower and upper boundaries)
-* UI input error labels
+* UI input validation (if form exists)
+* UI input validation (lower and upper boundaries) (if form exists)
+* UI input error labels (if form exists)
 
 **Database & Routes**
 * Database table
