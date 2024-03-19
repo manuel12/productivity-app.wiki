@@ -2,21 +2,20 @@ When adding any new feature (a comment section, for example) the following must 
 
 **Documentation:**
 * Functional Requirements
-* Test Cases
 
 **UI Elements:**
 * Pages
 * Components
-* Forms (if required)
-* UI input validation (if form exists)
-* UI input validation (lower and upper boundaries) (if form exists)
-* UI input error labels (if form exists)
+* Forms 
+* UI input validation 
+* UI input validation (lower and upper boundaries) 
+* UI input error labels 
 
 **Database & Routes**
-* Database table
-* Routes
-* API request input validation
-* API request input validation (lower and upper boundaries)
+* Database table 
+* Routes 
+* API request input validation 
+* API request input validation (lower and upper boundaries) 
 
 **Testing**
 * Test Cases
