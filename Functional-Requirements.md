@@ -1,4 +1,4 @@
-# Productivity App Requirements Document
+# Productivity App Functional Requirements
 
 ## Introduction
 The Productivity App is a web-based application designed to enhance users' productivity by providing a comprehensive platform for managing tasks, setting daily goals, recording learnings, and sharing insights through a blog section. This document outlines the functional and non-functional requirements of the application based on the provided overview.
