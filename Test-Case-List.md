@@ -217,6 +217,8 @@ Negative tests
 - ✅ should not allow a user to log in with invalid (unexisting) data.
 - ✅ should not allow a user to log in with empty data.
 - ✅ should respond with a message indicating any missing credentials.
+- should respond with error message 'Email must be at least 6 characters.' when submitting a shorter email address.
+- should respond with error message 'Email must be shorter than 255 characters.' when submitting a longer email address.
 - ✅ should respond with error message 'Password must be at least 8 characters.' when submitting a shorter password.
 - ✅ should respond with error message 'Password must be less than 128 characters.' when submitting a longer password.
 
