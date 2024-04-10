@@ -255,7 +255,7 @@ Negative Requirements
 - The app shall respond with error message 'Description must be at least 3 characters.' when submitting a shorter description.
 - The app shall respond with error message 'Description must be shorter than 40 characters.' when submitting a longer description.
 
-[(See test cases)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/create-todo.cy.js)
+[(See test cases)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/todo/create-todo.cy.js)
 
 #### **Read Todo:** 
 Positive Requirements
@@ -267,7 +267,7 @@ Positive Requirements
 Negative Requirements
 - The app shall not allow a user to retrieve a todo with invalid token.
 
-[(See test cases)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/read-todo.cy.js)
+[(See test cases)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/todo/read-todo.cy.js)
 
 #### **Update Todo:** 
 Positive Requirements
@@ -282,7 +282,7 @@ Negative Requirements
 - The app shall respond with error message 'Description must be at least 3 characters.' when submitting a shorter description.
 - The app shall respond with error message 'Description must be shorter than 40 characters.' when submitting a longer description.
 
-[(See test cases)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/update-todo.cy.js)
+[(See test cases)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/todo/update-todo.cy.js)
 
 #### **Delete Todo:** 
 Positive Requirements
@@ -293,7 +293,7 @@ Negative Requirements
 - The app shall not allow a user to delete a todo with invalid id.
 - The app shall not allow a user to delete a todo with invalid token.
 
-[(See test cases)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/delete-todo.cy.js)
+[(See test cases)](https://github.com/manuel12/productivity-app/blob/master/front-end/cypress/e2e/api/todo/delete-todo.cy.js)
 
 ## Non-Functional Requirements
 
